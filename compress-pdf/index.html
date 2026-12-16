@@ -31,8 +31,6 @@
 
 
 <link rel="stylesheet" href="/css/site.v2.css?v=4.7">
-<link rel="stylesheet" href="/toolswick-glass/glass.css">
-<link rel="stylesheet" href="/css/glass-theme.v5.css?v=5.0">
 
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Compress PDF Online", "url": "https://toolswick.com/compress-pdf/", "description": "Compress and reduce PDF file size online for free directly in your browser. Fast, lossless optimization with zero server uploads and total privacy.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Toolswick", "url": "https://toolswick.com/"}}</script>
@@ -132,19 +130,6 @@
   <button type="button" class="mobile-sb-btn" id="mobileSbBtn" aria-label="Open navigation menu">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
   </button>
-  <a class="tw-top-brand" href="/" aria-label="Toolswick Home">
-    <div class="tw-top-brand-ic">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
-    </div>
-    <span class="tw-top-brand-name">Toolswick</span>
-  </a>
-  <nav class="tw-top-links" aria-label="Quick categories">
-    <a href="/">All</a>
-    <a href="/pdf-tools/">PDF</a>
-    <a href="/image-tools/">Images</a>
-    <a href="/developer-data/">Dev</a>
-    <a href="/calculators/">Calc</a>
-  </nav>
   <div class="find-wrap">
     <svg class="find-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
     <input id="globalToolFinder" class="f" type="search" placeholder="Find a tool: compress pdf, image, json, loan..." autocomplete="off" aria-label="Find any tool">
@@ -177,7 +162,11 @@
   <div class="desk-title-row">
     <div class="tool-header-title-row">
 
-      <span class="twg-icon" aria-hidden="true" style="--twg-size:68px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-compress-pdf"></use></svg></span>
+      <div class="tool-header-icon-box cat-pdf" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="currentColor" fill-opacity="0.18"/><polyline points="14 2 14 8 20 8"/><path d="M12 18v-6m-3 3l3-3 3 3" stroke-width="2.2"/><circle cx="12" cy="15" r="4.5" fill="currentColor" fill-opacity="0.2"/></svg>
+
+      </div>
 
       <div>
 
@@ -200,86 +189,62 @@
 
 <div class="layout">
   <section class="panel" aria-label="PDF Compression Settings">
-    <fieldset style="margin-bottom:12px">
-      <legend>1. Choose Compression Level</legend>
-      <div class="tw-simple-presets" role="radiogroup" aria-label="Compression preset">
-        <label class="tw-preset-card">
-          <input type="radio" name="pdfMode" value="balanced" checked>
-          <span class="tw-preset-badge">Recommended</span>
-          <strong>Balanced</strong>
-          <span>Best mix of small size &amp; clear reading</span>
-        </label>
-        <label class="tw-preset-card">
-          <input type="radio" name="pdfMode" value="strong">
-          <span class="tw-preset-badge">Max Shrink</span>
-          <strong>Smallest Size</strong>
-          <span>Best for strict email &amp; form upload limits</span>
-        </label>
-        <label class="tw-preset-card">
-          <input type="radio" name="pdfMode" value="lossless">
-          <span class="tw-preset-badge">Sharp Text</span>
-          <strong>High Quality</strong>
-          <span>Removes hidden bloat without blurring text</span>
-        </label>
+    <fieldset>
+      <legend>Compression Preset</legend>
+      <div class="seg seg4" role="radiogroup" aria-label="Compression preset">
+        <label><input type="radio" name="pdfMode" value="lossless">Lossless</label>
+        <label><input type="radio" name="pdfMode" value="balanced" checked>Balanced</label>
+        <label><input type="radio" name="pdfMode" value="strong">Strong</label>
+        <label><input type="radio" name="pdfMode" value="custom">Custom</label>
       </div>
-      <p class="hint" id="pdfModeHint">Just drop your PDF on the right &mdash; compression starts automatically.</p>
+      <p class="hint" id="pdfModeHint">Compacts object streams &amp; re-compresses heavy embedded scans when needed.</p>
     </fieldset>
 
-    <div class="btns" style="margin-top:6px;margin-bottom:6px;">
+    <fieldset>
+      <legend>Image Quality <output id="pdfQv" for="pdfQ">78</output>%</legend>
+      <input type="range" id="pdfQ" min="15" max="98" value="78" step="1" aria-label="Image quality percentage">
+      <p class="hint">Controls JPEG re-encoding quality for scanned or image-heavy pages (70–85% is optimal).</p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Target File Size</legend>
+      <div class="chips" id="pdfTargetChips">
+        <button type="button" class="chip target-size-btn active" data-target-kb="" aria-pressed="true">No Limit</button>
+        <button type="button" class="chip target-size-btn" data-target-kb="100" aria-pressed="false">100 KB</button>
+        <button type="button" class="chip target-size-btn" data-target-kb="250" aria-pressed="false">250 KB</button>
+        <button type="button" class="chip target-size-btn" data-target-kb="500" aria-pressed="false">500 KB</button>
+        <button type="button" class="chip target-size-btn" data-target-kb="1024" aria-pressed="false">1 MB</button>
+        <button type="button" class="chip target-size-btn" data-target-kb="2048" aria-pressed="false">2 MB</button>
+      </div>
+      <div class="field" style="margin-top:8px;margin-bottom:0">
+        <label for="pdfTargetKb">Custom Max Size (KB)</label>
+        <input type="number" id="pdfTargetKb" min="20" max="51200" inputmode="numeric" placeholder="Optional, e.g. 300">
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Page Resolution (DPI)</legend>
+      <div class="chips" id="pdfDpiChips">
+        <button type="button" class="chip" data-scale="0.75" aria-pressed="false">72 DPI</button>
+        <button type="button" class="chip" data-scale="1.10" aria-pressed="false">110 DPI</button>
+        <button type="button" class="chip active" data-scale="1.50" aria-pressed="true">150 DPI</button>
+        <button type="button" class="chip" data-scale="2.10" aria-pressed="false">210 DPI</button>
+        <button type="button" class="chip" data-scale="0" aria-pressed="false">Original</button>
+      </div>
+      <p class="hint">Choose Original for pure lossless vector structure compaction without rasterizing pages.</p>
+    </fieldset>
+
+    <fieldset style="margin-bottom:0">
+      <legend>Optimization Options</legend>
+      <label class="check"><input type="checkbox" id="pdfStripMeta" checked>Strip metadata (Title, Author, Producer)</label>
+      <label class="check"><input type="checkbox" id="pdfGrayscale">Convert pages to Grayscale (smaller scans)</label>
+      <label class="check"><input type="checkbox" id="pdfSmartRaster" checked>Re-compress pages if lossless doesn't shrink</label>
+      <label class="check"><input type="checkbox" id="pdfAutoRun" checked>Auto-compress immediately on upload</label>
+    </fieldset>
+
+    <div class="btns" style="margin-top:12px;">
       <button type="button" class="go" id="compressPdfActionBtn" style="flex:1" disabled>Compress PDF</button>
     </div>
-
-    <details class="tw-advanced">
-      <summary>Advanced Options (Target File Size, DPI, Quality)</summary>
-      <div style="padding-top:4px">
-        <fieldset>
-          <legend>Custom Mode</legend>
-          <label class="check"><input type="radio" name="pdfMode" value="custom">Enable manual quality &amp; DPI tuning</label>
-        </fieldset>
-
-        <fieldset>
-          <legend>Image Quality <output id="pdfQv" for="pdfQ">78</output>%</legend>
-          <input type="range" id="pdfQ" min="15" max="98" value="78" step="1" aria-label="Image quality percentage">
-          <p class="hint">Controls JPEG re-encoding quality for scanned or image-heavy pages (70–85% is optimal).</p>
-        </fieldset>
-
-        <fieldset>
-          <legend>Target File Size</legend>
-          <div class="chips" id="pdfTargetChips">
-            <button type="button" class="chip target-size-btn active" data-target-kb="" aria-pressed="true">No Limit</button>
-            <button type="button" class="chip target-size-btn" data-target-kb="100" aria-pressed="false">100 KB</button>
-            <button type="button" class="chip target-size-btn" data-target-kb="250" aria-pressed="false">250 KB</button>
-            <button type="button" class="chip target-size-btn" data-target-kb="500" aria-pressed="false">500 KB</button>
-            <button type="button" class="chip target-size-btn" data-target-kb="1024" aria-pressed="false">1 MB</button>
-            <button type="button" class="chip target-size-btn" data-target-kb="2048" aria-pressed="false">2 MB</button>
-          </div>
-          <div class="field" style="margin-top:8px;margin-bottom:0">
-            <label for="pdfTargetKb">Custom Max Size (KB)</label>
-            <input type="number" id="pdfTargetKb" min="20" max="51200" inputmode="numeric" placeholder="Optional, e.g. 300">
-          </div>
-        </fieldset>
-
-        <fieldset>
-          <legend>Page Resolution (DPI)</legend>
-          <div class="chips" id="pdfDpiChips">
-            <button type="button" class="chip" data-scale="0.75" aria-pressed="false">72 DPI</button>
-            <button type="button" class="chip" data-scale="1.10" aria-pressed="false">110 DPI</button>
-            <button type="button" class="chip active" data-scale="1.50" aria-pressed="true">150 DPI</button>
-            <button type="button" class="chip" data-scale="2.10" aria-pressed="false">210 DPI</button>
-            <button type="button" class="chip" data-scale="0" aria-pressed="false">Original</button>
-          </div>
-          <p class="hint">Choose Original for pure lossless vector structure compaction without rasterizing pages.</p>
-        </fieldset>
-
-        <fieldset style="margin-bottom:0">
-          <legend>Optimization Options</legend>
-          <label class="check"><input type="checkbox" id="pdfStripMeta" checked>Strip metadata (Title, Author, Producer)</label>
-          <label class="check"><input type="checkbox" id="pdfGrayscale">Convert pages to Grayscale (smaller scans)</label>
-          <label class="check"><input type="checkbox" id="pdfSmartRaster" checked>Re-compress pages if lossless doesn't shrink</label>
-          <label class="check"><input type="checkbox" id="pdfAutoRun" checked>Auto-compress immediately on upload</label>
-        </fieldset>
-      </div>
-    </details>
   </section>
 
   <section class="right" aria-label="PDF Compression Workspace">
@@ -371,7 +336,11 @@
 
   <div class="card-top-row">
 
-    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-merge-pdf"></use></svg></span>
+    <div class="card-icon-box cat-pdf" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z" fill="currentColor" fill-opacity="0.18"/><polyline points="14 3 14 8 19 8"/><circle cx="12" cy="15" r="4" fill="currentColor" fill-opacity="0.25"/><path d="M12 13v4m-2-2h4" stroke-width="2.2"/></svg>
+
+    </div>
 
     <span class="card-badge">PDF</span>
 
@@ -385,7 +354,11 @@
 
   <div class="card-top-row">
 
-    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-split-pdf"></use></svg></span>
+    <div class="card-icon-box cat-pdf" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="currentColor" fill-opacity="0.18"/><polyline points="14 2 14 8 20 8"/><circle cx="9" cy="14" r="2" fill="currentColor"/><circle cx="9" cy="18" r="2" fill="currentColor"/><path d="M16 12L11 15m5 5l-5-3" stroke-width="2"/></svg>
+
+    </div>
 
     <span class="card-badge">PDF</span>
 
@@ -399,7 +372,11 @@
 
   <div class="card-top-row">
 
-    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-pdf-to-image"></use></svg></span>
+    <div class="card-icon-box cat-pdf" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="currentColor" fill-opacity="0.18"/><polyline points="14 2 14 8 20 8"/><circle cx="9" cy="14" r="1.5" fill="currentColor"/><polyline points="16 17 13 13 8 18" stroke-width="1.8"/></svg>
+
+    </div>
 
     <span class="card-badge new">New</span>
 
@@ -413,7 +390,11 @@
 
   <div class="card-top-row">
 
-    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-delete-pdf-pages"></use></svg></span>
+    <div class="card-icon-box cat-pdf" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="currentColor" fill-opacity="0.18"/><polyline points="14 2 14 8 20 8"/><circle cx="12" cy="15" r="4.5" fill="currentColor" fill-opacity="0.25"/><line x1="9.5" y1="15" x2="14.5" y2="15" stroke-width="2.5"/></svg>
+
+    </div>
 
     <span class="card-badge new">New</span>
 
@@ -464,6 +445,5 @@
 
 <script src="/js/tools-index.v4.js?v=4.3" defer></script><script src="/js/common.v2.js?v=4.7" defer></script><script src="/vendor/jszip.min.js" defer></script><script src="/vendor/pdf-lib.min.js" defer></script><script src="/vendor/pdf.min.js" defer></script><script src="/js/compress-pdf.v2.js?v=4.3" defer></script>
 
-<script src="/vendor/gsap.min.js" defer></script><script src="/vendor/ScrollTrigger.min.js" defer></script><script src="/js/glass-motion.v5.js?v=5.0" defer></script>
 </body></html>
 
