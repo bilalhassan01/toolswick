@@ -31,6 +31,8 @@
 
 
 <link rel="stylesheet" href="/css/site.v2.css?v=4.7">
+<link rel="stylesheet" href="/toolswick-glass/glass.css">
+<link rel="stylesheet" href="/css/glass-theme.v5.css?v=5.0">
 
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Toolswick", "url": "https://toolswick.com/", "logo": "https://toolswick.com/favicon.svg"}</script>
@@ -128,6 +130,19 @@
   <button type="button" class="mobile-sb-btn" id="mobileSbBtn" aria-label="Open navigation menu">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
   </button>
+  <a class="tw-top-brand" href="/" aria-label="Toolswick Home">
+    <div class="tw-top-brand-ic">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+    </div>
+    <span class="tw-top-brand-name">Toolswick</span>
+  </a>
+  <nav class="tw-top-links" aria-label="Quick categories">
+    <a href="/">All</a>
+    <a href="/pdf-tools/">PDF</a>
+    <a href="/image-tools/">Images</a>
+    <a href="/developer-data/">Dev</a>
+    <a href="/calculators/">Calc</a>
+  </nav>
   <div class="find-wrap">
     <svg class="find-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
     <input id="globalToolFinder" class="f" type="search" placeholder="Find a tool: compress pdf, image, json, loan..." autocomplete="off" aria-label="Find any tool">
@@ -160,11 +175,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M4 14h6m0 0v6m0-6L3 21" stroke-width="2.2"/><path d="M20 10h-6m0 0V4m0 6l7-7" stroke-width="2.2"/><circle cx="15.5" cy="15.5" r="2" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-compress-image"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -178,11 +189,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><circle cx="8" cy="8.5" r="2" fill="currentColor"/><path d="M21 15l-5-5L5 21" fill="currentColor" fill-opacity="0.25"/><path d="M14 6l4 3-4 3" stroke-width="2.2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-png-to-jpg"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -196,11 +203,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M3 15l5-5 4 4 3-3 6 6" fill="currentColor" fill-opacity="0.25"/><circle cx="16" cy="8" r="2" fill="currentColor"/><path d="M10 6L6 9l4 3" stroke-width="2.2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-jpg-to-png"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -214,11 +217,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M7 15l3-3 2 2 4-4"/><path d="M17 14v4h-4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-webp-to-jpg"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -232,11 +231,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><polygon points="13 3 4 14 11 14 10 22 20 11 13 11 13 3" fill="currentColor" fill-opacity="0.4" stroke-width="1.8"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-convert-to-webp"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -250,11 +245,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M15 3h6v6m-6 0l6-6" stroke-width="2.2"/><path d="M9 21H3v-6m6 0l-6 6" stroke-width="2.2"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-resize-image"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -268,11 +259,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-pdf" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="currentColor" fill-opacity="0.18"/><polyline points="14 2 14 8 20 8"/><path d="M12 18v-6m-3 3l3-3 3 3" stroke-width="2.2"/><circle cx="12" cy="15" r="4.5" fill="currentColor" fill-opacity="0.2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-compress-pdf"></use></svg></span>
 
     <span class="card-badge new">New</span>
 
@@ -286,11 +273,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-pdf" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="currentColor" fill-opacity="0.18"/><polyline points="14 2 14 8 20 8"/><circle cx="9" cy="14" r="1.5" fill="currentColor"/><polyline points="16 17 13 13 8 18" stroke-width="1.8"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-pdf-to-image"></use></svg></span>
 
     <span class="card-badge new">New</span>
 
@@ -304,11 +287,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-pdf" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z" fill="currentColor" fill-opacity="0.18"/><polyline points="14 3 14 8 19 8"/><circle cx="12" cy="15" r="4" fill="currentColor" fill-opacity="0.25"/><path d="M12 13v4m-2-2h4" stroke-width="2.2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-merge-pdf"></use></svg></span>
 
     <span class="card-badge">PDF</span>
 
@@ -322,11 +301,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-pdf" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="currentColor" fill-opacity="0.18"/><polyline points="14 2 14 8 20 8"/><circle cx="9" cy="14" r="2" fill="currentColor"/><circle cx="9" cy="18" r="2" fill="currentColor"/><path d="M16 12L11 15m5 5l-5-3" stroke-width="2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-split-pdf"></use></svg></span>
 
     <span class="card-badge">PDF</span>
 
@@ -340,11 +315,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-pdf" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="2" fill="currentColor" fill-opacity="0.18"/><path d="M21 8A9 9 0 0 0 6.3 5.3L4 7.5" stroke-width="2.2"/><polyline points="4 3 4 8 9 8" fill="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-rotate-pdf"></use></svg></span>
 
     <span class="card-badge new">New</span>
 
@@ -358,11 +329,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-pdf" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="currentColor" fill-opacity="0.18"/><polyline points="14 2 14 8 20 8"/><circle cx="12" cy="15" r="4.5" fill="currentColor" fill-opacity="0.25"/><line x1="9.5" y1="15" x2="14.5" y2="15" stroke-width="2.5"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-delete-pdf-pages"></use></svg></span>
 
     <span class="card-badge new">New</span>
 
@@ -376,11 +343,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-pdf" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="currentColor" fill-opacity="0.18"/><polyline points="14 2 14 8 20 8"/><circle cx="9.5" cy="13.5" r="1.5" fill="currentColor"/><path d="M16 18l-3-3-4 3" fill="currentColor" fill-opacity="0.3"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-jpg-to-pdf"></use></svg></span>
 
     <span class="card-badge">PDF</span>
 
@@ -394,11 +357,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4" fill="currentColor" fill-opacity="0.18"/><line x1="18" y1="6" x2="6" y2="18" stroke-width="2.5"/><circle cx="8" cy="8" r="2.2" fill="currentColor"/><circle cx="16" cy="16" r="2.2" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-percentage-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -412,11 +371,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M3 9h18" stroke-width="2"/><path d="M8 2v4M16 2v4" stroke-width="2.2"/><circle cx="12" cy="15" r="3.5" fill="currentColor" fill-opacity="0.3"/><polyline points="12 13.5 12 15 13.5 15" stroke-width="1.8"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-age-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -430,11 +385,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1 7.8 7.8 7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z" fill="currentColor" fill-opacity="0.22"/><polyline points="3.5 12 7.5 12 10 8 13.5 16 16 12 20.5 12" stroke-width="2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-bmi-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -448,11 +399,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="3" fill="currentColor" fill-opacity="0.18"/><rect x="7" y="5" width="10" height="4" rx="1" fill="currentColor" fill-opacity="0.3"/><circle cx="8" cy="13" r="1.2" fill="currentColor"/><circle cx="12" cy="13" r="1.2" fill="currentColor"/><circle cx="16" cy="13" r="1.2" fill="currentColor"/><circle cx="8" cy="17" r="1.2" fill="currentColor"/><circle cx="12" cy="17" r="1.2" fill="currentColor"/><circle cx="16" cy="17" r="1.2" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-loan-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -466,11 +413,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z" fill="currentColor" fill-opacity="0.22"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/><circle cx="12" cy="7" r="1.8" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-svg-to-png"></use></svg></span>
 
     <span class="card-badge new">New</span>
 
@@ -484,11 +427,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M7 8l-3 4 3 4M17 8l3 4-3 4" stroke-width="2.2"/><circle cx="10.5" cy="12" r="1.2" fill="currentColor"/><circle cx="13.5" cy="12" r="1.2" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-base64-tool"></use></svg></span>
 
     <span class="card-badge new">New</span>
 
@@ -502,11 +441,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="currentColor" fill-opacity="0.2"/><circle cx="12" cy="10" r="3" fill="currentColor" fill-opacity="0.3"/><line x1="9" y1="15" x2="15" y2="15" stroke-width="2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-remove-exif"></use></svg></span>
 
     <span class="card-badge new">New</span>
 
@@ -520,11 +455,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="currentColor" fill-opacity="0.18"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13" stroke-width="2.2"/><line x1="8" y1="17" x2="13" y2="17" stroke-width="2.2"/><rect x="8" y="9" width="3" height="1.8" rx="0.5" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-word-counter"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -538,11 +469,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M8 8c-1.5 0-2 .8-2 2v1c0 .8-.5 1.5-1 1.5.5 0 1 .7 1 1.5v1c0 1.2.5 2 2 2" stroke-width="2"/><path d="M16 8c1.5 0 2 .8 2 2v1c0 .8.5 1.5 1 1.5-.5 0-1 .7-1 1.5v1c0 1.2-.5 2-2 2" stroke-width="2"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-json-formatter"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -556,11 +483,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5" fill="currentColor" fill-opacity="0.25"/><rect x="5" y="5" width="3" height="3" fill="currentColor"/><rect x="14" y="3" width="7" height="7" rx="1.5" fill="currentColor" fill-opacity="0.25"/><rect x="16" y="5" width="3" height="3" fill="currentColor"/><rect x="3" y="14" width="7" height="7" rx="1.5" fill="currentColor" fill-opacity="0.25"/><rect x="5" y="16" width="3" height="3" fill="currentColor"/><rect x="14" y="14" width="3" height="3" fill="currentColor"/><rect x="18" y="18" width="3" height="3" fill="currentColor"/><rect x="14" y="18" width="2" height="2" fill="currentColor"/><rect x="18" y="14" width="2" height="2" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-qr-code-generator"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -574,11 +497,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7H7a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2m0-10v10m0-10h6m0 10H9m6 0h2a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2m0 10V7"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-text-case-converter"></use></svg></span>
 
     <span class="card-badge">Text</span>
 
@@ -592,11 +511,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M7 8h10M7 12h7M7 16h4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-text-tools"></use></svg></span>
 
     <span class="card-badge">Text</span>
 
@@ -610,11 +525,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="6" fill="currentColor" fill-opacity="0.18"/><path d="M14.5 14.5L20 20M7 9h6l-2-2m2 2l-2 2M13 11H7l2 2m-2-2l2-2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-find-replace"></use></svg></span>
 
     <span class="card-badge">Text</span>
 
@@ -628,11 +539,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4m6-18h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4m-3-9H9"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-text-compare"></use></svg></span>
 
     <span class="card-badge">Text</span>
 
@@ -646,11 +553,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14h8"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-lorem-ipsum"></use></svg></span>
 
     <span class="card-badge">Text</span>
 
@@ -664,11 +567,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71" fill="currentColor" fill-opacity="0.18"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71M9 12h6"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-slug-generator"></use></svg></span>
 
     <span class="card-badge">Text</span>
 
@@ -682,11 +581,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M6 15V9l3 3 3-3v6M17 12l-2 3-2-3M15 9v6"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-markdown-editor"></use></svg></span>
 
     <span class="card-badge">Text</span>
 
@@ -700,11 +595,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l7.89 5.26a2 2 0 0 0 2.22 0L21 8M5 19h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-extract-emails"></use></svg></span>
 
     <span class="card-badge">Text</span>
 
@@ -718,11 +609,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19V6l12-3v13M9 19c0 1.1-.9 2-2 2s-2-.9-2-2 .9-2 2-2 2 .9 2 2zm12 0c0 1.1-.9 2-2 2s-2-.9-2-2 .9-2 2-2 2 .9 2 2z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-morse-code"></use></svg></span>
 
     <span class="card-badge">Text</span>
 
@@ -736,11 +623,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M7 17v-4M12 17v-8M17 17v-11"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-word-frequency"></use></svg></span>
 
     <span class="card-badge">Text</span>
 
@@ -754,11 +637,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><rect x="6" y="7" width="4" height="10" rx="2"/><path d="M15 7v10M13 9l2-2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-binary-text"></use></svg></span>
 
     <span class="card-badge">Text</span>
 
@@ -772,11 +651,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M7 8l-3 4 3 4M13 10h6M13 14h4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-html-text-converter"></use></svg></span>
 
     <span class="card-badge">Text</span>
 
@@ -790,11 +665,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.18"/><path d="M9 15L15 9"/><circle cx="9.5" cy="9.5" r="1.5" fill="currentColor"/><circle cx="14.5" cy="14.5" r="1.5" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-url-encoder"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -808,11 +679,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 7l-2 10"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-html-encoder"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -826,11 +693,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h8v14H3z" fill="currentColor" fill-opacity="0.18"/><path d="M3 10h8M3 14h8M7 5v14M16 8c-1 0-1.5-.5-1.5-1.5V5M16 16c-1 0-1.5.5-1.5 1.5V19M19 12h-4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-csv-json"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -844,11 +707,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-xml-formatter"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -862,11 +721,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3" fill="currentColor" fill-opacity="0.18"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/><path d="M12 15l2 2 4-4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-sql-formatter"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -880,11 +735,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M7 6v12M17 6v12M12 8v8M9.5 10.5l5 3M9.5 13.5l5-3"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-regex-tester"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -898,11 +749,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M8 11V7a4 4 0 018 0v4M12 15v2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-password-generator"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -916,11 +763,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><rect x="7" y="7" width="3" height="3"/><rect x="14" y="7" width="3" height="3"/><rect x="7" y="14" width="3" height="3"/><path d="M14 14h3v3h-3z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-uuid-generator"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -934,11 +777,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="currentColor" fill-opacity="0.18"/><path d="M9 12l2 2 4-4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-hash-generator"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -952,11 +791,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" fill="currentColor" fill-opacity="0.18"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-jwt-decoder"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -970,11 +805,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8" fill="currentColor" fill-opacity="0.18"/><path d="M12 9v4l2.5 2M10 2h4M12 2v3"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-timestamp-converter"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -988,11 +819,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="M12 14a2.5 2.5 0 102.5 2.5"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-cron-generator"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -1006,11 +833,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M6 9h6M9 9v8M14 15c.5.7 1.2 1 2 1s1.5-.4 1.5-1-.5-.9-1.5-1.2l-.5-.2c-1.3-.4-2-1-2-2.1 0-1.3 1-2.2 2.5-2.2 1 0 1.8.4 2.3 1"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-json-to-typescript"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -1024,11 +847,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.18"/><path d="M12 3a9 9 0 019 9h-9V3z" fill="currentColor" fill-opacity="0.35"/><circle cx="12" cy="12" r="3"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-color-converter"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -1042,11 +861,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M3 15l12-12M3 21l18-18M9 21l12-12"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-css-gradient"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -1060,11 +875,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2" fill="currentColor" fill-opacity="0.18" stroke-dasharray="2 2"/><rect x="3" y="3" width="13" height="13" rx="2" fill="currentColor" fill-opacity="0.3"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-css-box-shadow"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -1078,11 +889,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.18"/><path d="M9 8h6M9 12h6M9 16h6M8 8l-1 8M17 8l-1 8"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-number-converter"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -1096,11 +903,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h20M7 9v6M12 7v10M17 9v6"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-length-converter"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1114,11 +917,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-8-5l4-8 4 8m4-8l4 8"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-weight-converter"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1132,11 +931,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-temperature-converter"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1150,11 +945,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h18v18H3zM9 3v18M3 9h18"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-area-converter"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1168,11 +959,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-volume-converter"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1186,11 +973,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 14l4-4m-8 2a7 7 0 1 1 12 0 7 7 0 0 1-12 0z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-speed-converter"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1204,11 +987,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6a8 3 0 0 0 16 0A8 3 0 0 0 4 6m0 6a8 3 0 0 0 16 0M4 18a8 3 0 0 0 16 0"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-data-converter"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1222,11 +1001,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zm0-14v4l3 3"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-time-converter"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1240,11 +1015,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-pressure-converter"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1258,11 +1029,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-energy-converter"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1276,11 +1043,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 21H3V3m18 18A18 18 0 0 0 3 3"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-angle-converter"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1294,11 +1057,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82zM7 7h.01"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-discount-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1312,11 +1071,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-tax-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1330,11 +1085,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M7 16l4-4 4 4 6-6"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-interest-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1348,11 +1099,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 22h12M4 9h10M4 5h10a2 2 0 0 1 2 2v15H3V7a2 2 0 0 1 2-2zm14 4h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-fuel-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1366,11 +1113,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h20v14H2zM16 3H8v4h8zM12 12v4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-salary-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1384,11 +1127,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM9 22V12h6v10"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-mortgage-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1402,11 +1141,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 4H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zM16 2v4M8 2v4M3 10h18"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-date-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1420,11 +1155,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h4v4H6zm8 0h4v4h-4zm-8 8h4v4H6zm8 0h4v4h-4z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-ratio-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1438,11 +1169,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5zM6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-gpa-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1456,11 +1183,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8zm1-13h-2v6l5.25 3.15.75-1.23-4-2.42z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-world-clock"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1474,11 +1197,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8zm0-13a1 1 0 0 0-1 1v4a1 1 0 0 0 .29.71l2.5 2.5a1 1 0 0 0 1.42-1.42L13 11.41V8a1 1 0 0 0-1-1z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-stopwatch"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -1492,11 +1211,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2v14a2 2 0 0 0 2 2h14M18 22V8a2 2 0 0 0-2-2H2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-crop-image"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -1510,11 +1225,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-rotate-image"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -1528,11 +1239,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 14.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0zm1.75-6.5a2.75 2.75 0 1 0-3.5 2.63V13h1.5v-1.12a1.25 1.25 0 1 1 2-1z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-watermark-image"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -1546,11 +1253,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0z M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-exif-viewer"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -1564,11 +1267,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M14 13l2-2 4 4M3 17l5-5 4 4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-image-base64"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -1582,11 +1281,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C6.49 2 2 6.49 2 12s4.49 10 10 10c1.38 0 2.5-1.12 2.5-2.5 0-.61-.23-1.2-.64-1.67-.08-.1-.13-.21-.13-.33 0-.28.22-.5.5-.5H16c3.31 0 6-2.69 6-6 0-4.96-4.49-9-10-9z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-color-picker"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -1600,11 +1295,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h18v18H3z M8 8h8v8H8z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-favicon-generator"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -1618,11 +1309,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h8v8H3z M13 3h8v8H13z M3 13h8v8H3z M13 13h8v8H13z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-photo-collage"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -1636,11 +1323,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-3 8a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm6 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm-3 8a5.5 5.5 0 0 1-4.75-2.75l1.3-.75A4 4 0 0 0 12 16.5a4 4 0 0 0 3.45-2l1.3.75A5.5 5.5 0 0 1 12 18z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-meme-generator"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -1654,11 +1337,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-social-media-resizer"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -1672,11 +1351,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-image-effects"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -1690,11 +1365,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v4m0 4h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-image-info"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -1708,11 +1379,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-passport-photo"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -1726,11 +1393,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M8 9h8M12 9v8M10 17h4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-add-text-image"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -1744,11 +1407,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-pdf" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" fill="currentColor" fill-opacity="0.18"/><path d="M14 2v6h6"/><path d="M9 13l2-2 2 2M11 11v6M15 15l-2 2-2-2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-reorder-pdf"></use></svg></span>
 
     <span class="card-badge">PDF</span>
 
@@ -1762,11 +1421,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-pdf" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" fill="currentColor" fill-opacity="0.18"/><path d="M14 2v6h6"/><rect x="8" y="13" width="8" height="5" rx="1.5" fill="currentColor" fill-opacity="0.25"/><path d="M10 16h4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-pdf-page-numbers"></use></svg></span>
 
     <span class="card-badge">PDF</span>
 
@@ -1780,11 +1435,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-pdf" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" fill="currentColor" fill-opacity="0.18"/><path d="M14 2v6h6"/><rect x="6" y="11" width="12" height="5" rx="1" transform="rotate(-15 12 13.5)" stroke-dasharray="2 2" fill="currentColor" fill-opacity="0.2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-pdf-watermark"></use></svg></span>
 
     <span class="card-badge">PDF</span>
 
@@ -1798,11 +1449,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-pdf" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" fill="currentColor" fill-opacity="0.18"/><path d="M14 2v6h6"/><circle cx="12" cy="15" r="3" fill="currentColor" fill-opacity="0.25"/><path d="M12 14v2M12 12h.01"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-pdf-info"></use></svg></span>
 
     <span class="card-badge">PDF</span>
 
@@ -1816,11 +1463,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-pdf" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" fill="currentColor" fill-opacity="0.18"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-pdf-text"></use></svg></span>
 
     <span class="card-badge">PDF</span>
 
@@ -1834,11 +1477,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-pdf" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" fill="currentColor" fill-opacity="0.18"/><path d="M14 2v6h6"/><path d="M9 11v6h6" stroke-dasharray="2 1"/><path d="M8 13h8"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-pdf-crop"></use></svg></span>
 
     <span class="card-badge">PDF</span>
 
@@ -1852,11 +1491,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-pdf" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="currentColor" fill-opacity="0.18"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13" stroke-width="2.2"/><line x1="16" y1="17" x2="8" y2="17" stroke-width="2.2"/><polyline points="10 9 9 9 8 9" stroke-width="2.2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-pdf-to-text"></use></svg></span>
 
     <span class="card-badge new">New</span>
 
@@ -1870,11 +1505,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><circle cx="11" cy="11" r="4"/><path d="M14 14l5 5"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-file-info"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -1888,11 +1519,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-csv-viewer"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -1906,11 +1533,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M8 7h8l-2-2m2 2l-2 2M16 17H8l2 2m-2-2l2-2"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-tsv-csv"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -1924,11 +1547,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8v13H3V8" fill="currentColor" fill-opacity="0.18"/><path d="M1 3h22v5H1z"/><path d="M10 12h4v3h-4z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-gzip-tool"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -1942,11 +1561,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M7 8l-3 4 3 4M17 8l3 4-3 4M13 7l-2 10"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-data-uri"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -1960,11 +1575,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M6 7v10M9 7v10M12 7v10M14 7v10M17 7v10M18 7v10"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-barcode-generator"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -1978,11 +1589,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2" fill="currentColor" fill-opacity="0.18"/><path d="M8 7h8M8 11h8M8 15h4M15 15h1"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-invoice-generator"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -1996,11 +1603,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l3-2 3 2 3-2 3 2 4-2V2H4z" fill="currentColor" fill-opacity="0.18"/><path d="M8 7h8M8 11h6M8 15h8"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-receipt-generator"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -2014,11 +1617,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2" fill="currentColor" fill-opacity="0.18"/><circle cx="9" cy="8" r="2" fill="currentColor"/><path d="M13 7h4M13 10h4M7 14h10M7 17h8"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-resume-builder"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -2032,11 +1631,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="currentColor" fill-opacity="0.18"/><circle cx="8" cy="11" r="2" fill="currentColor"/><path d="M12 9h6M12 13h4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-business-card"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -2050,11 +1645,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" fill="currentColor" fill-opacity="0.18"/><circle cx="12" cy="11" r="3" fill="currentColor" fill-opacity="0.25"/><path d="M10 14l-1 4 3-2 3 2-1-4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-certificate-maker"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -2068,11 +1659,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4l-4 4-9 9-4 1 1-4 9-9 4-4a2.8 2.8 0 114 4z" fill="currentColor" fill-opacity="0.18"/><path d="M3 21c3-2 5-1 8-3"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-signature-maker"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -2086,11 +1673,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" fill="currentColor" fill-opacity="0.18"/><circle cx="8" cy="9" r="2" fill="currentColor"/><path d="M12 9h5M6 14h12"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-social-post-maker"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -2104,11 +1687,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3" fill="currentColor" fill-opacity="0.18"/><circle cx="8" cy="10" r="2" fill="currentColor"/><path d="M21 16l-5-5-4 4-2-2-7 7"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-og-image-maker"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -2122,11 +1701,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="currentColor" fill-opacity="0.18"/><path d="M20 20l-4-4M8 11h6M8 8h3"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-search-preview"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -2140,11 +1715,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z" fill="currentColor" fill-opacity="0.18"/><circle cx="7" cy="7" r="2" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-keyword-density"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -2158,11 +1729,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="3" fill="currentColor" fill-opacity="0.18"/><circle cx="9" cy="13" r="1.5" fill="currentColor"/><circle cx="15" cy="13" r="1.5" fill="currentColor"/><path d="M12 4v4M9 4h6M10 17h4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-robots-generator"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -2176,11 +1743,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="4" rx="1" fill="currentColor" fill-opacity="0.25"/><rect x="3" y="15" width="5" height="4" rx="1"/><rect x="10" y="15" width="5" height="4" rx="1"/><rect x="17" y="15" width="5" height="4" rx="1"/><path d="M12 7v4M5 11h14v4M5 15v-4M12 15v-4M19 15v-4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-sitemap-generator"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -2194,11 +1757,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M8 9l-3 3 3 3M16 9l3 3-3 3M13 7l-2 10"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-meta-tags-generator"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -2212,11 +1771,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M8 9l-3 3 3 3"/><path d="M16 9l3 3-3 3"/><path d="M13 7l-2 10"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-html-formatter"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -2230,11 +1785,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M8 7h8M8 12h5M8 17h8"/><circle cx="5" cy="7" r="1" fill="currentColor"/><circle cx="5" cy="12" r="1" fill="currentColor"/><circle cx="5" cy="17" r="1" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-css-formatter"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -2248,11 +1799,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><circle cx="7" cy="7" r="2" fill="currentColor"/><circle cx="17" cy="7" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 7h6M7 9v8h8"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-json-tree-viewer"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -2266,11 +1813,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M12 7v10M9 9h6M9 15h6"/><circle cx="12" cy="12" r="3" fill="currentColor" fill-opacity="0.25"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-tip-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -2284,11 +1827,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M12 3v18M7 8l-3 3 3 3M17 8l3 3-3 3"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-split-bill-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -2302,11 +1841,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M6 8l4 8 4-8"/><path d="M16 12h4M18 10v4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-vat-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -2320,11 +1855,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M9 12l2 2 4-4M7 4h10a2 2 0 012 2v12a2 2 0 01-2 2H7a2 2 0 01-2-2V6a2 2 0 012-2z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-grade-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -2338,11 +1869,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.18"/><path d="M12 7v5l3 2"/><path d="M3 12h18M12 3a15.3 15.3 0 014 9 15.3 15.3 0 01-4 9 15.3 15.3 0 01-4-9 15.3 15.3 0 014-9z"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-timezone-converter"></use></svg></span>
 
     <span class="card-badge">Time</span>
 
@@ -2356,11 +1883,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8" fill="currentColor" fill-opacity="0.18"/><path d="M12 9v4l3 2"/><path d="M10 2h4M5 5l2 2M19 5l-2 2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-countdown-timer"></use></svg></span>
 
     <span class="card-badge">Time</span>
 
@@ -2374,11 +1897,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M5 12.5a10 10 0 0114 0"/><path d="M8.5 15.5a5 5 0 017 0"/><circle cx="12" cy="18" r="1" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-wifi-qr-code-generator"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -2392,11 +1911,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="14" height="14" rx="2" fill="currentColor" fill-opacity="0.18"/><path d="M8 2h12a2 2 0 012 2v12"/><path d="M5 13l3-3 4 4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-resize-multiple-images"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -2410,11 +1925,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M8 7h8l-2-2m2 2l-2 2"/><path d="M16 17H8l2 2m-2-2l2-2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-convert-multiple-images"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -2428,11 +1939,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M4 10h5m0 0V5m0 5L3 4"/><path d="M20 14h-5m0 0v5m0-5l6 6"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-compress-multiple-images"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -2446,11 +1953,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-pdf" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="11" height="14" rx="2" fill="currentColor" fill-opacity="0.18"/><rect x="9" y="8" width="11" height="14" rx="2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-duplicate-pdf-pages"></use></svg></span>
 
     <span class="card-badge">PDF</span>
 
@@ -2464,11 +1967,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><circle cx="7" cy="8" r="1" fill="currentColor"/><circle cx="12" cy="8" r="1" fill="currentColor"/><circle cx="17" cy="8" r="1" fill="currentColor"/><path d="M7 14l3 4m0-4l-3 4M14 14h4M14 18h4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-scientific-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -2482,11 +1981,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M16 8h4v4m0-4l-6 6M8 16H4v-4m0 4l6-6"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-random-number-generator"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -2500,11 +1995,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8" fill="currentColor" fill-opacity="0.18"/><path d="M12 9v4l2 2"/><path d="M12 5V2M10 2h4M8 4l2 1M16 4l-2 1"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-pomodoro-timer"></use></svg></span>
 
     <span class="card-badge">Time</span>
 
@@ -2518,11 +2009,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M8 9H5v6h3l5 4V5L8 9z"/><path d="M16 9a4 4 0 010 6M18 7a7 7 0 010 10"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-text-to-speech"></use></svg></span>
 
     <span class="card-badge">Audio</span>
 
@@ -2536,11 +2023,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M12 4l3 6h6l-5 4 2 6-6-4-6 4 2-6-5-4h6z" fill="currentColor" fill-opacity="0.25"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-random-picker"></use></svg></span>
 
     <span class="card-badge">Productivity</span>
 
@@ -2554,11 +2037,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4" fill="currentColor" fill-opacity="0.18"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/><circle cx="16" cy="8" r="1.5" fill="currentColor"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><circle cx="8" cy="16" r="1.5" fill="currentColor"/><circle cx="16" cy="16" r="1.5" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-dice-roller"></use></svg></span>
 
     <span class="card-badge">Productivity</span>
 
@@ -2572,11 +2051,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.18"/><path d="M12 7v10M9 9.5a3 3 0 016 0c0 2-3 2.5-3 4.5"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-coin-flip"></use></svg></span>
 
     <span class="card-badge">Productivity</span>
 
@@ -2590,11 +2065,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M12 4c2 3 5 5 5 9a5 5 0 01-10 0c0-4 3-6 5-9z" fill="currentColor" fill-opacity="0.25"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-calorie-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -2608,11 +2079,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M6 10h2M10 10h2M14 10h2M18 10h0M7 14h10"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-typing-speed-test"></use></svg></span>
 
     <span class="card-badge">Productivity</span>
 
@@ -2626,11 +2093,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="6" r="3" fill="currentColor" fill-opacity="0.18"/><path d="M6 21v-4a6 6 0 0112 0v4M4 14h16"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-body-fat-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -2644,11 +2107,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" fill="currentColor" fill-opacity="0.18"/><circle cx="16" cy="8" r="1" fill="currentColor"/><circle cx="19" cy="5" r="0.8" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-sleep-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -2662,11 +2121,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M12 7a4 4 0 00-4 4c0 3 4 6 4 6s4-3 4-6a4 4 0 00-4-4z" fill="currentColor" fill-opacity="0.25"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-pregnancy-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -2680,11 +2135,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M6 12h12M9 7h2M13 17h2"/><circle cx="10" cy="7" r="1.5" fill="currentColor"/><circle cx="14" cy="17" r="1.5" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-fraction-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -2698,11 +2149,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.18"/><path d="M12 12l4-4M8 12a4 4 0 018 0"/><path d="M6 18h12"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-speed-distance-time"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -2716,11 +2163,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M7 16l4-4 3 3 5-6M19 9v4h-4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-investment-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -2734,11 +2177,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M7 14l3-3 3 2 4-5M17 8h-4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-retirement-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -2752,11 +2191,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M12 7l1.5 3 3.5.5-2.5 2.5.5 3.5-3-1.5-3 1.5.5-3.5-2.5-2.5 3.5-.5z" fill="currentColor" fill-opacity="0.25"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-zakat-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -2770,11 +2205,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M13 3L6 14h6l-1 7 8-11h-6l1-7z" fill="currentColor" fill-opacity="0.25"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-electricity-bill-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -2788,11 +2219,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M7 17v-4M12 17v-8M17 17v-6M4 19h16"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-statistics-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -2806,11 +2233,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M7 9h2v6M14 9h3v6h-3M14 12h2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-number-to-words"></use></svg></span>
 
     <span class="card-badge">Text</span>
 
@@ -2824,11 +2247,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.18"/><path d="M13 3L4 14h7l-1 7 9-11h-7l1-7z" fill="currentColor" fill-opacity="0.25"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-reaction-time-test"></use></svg></span>
 
     <span class="card-badge">Productivity</span>
 
@@ -2842,11 +2261,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="7" fill="currentColor" fill-opacity="0.18"/><path d="M12 3v6M12 6h4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-click-speed-test"></use></svg></span>
 
     <span class="card-badge">Productivity</span>
 
@@ -2860,11 +2275,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2" fill="currentColor" fill-opacity="0.18"/><path d="M8 10V7a4 4 0 118 0v3M12 14v3"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-password-strength-checker"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -2878,11 +2289,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4" fill="currentColor" fill-opacity="0.18"/><path d="M5 21v-2a7 7 0 0114 0v2M17 11l2 2 4-4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-random-name-generator"></use></svg></span>
 
     <span class="card-badge">Productivity</span>
 
@@ -2896,11 +2303,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" fill="currentColor" fill-opacity="0.25"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-love-calculator"></use></svg></span>
 
     <span class="card-badge">Productivity</span>
 
@@ -2914,11 +2317,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M7 8h10M7 12h10M7 16h6M17 14l2 2-2 2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-text-repeater"></use></svg></span>
 
     <span class="card-badge">Text</span>
 
@@ -2932,11 +2331,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8" fill="currentColor" fill-opacity="0.18"/><path d="M12 9v4l2.5 1.5M4 4l3 3M20 4l-3 3M12 4V2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-alarm-clock"></use></svg></span>
 
     <span class="card-badge">Time</span>
 
@@ -2950,11 +2345,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21l4-17h4l4 17H6z" fill="currentColor" fill-opacity="0.18"/><path d="M12 17l4-9M12 21v-4"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-metronome"></use></svg></span>
 
     <span class="card-badge">Audio</span>
 
@@ -2968,11 +2359,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M5 12c2.5-6 4.5-6 7 0s4.5 6 7 0"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-tone-generator"></use></svg></span>
 
     <span class="card-badge">Audio</span>
 
@@ -2986,11 +2373,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><circle cx="6" cy="18" r="2"/><circle cx="6" cy="6" r="2"/><path d="M8 7.5l10 9M8 16.5l10-9"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-audio-cutter"></use></svg></span>
 
     <span class="card-badge">Audio</span>
 
@@ -3004,11 +2387,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M4 14l5-5 4 4 3-3 4 4"/><circle cx="9" cy="8" r="1.5" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-webp-to-png"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -3022,11 +2401,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="8" height="16" rx="2" fill="currentColor" fill-opacity="0.18"/><rect x="13" y="4" width="8" height="16" rx="2"/><path d="M7 11h2M17 11h2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-merge-images"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -3040,11 +2415,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.18"/><path d="M12 3v18a9 9 0 000-18z" fill="currentColor" fill-opacity="0.3"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-color-contrast-checker"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -3058,11 +2429,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-dev" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><circle cx="7" cy="8" r="2" fill="currentColor"/><circle cx="12" cy="8" r="2"/><circle cx="17" cy="8" r="2"/><circle cx="9.5" cy="15" r="2"/><circle cx="14.5" cy="15" r="2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-color-palette-generator"></use></svg></span>
 
     <span class="card-badge">Developer</span>
 
@@ -3076,11 +2443,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M16 2v4M8 2v4M3 10h18"/><circle cx="12" cy="15" r="2" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-period-tracker"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -3094,11 +2457,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="currentColor" fill-opacity="0.25"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-power-converter"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -3112,11 +2471,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M2 12c3-8 5-8 8 0s5 8 8 0 3-8 4-8"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-frequency-converter"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -3130,11 +2485,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4M10 12l4-2.5v5L10 12z" fill="currentColor" fill-opacity="0.25"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-gif-maker"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -3148,11 +2499,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M4 12h16M12 4v16"/><path d="M7 16c2-8 3-8 5 0s3 8 5 0"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-equation-solver"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -3203,5 +2550,6 @@
 
 <script src="/js/tools-index.v4.js?v=4.3" defer></script><script src="/js/common.v2.js?v=4.7" defer></script>
 
+<script src="/vendor/gsap.min.js" defer></script><script src="/vendor/ScrollTrigger.min.js" defer></script><script src="/js/glass-motion.v5.js?v=5.0" defer></script>
 </body></html>
 

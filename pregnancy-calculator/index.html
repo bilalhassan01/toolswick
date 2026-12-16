@@ -31,6 +31,8 @@
 
 
 <link rel="stylesheet" href="/css/site.v2.css?v=4.7">
+<link rel="stylesheet" href="/toolswick-glass/glass.css">
+<link rel="stylesheet" href="/css/glass-theme.v5.css?v=5.0">
 
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Pregnancy Due Date Calculator", "url": "https://toolswick.com/pregnancy-calculator/", "description": "Calculate your estimated baby due date, conception date, and current trimester based on your last menstrual period (LMP) or ultrasound date.", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Toolswick", "url": "https://toolswick.com/"}}</script>
@@ -130,6 +132,19 @@
   <button type="button" class="mobile-sb-btn" id="mobileSbBtn" aria-label="Open navigation menu">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
   </button>
+  <a class="tw-top-brand" href="/" aria-label="Toolswick Home">
+    <div class="tw-top-brand-ic">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+    </div>
+    <span class="tw-top-brand-name">Toolswick</span>
+  </a>
+  <nav class="tw-top-links" aria-label="Quick categories">
+    <a href="/">All</a>
+    <a href="/pdf-tools/">PDF</a>
+    <a href="/image-tools/">Images</a>
+    <a href="/developer-data/">Dev</a>
+    <a href="/calculators/">Calc</a>
+  </nav>
   <div class="find-wrap">
     <svg class="find-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
     <input id="globalToolFinder" class="f" type="search" placeholder="Find a tool: compress pdf, image, json, loan..." autocomplete="off" aria-label="Find any tool">
@@ -162,11 +177,7 @@
   <div class="desk-title-row">
     <div class="tool-header-title-row">
 
-      <div class="tool-header-icon-box cat-calc" aria-hidden="true">
-
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M12 7a4 4 0 00-4 4c0 3 4 6 4 6s4-3 4-6a4 4 0 00-4-4z" fill="currentColor" fill-opacity="0.25"/></svg>
-
-      </div>
+      <span class="twg-icon" aria-hidden="true" style="--twg-size:68px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-pregnancy-calculator"></use></svg></span>
 
       <div>
 
@@ -289,11 +300,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M16 2v4M8 2v4M3 10h18"/><circle cx="12" cy="15" r="2" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-period-tracker"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -307,11 +314,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M3 9h18" stroke-width="2"/><path d="M8 2v4M16 2v4" stroke-width="2.2"/><circle cx="12" cy="15" r="3.5" fill="currentColor" fill-opacity="0.3"/><polyline points="12 13.5 12 15 13.5 15" stroke-width="1.8"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-age-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -325,11 +328,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 4H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zM16 2v4M8 2v4M3 10h18"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-date-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -343,11 +342,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-calc" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" fill="currentColor" fill-opacity="0.18"/><circle cx="16" cy="8" r="1" fill="currentColor"/><circle cx="19" cy="5" r="0.8" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-sleep-calculator"></use></svg></span>
 
     <span class="card-badge">Calculators</span>
 
@@ -398,5 +393,6 @@
 
 <script src="/js/tools-index.v4.js?v=4.3" defer></script><script src="/js/common.v2.js?v=4.7" defer></script><script src="/js/pregnancy-calculator.v2.js?v=4.3" defer></script>
 
+<script src="/vendor/gsap.min.js" defer></script><script src="/vendor/ScrollTrigger.min.js" defer></script><script src="/js/glass-motion.v5.js?v=5.0" defer></script>
 </body></html>
 

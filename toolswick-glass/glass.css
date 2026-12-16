@@ -1,0 +1,120 @@
+/* Toolswick Glass 1.0. Use a theme attribute on the application root or on a local region. */
+[data-twg-theme="dark"] { color-scheme: dark }
+:root, [data-twg-theme="dark"] {
+  --twg-paper:#0e0e0f;
+  --twg-panel:#1b1a1b;
+  --twg-deep:#121213;
+  --twg-text:#f7f5f2;
+  --twg-muted:#bbb6b2;
+  --twg-line:rgba(255,255,255,.126);
+  --twg-sheen:rgba(255,250,245,.045);
+  --twg-warm:#ecc99c;
+  --twg-focus:#f2ce9e;
+  --twg-accent-edge:rgba(255,216,166,.48);
+  --twg-ink:#fff7eb;
+  --twg-detail:#f3cd9c;
+  --twg-lens:url("lens-dark.svg");
+  --twg-cta-ink:#231e19;
+  --twg-cta:linear-gradient(174deg,#fffdfa 2%,#ece1d2 55%,#f5eada 91%,#dfceba);
+  --twg-glass:radial-gradient(74% 66% at 75% 125%,#e5b88552,transparent),linear-gradient(163deg,#464240,#242222 55%,#332e2c);
+  --twg-relief:inset 0 1px 2px #fff8eb60,inset 0 -2px 5px #dfb98e39,0 2px 5px #0005;
+  --twg-pit:inset 0 2px 4px #0006,0 1px 0 #ffffff0d;
+  --twg-overlay:#090807b8;
+}
+[data-twg-theme="light"] {
+  color-scheme: light;
+  --twg-paper:#f3f0eb;
+  --twg-panel:#faf8f5;
+  --twg-deep:#eeeae5;
+  --twg-text:#27221e;
+  --twg-muted:#675f56;
+  --twg-line:rgba(76,54,32,.153);
+  --twg-sheen:#ffffff77;
+  --twg-warm:#825526;
+  --twg-focus:#895319;
+  --twg-accent-edge:rgba(130,85,38,.56);
+  --twg-ink:#33291f;
+  --twg-detail:#84511f;
+  --twg-lens:url("lens-light.svg");
+  --twg-cta-ink:#fffbf4;
+  --twg-cta:linear-gradient(170deg,#4c4641,#252321 55%,#49423b);
+  --twg-glass:radial-gradient(75% 55% at 80% 120%,#ffedce88,transparent),linear-gradient(165deg,#fdfbf7,#e7dfd6 60%,#f5eee5);
+  --twg-relief:inset 0 1px 2px #fff,inset 0 -2px 5px #85644329,0 2px 5px #65452227;
+  --twg-pit:inset 0 2px 4px #69564023,0 1px 0 #ffffffe5;
+  --twg-overlay:#30231765;
+}
+.twg-icon,.twg-mark {
+  display:inline-grid;place-items:center;flex:none;vertical-align:middle;
+  grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);
+  width:var(--twg-size,52px);height:var(--twg-size,52px);padding:0;
+  box-sizing:border-box;pointer-events:none;line-height:0;
+}
+.twg-icon {
+  background:var(--twg-lens) center/contain no-repeat;
+}
+.twg-icon>svg,.twg-mark>svg {
+  display:block;max-width:none;max-height:none;margin:0;padding:0;
+  stroke:var(--twg-ink);color:var(--twg-detail);fill:none;
+  width:52%;height:52%;transform:translateY(-1.92308%);
+}
+.twg-mark{width:var(--twg-size,19px);height:var(--twg-size,19px)}
+.twg-mark>svg{width:100%;height:100%;transform:none;color:inherit;stroke:currentColor}
+.twg-surface{
+  background-color:var(--twg-paper);color:var(--twg-text);
+  font-family:Inter,"Segoe UI",system-ui,sans-serif;
+}
+.twg-card,.twg-panel {
+  border:1px solid var(--twg-line);border-radius:20px;
+  background:linear-gradient(148deg,var(--twg-sheen),transparent 57%),var(--twg-panel);
+  color:var(--twg-text);padding:20px;
+}
+.twg-card {
+  text-decoration:none;display:flex;align-items:center;gap:15px;
+  transition:border-color .16s,transform .16s,box-shadow .16s;
+}
+.twg-card .twg-icon{transition:transform .2s ease}
+.twg-button,.twg-chip {
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  min-height:44px;padding:0 18px;color:var(--twg-text);border:1px solid var(--twg-line);
+  border-radius:999px;background:var(--twg-glass);box-shadow:var(--twg-relief);
+  font:inherit;font-size:14px;font-weight:550;text-decoration:none;cursor:pointer;
+  transition:filter .15s,transform .15s;
+}
+.twg-button[data-primary]{background:var(--twg-cta);color:var(--twg-cta-ink)}
+.twg-button[data-round]{width:44px;padding:0}
+.twg-button:disabled{opacity:.53;cursor:default}
+.twg-chip:not([aria-pressed="true"]){box-shadow:none;background:transparent;border-color:transparent;color:var(--twg-muted)}
+.twg-chip{min-height:40px;font-size:13px;padding:0 15px;white-space:nowrap}
+.twg-field,.twg-track{
+  min-height:44px;box-sizing:border-box;display:flex;align-items:center;gap:10px;
+  padding:0 14px;background:var(--twg-deep);box-shadow:var(--twg-pit);
+  color:var(--twg-muted);border-radius:12px;border:1px solid var(--twg-line);
+}
+.twg-field input{
+  min-width:0;width:100%;border:0;background:transparent;color:var(--twg-text);
+  outline:none;font:inherit;font-size:15px;line-height:1.4;
+}
+.twg-field input::placeholder{color:var(--twg-muted);opacity:.88}
+.twg-track{display:inline-flex;gap:3px;border-radius:999px;padding:3px}
+.twg-track>*{box-sizing:border-box}
+.twg-track .twg-chip{min-height:36px}
+:is(.twg-card,.twg-button,.twg-chip):focus-visible,.twg-field:focus-within,
+.twg-surface :is(a,button,select,summary):focus-visible {
+  outline:2px solid var(--twg-focus);outline-offset:3px;
+}
+@media(hover:hover){
+ .twg-card:hover{transform:translateY(-2px);border-color:var(--twg-accent-edge);box-shadow:0 8px 19px #00000012}
+ .twg-card:hover .twg-icon{transform:scale(1.04)}
+ .twg-button:hover:enabled,.twg-chip:hover{filter:brightness(1.09);color:var(--twg-text)}
+ .twg-button[data-primary]:hover:enabled{color:var(--twg-cta-ink)}
+}
+.twg-button:active:enabled,.twg-chip:active{transform:translateY(1px);box-shadow:var(--twg-pit)}
+@media(prefers-reduced-motion:reduce){
+ .twg-card,.twg-card .twg-icon,.twg-button,.twg-chip{transition:none!important;transform:none!important}
+}
+@media(forced-colors:active){
+ .twg-icon{background:none;border:1px solid ButtonText;border-radius:50%}
+ .twg-icon>svg{color:ButtonText;stroke:ButtonText}
+ .twg-chip[aria-pressed="true"]{outline:2px solid Highlight}
+}
+

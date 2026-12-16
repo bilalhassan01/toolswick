@@ -505,6 +505,7 @@
     function applyTheme(theme) {
       var mode = theme === "dark" ? "dark" : "light";
       html.setAttribute("data-theme", mode);
+      html.setAttribute("data-twg-theme", mode);
       segBtns.forEach(function (b) {
         b.classList.toggle("on", b.getAttribute("data-theme-pick") === mode);
       });

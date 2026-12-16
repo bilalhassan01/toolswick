@@ -31,6 +31,8 @@
 
 
 <link rel="stylesheet" href="/css/site.v2.css?v=4.7">
+<link rel="stylesheet" href="/toolswick-glass/glass.css">
+<link rel="stylesheet" href="/css/glass-theme.v5.css?v=5.0">
 
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Batch Image Resizer", "url": "https://toolswick.com/resize-multiple-images/", "description": "Resize multiple JPG, PNG, and WebP images simultaneously in your browser. Set custom dimensions or percentages and download all as a ZIP file.", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Toolswick", "url": "https://toolswick.com/"}}</script>
@@ -130,6 +132,19 @@
   <button type="button" class="mobile-sb-btn" id="mobileSbBtn" aria-label="Open navigation menu">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
   </button>
+  <a class="tw-top-brand" href="/" aria-label="Toolswick Home">
+    <div class="tw-top-brand-ic">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+    </div>
+    <span class="tw-top-brand-name">Toolswick</span>
+  </a>
+  <nav class="tw-top-links" aria-label="Quick categories">
+    <a href="/">All</a>
+    <a href="/pdf-tools/">PDF</a>
+    <a href="/image-tools/">Images</a>
+    <a href="/developer-data/">Dev</a>
+    <a href="/calculators/">Calc</a>
+  </nav>
   <div class="find-wrap">
     <svg class="find-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
     <input id="globalToolFinder" class="f" type="search" placeholder="Find a tool: compress pdf, image, json, loan..." autocomplete="off" aria-label="Find any tool">
@@ -162,11 +177,7 @@
   <div class="desk-title-row">
     <div class="tool-header-title-row">
 
-      <div class="tool-header-icon-box cat-image" aria-hidden="true">
-
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="14" height="14" rx="2" fill="currentColor" fill-opacity="0.18"/><path d="M8 2h12a2 2 0 012 2v12"/><path d="M5 13l3-3 4 4"/></svg>
-
-      </div>
+      <span class="twg-icon" aria-hidden="true" style="--twg-size:68px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-resize-multiple-images"></use></svg></span>
 
       <div>
 
@@ -325,11 +336,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M15 3h6v6m-6 0l6-6" stroke-width="2.2"/><path d="M9 21H3v-6m6 0l-6 6" stroke-width="2.2"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-resize-image"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -343,11 +350,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M4 10h5m0 0V5m0 5L3 4"/><path d="M20 14h-5m0 0v5m0-5l6 6"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-compress-multiple-images"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -361,11 +364,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M8 7h8l-2-2m2 2l-2 2"/><path d="M16 17H8l2 2m-2-2l2-2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-convert-multiple-images"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -379,11 +378,7 @@
 
   <div class="card-top-row">
 
-    <div class="card-icon-box cat-image" aria-hidden="true">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2v14a2 2 0 0 0 2 2h14M18 22V8a2 2 0 0 0-2-2H2"/></svg>
-
-    </div>
+    <span class="twg-icon" aria-hidden="true" style="--twg-size:52px"><svg viewBox="0 0 24 24" focusable="false"><use href="/toolswick-glass/icons.svg#twg-crop-image"></use></svg></span>
 
     <span class="card-badge">Image</span>
 
@@ -434,5 +429,6 @@
 
 <script src="/js/tools-index.v4.js?v=4.3" defer></script><script src="/js/common.v2.js?v=4.7" defer></script><script src="/vendor/jszip.min.js" defer></script><script src="/js/batch-resize-images.v2.js?v=4.3" defer></script>
 
+<script src="/vendor/gsap.min.js" defer></script><script src="/vendor/ScrollTrigger.min.js" defer></script><script src="/js/glass-motion.v5.js?v=5.0" defer></script>
 </body></html>
 
