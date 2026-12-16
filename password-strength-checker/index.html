@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Password Strength &amp; Entropy Checker | Toolswick</title>
+<meta name="description" content="Use Password Strength Checker online for free directly in your browser. Runs locally in your browser with zero uploads., no watermarks, and no sign-up.">
+<link rel="canonical" href="https://toolswick.com/password-strength-checker/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolswick">
+<meta property="og:title" content="Password Strength &amp; Entropy Checker | Toolswick">
+<meta property="og:description" content="Use Password Strength Checker online for free directly in your browser. Runs locally in your browser with zero uploads., no watermarks, and no sign-up.">
+<meta property="og:url" content="https://toolswick.com/password-strength-checker/">
+<meta property="og:image" content="https://toolswick.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Password Strength &amp; Entropy Checker | Toolswick">
+<meta name="twitter:description" content="Use Password Strength Checker online for free directly in your browser. Runs locally in your browser with zero uploads., no watermarks, and no sign-up.">
+<meta name="twitter:image" content="https://toolswick.com/og-image.png">
+<meta name="theme-color" content="#111827">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>
+(function(){
+  try {
+    var t = localStorage.getItem('toolswick_theme');
+    document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+  } catch(e){ document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+
+
+
+<link rel="stylesheet" href="/css/site.v2.css?v=4.7">
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Password Strength &amp; Entropy", "url": "https://toolswick.com/password-strength-checker/", "description": "Analyze password strength, entropy bits, and estimated brute-force crack time. 100% private analysis conducted purely within your local browser.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Toolswick", "url": "https://toolswick.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is password entropy?", "acceptedAnswer": {"@type": "Answer", "text": "Entropy measures password unpredictability in bits; 60+ bits is considered robust."}}, {"@type": "Question", "name": "Can anyone see the password I test?", "acceptedAnswer": {"@type": "Answer", "text": "No. File zero network calls: evaluation executes 100% on your machine."}}, {"@type": "Question", "name": "What crack time should I aim for?", "acceptedAnswer": {"@type": "Answer", "text": "Centuries, not days. A password that would take an attacker hundreds of years to brute-force gives you a wide safety margin even as guessing hardware gets faster. If the estimate shows hours or weeks, the password needs more length or more variety."}}, {"@type": "Question", "name": "Is a long passphrase better than a short complex password?", "acceptedAnswer": {"@type": "Answer", "text": "Usually yes. Length drives entropy faster than complexity does, so four random words can beat eight mixed characters. A passphrase is also easier to remember, which means you are less likely to write it down or reuse it."}}, {"@type": "Question", "name": "Why does adding one character help so much?", "acceptedAnswer": {"@type": "Answer", "text": "Each character multiplies the number of possible passwords. Adding one letter to a password does not add one more guess for the attacker — it multiplies the whole search space, which is why length is the single most powerful ingredient."}}, {"@type": "Question", "name": "Should I test my actual bank password here?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing you type ever leaves your device, so testing a real password is safe from a network point of view. Even so, good practice is to test a password of the same pattern rather than the exact one, simply so the real secret never exists anywhere except in your head and your password manager."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolswick.com/"}, {"@type": "ListItem", "position": 2, "name": "Developer & Data", "item": "https://toolswick.com/developer-data/"}, {"@type": "ListItem", "position": 3, "name": "Password Strength & Entropy", "item": "https://toolswick.com/password-strength-checker/"}]}</script>
+
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4MNTMKV6S9");window.addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-4MNTMKV6S9";document.head.appendChild(s);});</script>
+</head><body data-cat="developer-data">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="shell">
+<div class="sb-backdrop" id="sbBackdrop"></div>
+<nav class="sb" aria-label="Main" id="sidebar">
+  <a class="brand" href="/" aria-label="Toolswick Desk Home">
+    <div class="brand-ic">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+      </svg>
+    </div>
+    <div class="brand-title">
+      <b>Toolswick</b>
+      <span>Utility Desk &middot; 175 Tools</span>
+    </div>
+  </a>
+
+  <div class="nh">Main</div>
+  <a class="nv" href="/" data-navcat="home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 11h7v9h-7zM4 14h7v6H4z"/></svg>
+    <span class="lab">All Tools</span>
+    <span class="bd">175</span>
+  </a>
+  <a class="nv" href="/sitemap/" data-navcat="sitemap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+    <span class="lab">Directory</span>
+  </a>
+
+  <div class="nh">Files &amp; Media</div>
+  <a class="nv" href="/pdf-tools/" data-navcat="pdf-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+    <span class="lab">PDF Tools</span>
+    <span class="bd">23</span>
+  </a>
+  <a class="nv" href="/image-tools/" data-navcat="image-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="lab">Image Tools</span>
+    <span class="bd">26</span>
+  </a>
+  <a class="nv" href="/audio-tools/" data-navcat="audio-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <span class="lab">Audio Tools</span>
+    <span class="bd">4</span>
+  </a>
+
+  <div class="nh">Data &amp; Math</div>
+  <a class="nv" href="/developer-data/" data-navcat="developer-data">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+    <span class="lab">Developer &amp; Data</span>
+    <span class="bd">50</span>
+  </a>
+  <a class="nv" href="/text-writing/" data-navcat="text-writing">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>
+    <span class="lab">Text &amp; Writing</span>
+    <span class="bd">14</span>
+  </a>
+  <a class="nv" href="/calculators/" data-navcat="calculators">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8" y2="11.01"/><line x1="12" y1="11" x2="12" y2="11.01"/><line x1="16" y1="11" x2="16" y2="11.01"/><line x1="8" y1="15" x2="8" y2="15.01"/><line x1="12" y1="15" x2="12" y2="15.01"/><line x1="16" y1="15" x2="16" y2="19"/></svg>
+    <span class="lab">Calculators</span>
+    <span class="bd">46</span>
+  </a>
+
+  <div class="nh">Utilities</div>
+  <a class="nv" href="/time-date/" data-navcat="time-date">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+    <span class="lab">Time &amp; Date</span>
+    <span class="bd">4</span>
+  </a>
+  <a class="nv" href="/productivity/" data-navcat="productivity">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    <span class="lab">Productivity</span>
+    <span class="bd">8</span>
+  </a>
+
+  <div class="sb-foot">
+    <div style="color:#ffffff;font-weight:600">100% Client-Side</div>
+    <div style="color:#7d879c;margin-top:2px">Browser Sandbox &middot; 0 Uploads</div>
+    <div class="sb-foot-links">
+      <a href="/privacy/">Privacy</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </div>
+  </div>
+</nav>
+<div class="page">
+<div class="top" id="topbar">
+  <button type="button" class="mobile-sb-btn" id="mobileSbBtn" aria-label="Open navigation menu">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <div class="find-wrap">
+    <svg class="find-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+    <input id="globalToolFinder" class="f" type="search" placeholder="Find a tool: compress pdf, image, json, loan..." autocomplete="off" aria-label="Find any tool">
+    <span class="find-kbd">/</span>
+    <div class="find-pop" id="globalFindPop" role="listbox" aria-label="Matching tools"></div>
+  </div>
+  <div class="top-spacer"></div>
+  <span class="top-status-pill"><span class="top-status-dot"></span>0 Uploads &middot; Private</span>
+  <span class="sub">View</span>
+  <div class="seg" role="group" aria-label="Theme mode">
+    <button type="button" class="on" data-theme-pick="light">Desk</button>
+    <button type="button" data-theme-pick="dark">Dark</button>
+  </div>
+</div>
+
+
+
+<main id="main">
+
+  <div class="desk-header">
+  <nav class="crumbs" aria-label="Breadcrumb">
+
+    <a href="/">Home</a> <span>&rsaquo;</span>
+
+    <a href="/developer-data/">Developer &amp; Data</a> <span>&rsaquo;</span>
+
+    <span>Password Strength &amp; Entropy</span>
+
+  </nav>
+  <div class="desk-title-row">
+    <div class="tool-header-title-row">
+
+      <div class="tool-header-icon-box cat-dev" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2" fill="currentColor" fill-opacity="0.18"/><path d="M8 10V7a4 4 0 118 0v3M12 14v3"/></svg>
+
+      </div>
+
+      <div>
+
+        <h1>Password Strength Checker Online (Fast Developer Tool)</h1>
+
+        <p class="lead">Evaluate password security, entropy bits, and estimated brute-force crack resistance.</p>
+
+      </div>
+
+    </div>
+    <div class="desk-stepper" aria-label="Workflow steps"><div class="desk-step is-active"><i>1</i>Input Data</div><div class="desk-step"><i>2</i>Configure</div><div class="desk-step"><i>3</i>View Result</div></div>
+  </div>
+</div>
+
+
+
+  <section class="tool-section" aria-label="Password Strength &amp; Entropy Workspace">
+
+    
+
+<div class="tool-workspace">
+
+  <div class="card-box" style="max-width:580px;margin:0 auto;padding:24px;">
+
+    <div class="field">
+
+      <label for="pwStrengthInput">Enter Password to Analyze</label>
+
+      <div style="display:flex;gap:8px;">
+
+        <input type="password" id="pwStrengthInput" placeholder="Type password..." style="font-size:1.1rem;flex:1;">
+
+        <button type="button" class="btn ghost" id="pwToggleVisibility">👁 Show</button>
+
+      </div>
+
+    </div>
+
+    <div style="margin-top:14px;">
+
+      <div style="height:10px;background:var(--line);border-radius:5px;overflow:hidden;">
+
+        <div id="pwStrengthBar" style="height:100%;width:0%;transition:all 0.3s;background:#ef4444;"></div>
+
+      </div>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
+
+        <strong id="pwStrengthLabel" style="font-size:1.1rem;color:#ef4444;">Too Short</strong>
+
+        <span id="pwEntropyBits" style="font-size:0.9rem;font-family:monospace;color:var(--muted);">0 bits</span>
+
+      </div>
+
+    </div>
+
+    <div style="border-top:1px solid var(--line);margin-top:16px;padding-top:14px;">
+
+      <span style="font-size:0.85rem;color:var(--muted);">Estimated Brute Force Crack Time:</span>
+
+      <div id="pwCrackTime" style="font-size:1.3rem;font-weight:700;color:var(--pri);margin:4px 0 14px 0;">Instant</div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:0.85rem;">
+
+        <div id="pwCheckLen">● At least 12 characters</div>
+
+        <div id="pwCheckUpper">● Uppercase letters (A-Z)</div>
+
+        <div id="pwCheckLower">● Lowercase letters (a-z)</div>
+
+        <div id="pwCheckNum">● Numbers (0-9)</div>
+
+        <div id="pwCheckSym">● Special symbols (!@#$)</div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+
+  </section>
+
+
+
+  <section class="prose">
+<div class="tk-seo-lead"><strong>Overview:</strong> Use Password Strength Checker online for free directly in your browser. Runs locally in your browser with zero uploads., no watermarks, and no sign-up. Part of the browser-based <a href="/developer-data/">Developer & Data</a> collection.</div>
+
+
+    <div>
+
+      <h2>How to use Password Strength &amp; Entropy</h2>
+
+      <ol><li>Type or paste your password into the input field.</li><li>Review the visual strength meter and entropy calculation.</li><li>Inspect criteria checks (length, uppercase, lowercase, numbers, symbols).</li><li>Read estimated brute-force crack time estimates.</li></ol>
+
+    </div>
+
+    <div>
+
+      <h2>How Password Strength &amp; Entropy runs in your browser</h2>
+
+      <p>Strong passwords resist credential stuffing and brute-force dictionary attacks.</p><p>100% Private: Passwords are never sent across the internet; evaluation runs in local JavaScript.</p>
+
+    </div><div><h2>Why keep Password Strength &amp; Entropy data local</h2><p>A password checker is one tool where the privacy question is not abstract. If you type a real password into a website that sends it to a server, you have just handed your secret to a stranger and hoped they delete it. That is exactly the wrong way to test a password. This tool is different by design: the analysis runs entirely in local JavaScript on your device, with no network calls at all. Your password never leaves the browser tab, is never stored, and is never seen by anyone, which is the only safe way a strength checker can work.</p></div><div><h2>Input and output workflow</h2><p>Type or paste the password you want to test into the input field. The strength meter updates immediately, and an entropy figure in bits appears beside it. Next, read the criteria checks: length, uppercase letters, lowercase letters, numbers, and symbols each get a pass or fail, so you can see exactly which ingredient is missing. Finally, look at the estimated crack time, which tells you how long a brute-force attack would need at typical guessing speeds. If the result is weak, change the password and test the new version the same way until the meter and the crack time both look strong.</p></div><div><h2>Methodology and precision</h2><p>The core measure is entropy, expressed in bits. Entropy counts how unpredictable a password is: every extra character and every extra character type multiplies the number of possible combinations an attacker must try. As a rough guide, 60 bits or more counts as reliable. The criteria checks break that number down into plain language, showing whether the password has enough length and a mix of upper and lower case, digits, and symbols. The crack-time estimate turns the abstract maths into something concrete, showing whether a password would fall in minutes, years, or centuries. Because the whole calculation is local, the results appear instantly and the password you typed is gone the moment you close the tab.</p></div><div><h2>Common practical scenarios</h2><p>The most common use is checking a new password before committing to it, whether for email, banking, or a work account. People also test old passwords they have reused for years, to see which ones are worth changing first. Parents and teachers use it to show children why &quot;password123&quot; is not a password at all, with the crack-time estimate doing the convincing. Writers comparing a short complex password against a long passphrase can see which one actually carries more entropy. It is also useful after a data breach notice, when you need to judge whether the password on the affected account was strong enough to buy you time.</p></div>
+
+    <div>
+
+      <h2>Common questions</h2>
+
+      <details><summary>What is password entropy?</summary><p>Entropy measures password unpredictability in bits; 60+ bits is considered reliable.</p></details><details><summary>Can anyone see the password I test?</summary><p>No. File zero network calls: evaluation executes 100% on your machine.</p></details><details><summary>What crack time should I aim for?</summary><p>Centuries, not days. A password that would take an attacker hundreds of years to brute-force gives you a wide safety margin even as guessing hardware gets faster. If the estimate shows hours or weeks, the password needs more length or more variety.</p></details><details><summary>Is a long passphrase better than a short complex password?</summary><p>Usually yes. Length drives entropy faster than complexity does, so four random words can beat eight mixed characters. A passphrase is also easier to remember, which means you are less likely to write it down or reuse it.</p></details><details><summary>Why does adding one character help so much?</summary><p>Each character multiplies the number of possible passwords. Adding one letter to a password does not add one more guess for the attacker, it multiplies the whole search space, which is why length is the single most powerful ingredient.</p></details><details><summary>Should I test my actual bank password here?</summary><p>Nothing you type ever leaves your device, so testing a real password is safe from a network point of view. Even so, good practice is to test a password of the same pattern rather than the exact one, simply so the real secret never exists anywhere except in your head and your password manager.</p></details>
+
+    </div>
+
+  
+<aside class="tk-seo-callout"><strong>Pair this with:</strong> <a href="/color-contrast-checker/">Color Contrast Checker directly</a>, <a href="/color-palette-generator/">Color Palette Generator</a>, and <a href="/svg-to-png/">SVG to PNG</a>.</aside>
+</section>
+
+
+
+<section class="tool-chain-section" aria-label="Next steps">
+  <h2>Continue your workflow</h2>
+  <p>Pair Password Strength with another local utility:</p>
+  <nav class="tool-chain"><a href="/password-generator/">Password Generator</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/hash-generator/">SHA-256 Hash Generator</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/uuid-generator/">UUID Generator</a></nav>
+</section>
+
+  <section class="tool-category-section">
+
+    <h2>More Developer & Data</h2>
+
+    <div class="cards"><a class="card cat-dev" href="/password-generator/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M8 11V7a4 4 0 018 0v4M12 15v2"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>Password Generator</strong>
+
+  <span>Generate cryptographically secure random passwords with customizable length and entropy.</span>
+
+</a><a class="card cat-dev" href="/hash-generator/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="currentColor" fill-opacity="0.18"/><path d="M9 12l2 2 4-4"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>SHA-256 Hash Generator</strong>
+
+  <span>Calculate cryptographic SHA-256 digests for text strings and verify file checksums locally.</span>
+
+</a><a class="card cat-dev" href="/uuid-generator/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><rect x="7" y="7" width="3" height="3"/><rect x="14" y="7" width="3" height="3"/><rect x="7" y="14" width="3" height="3"/><path d="M14 14h3v3h-3z"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>UUID Generator</strong>
+
+  <span>Generate cryptographically random Version 4 UUIDs in bulk with custom formatting.</span>
+
+</a><a class="card cat-dev" href="/base64-tool/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M7 8l-3 4 3 4M17 8l3 4-3 4" stroke-width="2.2"/><circle cx="10.5" cy="12" r="1.2" fill="currentColor"/><circle cx="13.5" cy="12" r="1.2" fill="currentColor"/></svg>
+
+    </div>
+
+    <span class="card-badge new">New</span>
+
+  </div>
+
+  <strong>Base64 Tool</strong>
+
+  <span>Encode/decode text, data URIs, and convert any file to Base64.</span>
+
+</a></div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner"><div class="footer-brand" style="display:flex;justify-content:center;align-items:center;margin-bottom:8px;">
+      <a class="logo" href="/" aria-label="Toolswick Homepage">
+        <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#2f5bff"/>
+          <rect x="7" y="7" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="17" y="7" width="8" height="8" rx="2" fill="#b7c4ff"/>
+          <rect x="17" y="17" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="7" y="17" width="8" height="8" rx="2" fill="#b7c4ff"/>
+        </svg>
+        <span class="logo-text">Toolswick<b>.</b></span>
+      </a>
+    </div>
+    <p class="footer-tagline" style="text-align:center;color:var(--muted);margin:0 0 14px;">Free online tools that run entirely in your browser — no sign-up, no uploads, your files never leave your device.</p>
+    <div class="footer-links" style="display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:18px 28px;margin-bottom:14px;">
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Service</a>
+      <a href="/cookies/">Cookie Policy</a>
+      <a href="/disclaimer/">Disclaimer</a>
+    </div>
+    <nav class="footer-content footer-map" aria-label="Browse tools by category"><div class="footer-col"><h4>Top PDF Tools</h4><div class="footer-links-list"><a href="/merge-pdf/">Merge PDF</a><a href="/split-pdf/">Split PDF</a><a href="/compress-pdf/">Compress PDF</a><a href="/pdf-to-image/">PDF to Image</a><a href="/jpg-to-pdf/">JPG to PDF</a><a href="/pdf-to-text/">PDF to Text</a></div></div><div class="footer-col"><h4>Popular Image Tools</h4><div class="footer-links-list"><a href="/compress-image/">Image Compressor</a><a href="/resize-image/">Image Resizer</a><a href="/crop-image/">Crop Image</a><a href="/convert-to-webp/">Convert to WebP</a><a href="/png-to-jpg/">PNG to JPG</a><a href="/image-base64/">Image to Base64</a></div></div><div class="footer-col"><h4>Developer Essentials</h4><div class="footer-links-list"><a href="/json-formatter/">JSON Formatter</a><a href="/base64-tool/">Base64 Tool</a><a href="/qr-code-generator/">QR Code Generator</a><a href="/regex-tester/">Regex Tester &amp; Debugger</a><a href="/password-generator/">Password Generator</a><a href="/word-counter/">Word Counter</a></div></div><div class="footer-col"><h4>Popular Calculators</h4><div class="footer-links-list"><a href="/percentage-calculator/">Percentage Calculator</a><a href="/age-calculator/">Age Calculator</a><a href="/bmi-calculator/">BMI Calculator</a><a href="/loan-calculator/">Loan Calculator</a><a href="/scientific-calculator/">Scientific Calculator</a><a href="/tax-calculator/">Sales Tax &amp; VAT Calculator</a></div></div></nav>
+    <p style="text-align:center;margin:0 0 14px;"><a href="/sitemap/">Browse all 175 free tools &rarr;</a></p>
+    <div class="footer-bottom" style="text-align:center;">
+      <p>&copy; 2026 Toolswick. All rights reserved. 100% Free &amp; Private Client-Side Tools.</p>
+    </div>
+  </div>
+  </footer>
+</div><!-- /.page -->
+</div><!-- /.shell -->
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="/js/tools-index.v4.js?v=4.3" defer></script><script src="/js/common.v2.js?v=4.7" defer></script><script src="/js/password-strength.v2.js?v=4.3" defer></script>
+
+</body></html>
+

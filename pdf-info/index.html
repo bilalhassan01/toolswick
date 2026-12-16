@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF Metadata Viewer &amp; Editor Online | Toolswick</title>
+<meta name="description" content="View complete PDF metadata, author, creator, page count, and encryption info online for free. 100% private client-side inspection.">
+<link rel="canonical" href="https://toolswick.com/pdf-info/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolswick">
+<meta property="og:title" content="PDF Metadata Viewer &amp; Editor Online | Toolswick">
+<meta property="og:description" content="View complete PDF metadata, author, creator, page count, and encryption info online for free. 100% private client-side inspection.">
+<meta property="og:url" content="https://toolswick.com/pdf-info/">
+<meta property="og:image" content="https://toolswick.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PDF Metadata Viewer &amp; Editor Online | Toolswick">
+<meta name="twitter:description" content="View complete PDF metadata, author, creator, page count, and encryption info online for free. 100% private client-side inspection.">
+<meta name="twitter:image" content="https://toolswick.com/og-image.png">
+<meta name="theme-color" content="#111827">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>
+(function(){
+  try {
+    var t = localStorage.getItem('toolswick_theme');
+    document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+  } catch(e){ document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+
+
+
+<link rel="stylesheet" href="/css/site.v2.css?v=4.7">
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "PDF Details &amp; Metadata Viewer", "url": "https://toolswick.com/pdf-info/", "description": "View comprehensive PDF metadata online. Check page count, author, creation date, paper size dimensions, and software info for free.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Toolswick", "url": "https://toolswick.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I see exact page dimensions in millimeters and points?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The tool reports standard formats (like A4 or US Letter) along with point measurements."}}, {"@type": "Question", "name": "Are sensitive PDF files safe to inspect?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All metadata reading happens 100% locally on your machine with zero server communication."}}, {"@type": "Question", "name": "Does it show software creator and producer tags?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Creator application, PDF producer, and creation/modification timestamps are displayed."}}, {"@type": "Question", "name": "Does this tool change my PDF?", "acceptedAnswer": {"@type": "Answer", "text": "No. The inspector only reads the file — it never modifies it. You can check any document, however sensitive, knowing the file that goes in is exactly the file that stays on your device."}}, {"@type": "Question", "name": "Can I copy the details to paste elsewhere?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The \"Copy Metadata\" button copies every extracted property to your clipboard in one step, ready to paste into an email, a support ticket, or your own notes."}}, {"@type": "Question", "name": "What does it show if my PDF has no author listed?", "acceptedAnswer": {"@type": "Answer", "text": "It shows whatever the file actually contains. If the author field was never filled in, it simply has no author to report — the tool never invents a value, so a blank field means the information is not in the file."}}, {"@type": "Question", "name": "Can I check the page count of a PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The page count is one of the first things in the metadata table, along with the page dimensions and the file size."}}, {"@type": "Question", "name": "Does it work on scanned PDFs too?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Page count, page dimensions, and file information come from the file's own structure rather than from its text, so any standard PDF can be inspected — scanned or not, with or without a text layer."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolswick.com/"}, {"@type": "ListItem", "position": 2, "name": "PDF Tools", "item": "https://toolswick.com/pdf-tools/"}, {"@type": "ListItem", "position": 3, "name": "PDF Details & Metadata Viewer", "item": "https://toolswick.com/pdf-info/"}]}</script>
+
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4MNTMKV6S9");window.addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-4MNTMKV6S9";document.head.appendChild(s);});</script>
+</head><body data-cat="pdf-tools">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="shell">
+<div class="sb-backdrop" id="sbBackdrop"></div>
+<nav class="sb" aria-label="Main" id="sidebar">
+  <a class="brand" href="/" aria-label="Toolswick Desk Home">
+    <div class="brand-ic">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+      </svg>
+    </div>
+    <div class="brand-title">
+      <b>Toolswick</b>
+      <span>Utility Desk &middot; 175 Tools</span>
+    </div>
+  </a>
+
+  <div class="nh">Main</div>
+  <a class="nv" href="/" data-navcat="home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 11h7v9h-7zM4 14h7v6H4z"/></svg>
+    <span class="lab">All Tools</span>
+    <span class="bd">175</span>
+  </a>
+  <a class="nv" href="/sitemap/" data-navcat="sitemap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+    <span class="lab">Directory</span>
+  </a>
+
+  <div class="nh">Files &amp; Media</div>
+  <a class="nv" href="/pdf-tools/" data-navcat="pdf-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+    <span class="lab">PDF Tools</span>
+    <span class="bd">23</span>
+  </a>
+  <a class="nv" href="/image-tools/" data-navcat="image-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="lab">Image Tools</span>
+    <span class="bd">26</span>
+  </a>
+  <a class="nv" href="/audio-tools/" data-navcat="audio-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <span class="lab">Audio Tools</span>
+    <span class="bd">4</span>
+  </a>
+
+  <div class="nh">Data &amp; Math</div>
+  <a class="nv" href="/developer-data/" data-navcat="developer-data">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+    <span class="lab">Developer &amp; Data</span>
+    <span class="bd">50</span>
+  </a>
+  <a class="nv" href="/text-writing/" data-navcat="text-writing">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>
+    <span class="lab">Text &amp; Writing</span>
+    <span class="bd">14</span>
+  </a>
+  <a class="nv" href="/calculators/" data-navcat="calculators">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8" y2="11.01"/><line x1="12" y1="11" x2="12" y2="11.01"/><line x1="16" y1="11" x2="16" y2="11.01"/><line x1="8" y1="15" x2="8" y2="15.01"/><line x1="12" y1="15" x2="12" y2="15.01"/><line x1="16" y1="15" x2="16" y2="19"/></svg>
+    <span class="lab">Calculators</span>
+    <span class="bd">46</span>
+  </a>
+
+  <div class="nh">Utilities</div>
+  <a class="nv" href="/time-date/" data-navcat="time-date">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+    <span class="lab">Time &amp; Date</span>
+    <span class="bd">4</span>
+  </a>
+  <a class="nv" href="/productivity/" data-navcat="productivity">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    <span class="lab">Productivity</span>
+    <span class="bd">8</span>
+  </a>
+
+  <div class="sb-foot">
+    <div style="color:#ffffff;font-weight:600">100% Client-Side</div>
+    <div style="color:#7d879c;margin-top:2px">Browser Sandbox &middot; 0 Uploads</div>
+    <div class="sb-foot-links">
+      <a href="/privacy/">Privacy</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </div>
+  </div>
+</nav>
+<div class="page">
+<div class="top" id="topbar">
+  <button type="button" class="mobile-sb-btn" id="mobileSbBtn" aria-label="Open navigation menu">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <div class="find-wrap">
+    <svg class="find-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+    <input id="globalToolFinder" class="f" type="search" placeholder="Find a tool: compress pdf, image, json, loan..." autocomplete="off" aria-label="Find any tool">
+    <span class="find-kbd">/</span>
+    <div class="find-pop" id="globalFindPop" role="listbox" aria-label="Matching tools"></div>
+  </div>
+  <div class="top-spacer"></div>
+  <span class="top-status-pill"><span class="top-status-dot"></span>0 Uploads &middot; Private</span>
+  <span class="sub">View</span>
+  <div class="seg" role="group" aria-label="Theme mode">
+    <button type="button" class="on" data-theme-pick="light">Desk</button>
+    <button type="button" data-theme-pick="dark">Dark</button>
+  </div>
+</div>
+
+
+
+<main id="main">
+
+  <div class="desk-header">
+  <nav class="crumbs" aria-label="Breadcrumb">
+
+    <a href="/">Home</a> <span>&rsaquo;</span>
+
+    <a href="/pdf-tools/">PDF Tools</a> <span>&rsaquo;</span>
+
+    <span>PDF Details &amp; Metadata Viewer</span>
+
+  </nav>
+  <div class="desk-title-row">
+    <div class="tool-header-title-row">
+
+      <div class="tool-header-icon-box cat-pdf" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" fill="currentColor" fill-opacity="0.18"/><path d="M14 2v6h6"/><circle cx="12" cy="15" r="3" fill="currentColor" fill-opacity="0.25"/><path d="M12 14v2M12 12h.01"/></svg>
+
+      </div>
+
+      <div>
+
+        <h1>Inspect PDF Metadata &amp; Properties Online Free</h1>
+
+        <p class="lead">Inspect internal document metadata, page counts, paper dimensions, and creation details without installing software.</p>
+
+      </div>
+
+    </div>
+    <div class="desk-stepper" aria-label="Workflow steps"><div class="desk-step is-active"><i>1</i>Upload File</div><div class="desk-step"><i>2</i>Configure</div><div class="desk-step"><i>3</i>Export Result</div></div>
+  </div>
+</div>
+
+
+
+  <section class="tool-section" aria-label="PDF Details &amp; Metadata Viewer Workspace">
+
+    
+
+<div class="tool-workspace">
+
+  <label class="drop" id="infoPdfDrop">
+
+    <input type="file" id="infoPdfFile" accept="application/pdf,.pdf">
+
+    <div class="drop-icon-box" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+
+    </div>
+
+    <strong>Drop a PDF file here or click to browse</strong>
+
+    <span>Inspect page count, document title, author, software, and dimensions.</span>
+
+    <span class="drop-browse-btn">Choose PDF</span>
+
+  </label>
+
+  <div id="infoPdfResult" class="card-box" style="display:none;margin-top:16px;">
+
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;flex-wrap:wrap;gap:8px;">
+
+      <div>
+
+        <h3 style="margin:0;font-size:1.1rem;">PDF Metadata & Properties</h3>
+
+        <p id="infoPdfFileName" style="margin:4px 0 0;color:var(--muted);font-size:0.9rem;"></p>
+
+      </div>
+
+      <div style="display:flex;gap:8px;">
+
+        <button type="button" class="btn ghost sm" id="infoPdfCopyBtn">Copy Metadata</button>
+
+        <button type="button" class="btn ghost sm" id="infoPdfJsonBtn">Export JSON</button>
+
+      </div>
+
+    </div>
+
+    <table style="width:100%;border-collapse:collapse;font-size:0.9rem;">
+
+      <tbody id="infoPdfTable"></tbody>
+    </table>
+<div class="al-box-controls" style="margin-top:16px;"><div style="font-weight:700;font-size:13.5px;margin-bottom:10px;">Edit or Strip PDF Metadata &amp; Save</div><div class="grid2"><div class="field"><label for="editMetaTitle">Document Title</label><input type="text" id="editMetaTitle" placeholder="Title"></div><div class="field"><label for="editMetaAuthor">Author</label><input type="text" id="editMetaAuthor" placeholder="Author"></div><div class="field"><label for="editMetaSubject">Subject</label><input type="text" id="editMetaSubject" placeholder="Subject"></div><div class="field"><label for="editMetaKeywords">Keywords (comma-separated)</label><input type="text" id="editMetaKeywords" placeholder="invoice, contract"></div></div><div class="btns" style="margin-top:6px;"><button type="button" class="go small" id="infoPdfSaveBtn">Save Updated PDF</button><button type="button" class="gh small" id="infoPdfStripBtn">Strip All Metadata &amp; Download</button></div></div>
+
+  </div>
+
+</div>
+
+
+
+  </section>
+
+
+
+  <section class="prose">
+<div class="tk-seo-lead"><strong>Overview:</strong> View complete PDF metadata, author, creator, page count, and encryption info online for free. 100% private client-side inspection. More tools in this group are listed under <a href="/pdf-tools/">PDF Tools</a>.</div>
+
+
+    <div>
+
+      <h2>Steps for PDF Details &amp; Metadata Viewer</h2>
+
+      <ol><li>Select or drop your PDF document into the inspector.</li><li>View the extracted metadata table including dimensions, creator, and page count.</li><li>Click Copy Metadata to copy all properties to your clipboard.</li></ol>
+
+    </div>
+
+    <div>
+
+      <h2>Technical details for PDF Details &amp; Metadata Viewer</h2>
+
+      <p>Inspecting PDF metadata helps verify document authenticity, sanitize tracking tags, and confirm print specifications.</p><p>Documents load directly into browser memory with no network upload, making this practical for confidential contracts, invoices, and personal scans.</p>
+
+    </div><div><h2>Client-side privacy benefits</h2><p>Every PDF carries a hidden record: who made it, when it was created, how many pages it has, and what size those pages are. That information decides whether a file will print correctly, whether it is the version you think it is, and what it reveals about its author. Most online inspectors ask you to upload the file to a server you do not control, where a copy can sit in storage or pass through logs. This tool works differently. Your PDF is read entirely inside your own browser using the pdf-lib engine, in memory, on your device. Nothing is uploaded, nothing is stored on a server, and nothing remains behind after you close the tab.</p></div><div><h2>Controls and options summary</h2><p>Inspecting a PDF here takes less than a minute, and every step happens on the same page. First, drop your PDF into the workspace, or click to browse and select it from your computer or phone. Second, read the metadata table the tool extracts: page count, page dimensions, author, creator application, PDF producer, and creation and modification dates, along with the file size. Page dimensions are reported as standard formats such as A4 or US Letter, together with exact measurements in points. Third, click &quot;Copy Metadata&quot; to copy all of the properties to your clipboard, ready to paste into a message, a ticket, or your own notes.</p></div><div><h2>Formats, limits, and compatibility</h2><p>The inspector runs on pdf-lib, an open-source library that reads the PDF&#x27;s internal structure directly in your browser. It does not open the document in a viewer or render its pages, it reads the properties the file itself declares. Page dimensions come back as a recognised standard format where one applies, such as A4 or US Letter, plus the exact measurement in points, so you can confirm print specifications without opening design software.</p><p>Three groups of information cover most questions. Document properties, author, creator application, PDF producer, and creation and modification timestamps, tell you where the file came from and when it was last touched. Page information, page count and the dimensions of the pages, tells you what you are dealing with structurally, including whether a document mixes page sizes. Reading is strictly read-only: the tool never changes the file, so inspecting a document carries no risk at all. There is no server-imposed limit, the only practical limit is your device&#x27;s browser memory.</p></div><div><h2>When this tool helps most</h2><p>Checking a PDF&#x27;s details before you act on it prevents a surprising number of mistakes. Anyone sending a file to a printer wants to confirm the page size first, an A4 document sent to a US Letter print run comes back wrong, and a mixed-size document needs to be spotted before it is printed. People submitting files to portals check the page count and file size against the portal&#x27;s limits before uploading, rather than finding out after a failed submission.</p><p>It is also the quickest way to audit files you received from someone else. A report that claims to be final but carries a modification date from this morning deserves a second look, and a document with no author listed tells you nothing about who produced it. Teams sharing files check the metadata to make sure tracking tags or internal notes are not travelling with the document before it goes to a client. Because the inspection is read-only and entirely local, even sensitive files can be checked safely, with nothing leaving the device.</p></div>
+
+    <div>
+
+      <h2>Frequently asked questions</h2>
+
+      <details><summary>Can I see exact page dimensions in millimeters and points?</summary><p>Yes. The tool reports standard formats (like A4 or US Letter) along with point measurements.</p></details><details><summary>Are sensitive PDF files safe to inspect?</summary><p>Yes. All metadata reading happens 100% locally on your machine with zero server communication.</p></details><details><summary>Does it show software creator and producer tags?</summary><p>Yes. Creator application, PDF producer, and creation/modification timestamps are displayed.</p></details><details><summary>Does this tool change my PDF?</summary><p>No. The inspector only reads the file, it never modifies it. You can check any document, however sensitive, knowing the file that goes in is exactly the file that stays on your device.</p></details><details><summary>Can I copy the details to paste elsewhere?</summary><p>Yes. The &quot;Copy Metadata&quot; button copies every extracted property to your clipboard in one step, ready to paste into an email, a support ticket, or your own notes.</p></details><details><summary>What does it show if my PDF has no author listed?</summary><p>It shows whatever the file actually contains. If the author field was never filled in, it simply has no author to report, the tool never invents a value, so a blank field means the information is not in the file.</p></details><details><summary>Can I check the page count of a PDF?</summary><p>Yes. The page count is one of the first things in the metadata table, along with the page dimensions and the file size.</p></details><details><summary>Does it work on scanned PDFs too?</summary><p>Yes. Page count, page dimensions, and file information come from the file&#x27;s own structure rather than from its text, so any standard PDF can be inspected, scanned or not, with or without a text layer.</p></details>
+
+    </div>
+
+  
+<aside class="tk-seo-callout"><strong>Pair this with:</strong> <a href="/pdf-text/">Add Text to PDF</a>, <a href="/pdf-crop/">Crop PDF Pages directly</a>, and <a href="/pdf-to-text/">PDF to Text</a>.</aside>
+</section>
+
+
+
+<section class="tool-chain-section" aria-label="Next steps">
+  <h2>Related next tools</h2>
+  <p>Pair PDF Info with another local utility:</p>
+  <nav class="tool-chain"><a href="/pdf-to-text/">PDF to Text</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/split-pdf/">Split PDF</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/compress-pdf/">Compress PDF</a></nav>
+</section>
+
+  <section class="tool-category-section">
+
+    <h2>Explore PDF Tools</h2>
+
+    <div class="cards"><a class="card cat-pdf" href="/reorder-pdf/" data-category="pdf-tools">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-pdf" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" fill="currentColor" fill-opacity="0.18"/><path d="M14 2v6h6"/><path d="M9 13l2-2 2 2M11 11v6M15 15l-2 2-2-2"/></svg>
+
+    </div>
+
+    <span class="card-badge">PDF</span>
+
+  </div>
+
+  <strong>Reorder PDF</strong>
+
+  <span>Reorder, duplicate, delete, and add blank pages to PDF files.</span>
+
+</a><a class="card cat-pdf" href="/pdf-page-numbers/" data-category="pdf-tools">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-pdf" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" fill="currentColor" fill-opacity="0.18"/><path d="M14 2v6h6"/><rect x="8" y="13" width="8" height="5" rx="1.5" fill="currentColor" fill-opacity="0.25"/><path d="M10 16h4"/></svg>
+
+    </div>
+
+    <span class="card-badge">PDF</span>
+
+  </div>
+
+  <strong>Page Numbers</strong>
+
+  <span>Add customizable page numbers and headers or footers to PDFs.</span>
+
+</a><a class="card cat-pdf" href="/pdf-text/" data-category="pdf-tools">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-pdf" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" fill="currentColor" fill-opacity="0.18"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg>
+
+    </div>
+
+    <span class="card-badge">PDF</span>
+
+  </div>
+
+  <strong>Add Text to PDF</strong>
+
+  <span>Type headers, footers, notes, and labels directly onto PDFs.</span>
+
+</a><a class="card cat-dev" href="/file-info/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><circle cx="11" cy="11" r="4"/><path d="M14 14l5 5"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>File Details</strong>
+
+  <span>Inspect byte size, MIME type, SHA-256 hash, and hex dump.</span>
+
+</a></div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner"><div class="footer-brand" style="display:flex;justify-content:center;align-items:center;margin-bottom:8px;">
+      <a class="logo" href="/" aria-label="Toolswick Homepage">
+        <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#2f5bff"/>
+          <rect x="7" y="7" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="17" y="7" width="8" height="8" rx="2" fill="#b7c4ff"/>
+          <rect x="17" y="17" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="7" y="17" width="8" height="8" rx="2" fill="#b7c4ff"/>
+        </svg>
+        <span class="logo-text">Toolswick<b>.</b></span>
+      </a>
+    </div>
+    <p class="footer-tagline" style="text-align:center;color:var(--muted);margin:0 0 14px;">Free online tools that run entirely in your browser — no sign-up, no uploads, your files never leave your device.</p>
+    <div class="footer-links" style="display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:18px 28px;margin-bottom:14px;">
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Service</a>
+      <a href="/cookies/">Cookie Policy</a>
+      <a href="/disclaimer/">Disclaimer</a>
+    </div>
+    <nav class="footer-content footer-map" aria-label="Browse tools by category"><div class="footer-col"><h4>Top PDF Tools</h4><div class="footer-links-list"><a href="/merge-pdf/">Merge PDF</a><a href="/split-pdf/">Split PDF</a><a href="/compress-pdf/">Compress PDF</a><a href="/pdf-to-image/">PDF to Image</a><a href="/jpg-to-pdf/">JPG to PDF</a><a href="/pdf-to-text/">PDF to Text</a></div></div><div class="footer-col"><h4>Popular Image Tools</h4><div class="footer-links-list"><a href="/compress-image/">Image Compressor</a><a href="/resize-image/">Image Resizer</a><a href="/crop-image/">Crop Image</a><a href="/convert-to-webp/">Convert to WebP</a><a href="/png-to-jpg/">PNG to JPG</a><a href="/image-base64/">Image to Base64</a></div></div><div class="footer-col"><h4>Developer Essentials</h4><div class="footer-links-list"><a href="/json-formatter/">JSON Formatter</a><a href="/base64-tool/">Base64 Tool</a><a href="/qr-code-generator/">QR Code Generator</a><a href="/regex-tester/">Regex Tester &amp; Debugger</a><a href="/password-generator/">Password Generator</a><a href="/word-counter/">Word Counter</a></div></div><div class="footer-col"><h4>Popular Calculators</h4><div class="footer-links-list"><a href="/percentage-calculator/">Percentage Calculator</a><a href="/age-calculator/">Age Calculator</a><a href="/bmi-calculator/">BMI Calculator</a><a href="/loan-calculator/">Loan Calculator</a><a href="/scientific-calculator/">Scientific Calculator</a><a href="/tax-calculator/">Sales Tax &amp; VAT Calculator</a></div></div></nav>
+    <p style="text-align:center;margin:0 0 14px;"><a href="/sitemap/">Browse all 175 free tools &rarr;</a></p>
+    <div class="footer-bottom" style="text-align:center;">
+      <p>&copy; 2026 Toolswick. All rights reserved. 100% Free &amp; Private Client-Side Tools.</p>
+    </div>
+  </div>
+  </footer>
+</div><!-- /.page -->
+</div><!-- /.shell -->
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="/js/tools-index.v4.js?v=4.3" defer></script><script src="/js/common.v2.js?v=4.7" defer></script><script src="/vendor/pdf-lib.min.js" defer></script><script src="/js/pdf-info.v2.js?v=4.3" defer></script>
+
+</body></html>
+

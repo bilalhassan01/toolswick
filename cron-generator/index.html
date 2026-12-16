@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cron Expression Generator Online Free | Toolswick</title>
+<meta name="description" content="Use Cron Generator online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<link rel="canonical" href="https://toolswick.com/cron-generator/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolswick">
+<meta property="og:title" content="Cron Expression Generator Online Free | Toolswick">
+<meta property="og:description" content="Use Cron Generator online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<meta property="og:url" content="https://toolswick.com/cron-generator/">
+<meta property="og:image" content="https://toolswick.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cron Expression Generator Online Free | Toolswick">
+<meta name="twitter:description" content="Use Cron Generator online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<meta name="twitter:image" content="https://toolswick.com/og-image.png">
+<meta name="theme-color" content="#111827">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>
+(function(){
+  try {
+    var t = localStorage.getItem('toolswick_theme');
+    document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+  } catch(e){ document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+
+
+
+<link rel="stylesheet" href="/css/site.v2.css?v=4.7">
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Cron Expression Generator &amp; Explainer", "url": "https://toolswick.com/cron-generator/", "description": "Generate and explain cron schedule expressions online. Visual builder for minute, hour, day, month, and weekday schedules with plain English explanations.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Toolswick", "url": "https://toolswick.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does '*/15 * * * *' mean in cron?", "acceptedAnswer": {"@type": "Answer", "text": "It instructs the scheduler to execute a job every 15 minutes of every hour, every day, and every month."}}, {"@type": "Question", "name": "How do weekdays work in standard cron expressions?", "acceptedAnswer": {"@type": "Answer", "text": "0 represents Sunday, 1 is Monday, through to 6 which represents Saturday (in some systems 7 also represents Sunday)."}}, {"@type": "Question", "name": "Are special characters like L and ranges supported?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, step values (*/n), comma-separated lists (1,15), and ranges (1-5) are all supported in standard cron definitions."}}, {"@type": "Question", "name": "What does \"0 9 * * 1-5\" mean?", "acceptedAnswer": {"@type": "Answer", "text": "It runs at 9 AM, at minute zero, on every day of the month and every month, but only on weekdays Monday to Friday. The 1-5 in the last field is a weekday range."}}, {"@type": "Question", "name": "Why did my job run at the wrong time?", "acceptedAnswer": {"@type": "Answer", "text": "The most common cause is the timezone: cron uses the server's local time, not yours. Check which timezone the server is set to, and remember that hours run from 0 to 23, so 18 means 6 PM."}}, {"@type": "Question", "name": "Can I use this for GitHub Actions schedules?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. GitHub Actions uses the same five-field cron format, so expressions built here can be pasted into a workflow file. Note that GitHub Actions runs on UTC, so convert your local time first."}}, {"@type": "Question", "name": "What happens if I set both day of month and day of week?", "acceptedAnswer": {"@type": "Answer", "text": "In standard cron, setting both means the job runs when either condition matches, not both. To be safe, leave one of them as an asterisk unless you specifically want that behaviour."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolswick.com/"}, {"@type": "ListItem", "position": 2, "name": "Developer & Data", "item": "https://toolswick.com/developer-data/"}, {"@type": "ListItem", "position": 3, "name": "Cron Expression Generator & Explainer", "item": "https://toolswick.com/cron-generator/"}]}</script>
+
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4MNTMKV6S9");window.addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-4MNTMKV6S9";document.head.appendChild(s);});</script>
+</head><body data-cat="developer-data">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="shell">
+<div class="sb-backdrop" id="sbBackdrop"></div>
+<nav class="sb" aria-label="Main" id="sidebar">
+  <a class="brand" href="/" aria-label="Toolswick Desk Home">
+    <div class="brand-ic">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+      </svg>
+    </div>
+    <div class="brand-title">
+      <b>Toolswick</b>
+      <span>Utility Desk &middot; 175 Tools</span>
+    </div>
+  </a>
+
+  <div class="nh">Main</div>
+  <a class="nv" href="/" data-navcat="home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 11h7v9h-7zM4 14h7v6H4z"/></svg>
+    <span class="lab">All Tools</span>
+    <span class="bd">175</span>
+  </a>
+  <a class="nv" href="/sitemap/" data-navcat="sitemap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+    <span class="lab">Directory</span>
+  </a>
+
+  <div class="nh">Files &amp; Media</div>
+  <a class="nv" href="/pdf-tools/" data-navcat="pdf-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+    <span class="lab">PDF Tools</span>
+    <span class="bd">23</span>
+  </a>
+  <a class="nv" href="/image-tools/" data-navcat="image-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="lab">Image Tools</span>
+    <span class="bd">26</span>
+  </a>
+  <a class="nv" href="/audio-tools/" data-navcat="audio-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <span class="lab">Audio Tools</span>
+    <span class="bd">4</span>
+  </a>
+
+  <div class="nh">Data &amp; Math</div>
+  <a class="nv" href="/developer-data/" data-navcat="developer-data">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+    <span class="lab">Developer &amp; Data</span>
+    <span class="bd">50</span>
+  </a>
+  <a class="nv" href="/text-writing/" data-navcat="text-writing">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>
+    <span class="lab">Text &amp; Writing</span>
+    <span class="bd">14</span>
+  </a>
+  <a class="nv" href="/calculators/" data-navcat="calculators">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8" y2="11.01"/><line x1="12" y1="11" x2="12" y2="11.01"/><line x1="16" y1="11" x2="16" y2="11.01"/><line x1="8" y1="15" x2="8" y2="15.01"/><line x1="12" y1="15" x2="12" y2="15.01"/><line x1="16" y1="15" x2="16" y2="19"/></svg>
+    <span class="lab">Calculators</span>
+    <span class="bd">46</span>
+  </a>
+
+  <div class="nh">Utilities</div>
+  <a class="nv" href="/time-date/" data-navcat="time-date">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+    <span class="lab">Time &amp; Date</span>
+    <span class="bd">4</span>
+  </a>
+  <a class="nv" href="/productivity/" data-navcat="productivity">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    <span class="lab">Productivity</span>
+    <span class="bd">8</span>
+  </a>
+
+  <div class="sb-foot">
+    <div style="color:#ffffff;font-weight:600">100% Client-Side</div>
+    <div style="color:#7d879c;margin-top:2px">Browser Sandbox &middot; 0 Uploads</div>
+    <div class="sb-foot-links">
+      <a href="/privacy/">Privacy</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </div>
+  </div>
+</nav>
+<div class="page">
+<div class="top" id="topbar">
+  <button type="button" class="mobile-sb-btn" id="mobileSbBtn" aria-label="Open navigation menu">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <div class="find-wrap">
+    <svg class="find-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+    <input id="globalToolFinder" class="f" type="search" placeholder="Find a tool: compress pdf, image, json, loan..." autocomplete="off" aria-label="Find any tool">
+    <span class="find-kbd">/</span>
+    <div class="find-pop" id="globalFindPop" role="listbox" aria-label="Matching tools"></div>
+  </div>
+  <div class="top-spacer"></div>
+  <span class="top-status-pill"><span class="top-status-dot"></span>0 Uploads &middot; Private</span>
+  <span class="sub">View</span>
+  <div class="seg" role="group" aria-label="Theme mode">
+    <button type="button" class="on" data-theme-pick="light">Desk</button>
+    <button type="button" data-theme-pick="dark">Dark</button>
+  </div>
+</div>
+
+
+
+<main id="main">
+
+  <div class="desk-header">
+  <nav class="crumbs" aria-label="Breadcrumb">
+
+    <a href="/">Home</a> <span>&rsaquo;</span>
+
+    <a href="/developer-data/">Developer &amp; Data</a> <span>&rsaquo;</span>
+
+    <span>Cron Expression Generator &amp; Explainer</span>
+
+  </nav>
+  <div class="desk-title-row">
+    <div class="tool-header-title-row">
+
+      <div class="tool-header-icon-box cat-dev" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="M12 14a2.5 2.5 0 102.5 2.5"/></svg>
+
+      </div>
+
+      <div>
+
+        <h1>Cron Generator Online (Fast Developer Tool)</h1>
+
+        <p class="lead">Visually build 5-part cron expressions or translate complex cron schedules into clear plain English.</p>
+
+      </div>
+
+    </div>
+    <div class="desk-stepper" aria-label="Workflow steps"><div class="desk-step is-active"><i>1</i>Input Data</div><div class="desk-step"><i>2</i>Configure</div><div class="desk-step"><i>3</i>View Result</div></div>
+  </div>
+</div>
+
+
+
+  <section class="tool-section" aria-label="Cron Expression Generator &amp; Explainer Workspace">
+
+    
+
+<div class="tool-workspace">
+
+  <div class="card-box">
+
+    <h3 style="margin-top:0">Build Cron Schedule</h3>
+
+    <div class="grid3" style="gap:14px">
+
+      <div class="field">
+
+        <label for="cronMin">Minute</label>
+
+        <select id="cronMin">
+
+          <option value="*" selected>Every minute (*)</option>
+
+          <option value="*/5">Every 5 minutes (*/5)</option>
+
+          <option value="*/10">Every 10 minutes (*/10)</option>
+
+          <option value="*/15">Every 15 minutes (*/15)</option>
+
+          <option value="*/30">Every 30 minutes (*/30)</option>
+
+          <option value="0">At minute 0 (0)</option>
+
+          <option value="30">At minute 30 (30)</option>
+
+        </select>
+
+      </div>
+
+      <div class="field">
+
+        <label for="cronHour">Hour</label>
+
+        <select id="cronHour">
+
+          <option value="*" selected>Every hour (*)</option>
+
+          <option value="*/2">Every 2 hours (*/2)</option>
+
+          <option value="*/4">Every 4 hours (*/4)</option>
+
+          <option value="*/6">Every 6 hours (*/6)</option>
+
+          <option value="0">At midnight (0)</option>
+
+          <option value="9">At 9 AM (9)</option>
+
+          <option value="12">At noon (12)</option>
+
+          <option value="18">At 6 PM (18)</option>
+
+        </select>
+
+      </div>
+
+      <div class="field">
+
+        <label for="cronDom">Day of Month</label>
+
+        <select id="cronDom">
+
+          <option value="*" selected>Every day (*)</option>
+
+          <option value="1">1st of the month (1)</option>
+
+          <option value="15">15th of the month (15)</option>
+
+          <option value="L">Last day of month (L)</option>
+
+        </select>
+
+      </div>
+
+      <div class="field">
+
+        <label for="cronMonth">Month</label>
+
+        <select id="cronMonth">
+
+          <option value="*" selected>Every month (*)</option>
+
+          <option value="1">January (1)</option>
+
+          <option value="3">March (3)</option>
+
+          <option value="6">June (6)</option>
+
+          <option value="9">September (9)</option>
+
+          <option value="12">December (12)</option>
+
+        </select>
+
+      </div>
+
+      <div class="field">
+
+        <label for="cronDow">Day of Week</label>
+
+        <select id="cronDow">
+
+          <option value="*" selected>Every day of week (*)</option>
+
+          <option value="1-5">Monday to Friday (1-5)</option>
+
+          <option value="0,6">Weekends only (0,6)</option>
+
+          <option value="1">Monday only (1)</option>
+
+          <option value="5">Friday only (5)</option>
+
+        </select>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="field" style="margin-top:16px">
+
+    <label for="cronOutput">Generated Cron Expression</label>
+
+    <div style="display:flex; gap:10px">
+
+      <input type="text" id="cronOutput" readonly style="font-family:monospace; font-size:18px; font-weight:700; flex:1">
+
+      <button type="button" class="btn" id="cronCopy">Copy Cron</button>
+
+    </div>
+
+  </div>
+
+  <div class="card-box" style="margin-top:16px">
+
+    <div class="field">
+
+      <label for="cronExplainIn">Explain Any Cron Expression (Human English)</label>
+
+      <input type="text" id="cronExplainIn" placeholder="e.g. */15 * * * *" style="font-family:monospace">
+
+    </div>
+
+    <div style="margin-top:10px; padding:10px 14px; background:var(--surface); border-radius:6px">
+
+      <span style="color:var(--muted); font-size:13px">Human Translation:</span>
+
+      <p id="cronExplainOut" style="margin:4px 0 0; font-weight:600; font-size:15px"></p>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+
+  </section>
+
+
+
+  <section class="prose">
+<div class="tk-seo-lead"><strong>Overview:</strong> Use Cron Generator online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required. See companion utilities in <a href="/developer-data/">Developer & Data</a>.</div>
+
+
+    <div>
+
+      <h2>Getting started with Cron Expression Generator &amp; Explainer</h2>
+
+      <ol><li>Select desired schedules from dropdowns: Minute, Hour, Day of Month, Month, and Day of Week.</li><li>Copy the generated 5-field cron expression for your crontab, GitHub Actions, or cron job.</li><li>To translate an existing cron schedule, paste it into the &#x27;Explain Cron&#x27; box.</li><li>Read the human-readable explanation displayed instantly below.</li></ol>
+
+    </div>
+
+    <div>
+
+      <h2>How Cron Expression Generator &amp; Explainer handles your inputs</h2>
+
+      <p>Cron is a time-based job scheduler in Unix-like operating systems used to run maintenance tasks and automated scripts periodically.</p><p>A standard cron expression consists of 5 fields separated by spaces: Minute (0-59), Hour (0-23), Day of Month (1-31), Month (1-12), and Day of Week (0-6).</p><p>Our client-side parser generates standard expressions and produces immediate plain-language translations without remote server calls.</p>
+
+    </div><div><h2>Keeping sensitive data off external servers</h2><p>Cron schedules run the quiet background work of the internet, backups, reports, clean-ups, and reminders, but the five-field syntax is famously easy to get wrong, and one wrong field can mean a job that runs every minute instead of once a month. Many cron tools send your schedule to a server to explain it, which is unnecessary for what is really a small piece of text. This generator builds and explains cron expressions entirely in your browser. Your schedules stay on your device, and the plain-English explanation appears instantly.</p></div><div><h2>Practical usage tips</h2><p>Building a schedule takes under a minute. First, choose values from the five dropdowns: minute, hour, day of the month, month, and day of the week. The cron expression forms itself as you choose, and a plain-English sentence explains exactly when the job will run. Second, copy the expression into your crontab, your GitHub Actions workflow, or any other scheduler. To understand an existing schedule instead, paste it into the Explain box and read the human-readable translation that appears below it.</p></div><div><h2>How parameters affect output</h2><p>A standard cron expression has five fields, separated by spaces: minute from 0 to 59, hour from 0 to 23, day of the month from 1 to 31, month from 1 to 12, and day of the week from 0 to 6, where 0 is Sunday. The asterisk means every value, a step such as */15 means every fifteenth value, a comma list such as 1,15 picks specific values, and a range such as 1-5 covers weekdays Monday to Friday. The builder&#x27;s dropdowns cover the common choices, every 5, 10, 15, or 30 minutes, midnight, 9 AM, noon, 6 PM, the 1st or 15th of the month, and the last day of the month, so you rarely need to type a field by hand. The explainer reads all of these forms back in plain English, which makes it easy to double-check a schedule someone else wrote before you trust it with a production job.</p></div><div><h2>Typical user workflows</h2><p>Developers schedule nightly database backups, weekly report emails, and hourly cache clean-ups. System administrators automate log rotation and server maintenance. Data teams run regular imports and exports. Content teams schedule social posts and newsletter sends through automation tools. Students learning Linux use the explainer to decode the crontab examples in their course. And anyone who has inherited a server can paste in a mysterious cron line and finally learn what it actually does, and when.</p></div>
+
+    <div>
+
+      <h2>Cron Expression Generator &amp; Explainer FAQ</h2>
+
+      <details><summary>What does &#x27;*/15 * * * *&#x27; mean in cron?</summary><p>It instructs the scheduler to execute a job every 15 minutes of every hour, every day, and every month.</p></details><details><summary>How do weekdays work in standard cron expressions?</summary><p>0 represents Sunday, 1 is Monday, through to 6 which represents Saturday (in some systems 7 also represents Sunday).</p></details><details><summary>Are special characters like L and ranges supported?</summary><p>Yes, step values (*/n), comma-separated lists (1,15), and ranges (1-5) are all supported in standard cron definitions.</p></details><details><summary>What does &quot;0 9 * * 1-5&quot; mean?</summary><p>It runs at 9 AM, at minute zero, on every day of the month and every month, but only on weekdays Monday to Friday. The 1-5 in the last field is a weekday range.</p></details><details><summary>Why did my job run at the wrong time?</summary><p>The most common cause is the timezone: cron uses the server&#x27;s local time, not yours. Check which timezone the server is set to, and remember that hours run from 0 to 23, so 18 means 6 PM.</p></details><details><summary>Can I use this for GitHub Actions schedules?</summary><p>Yes. GitHub Actions uses the same five-field cron format, so expressions built here can be pasted into a workflow file. Note that GitHub Actions runs on UTC, so convert your local time first.</p></details><details><summary>What happens if I set both day of month and day of week?</summary><p>In standard cron, setting both means the job runs when either condition matches, not both. To be safe, leave one of them as an asterisk unless you specifically want that behaviour.</p></details>
+
+    </div>
+
+  
+<aside class="tk-seo-callout"><strong>Helpful next steps:</strong> Switch directly to <a href="/json-to-typescript/">JSON to TypeScript directly</a>, <a href="/color-converter/">Color Converter</a>, and <a href="/css-gradient/">CSS Gradient Generator</a>.</aside>
+</section>
+
+
+
+<section class="tool-chain-section" aria-label="Next steps">
+  <h2>Keep working locally</h2>
+  <p>Pair Cron Expression Generator with another local utility:</p>
+  <nav class="tool-chain"><a href="/timestamp-converter/">Unix Timestamp Converter</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/regex-tester/">Regex Tester &amp; Debugger</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/sql-formatter/">SQL Formatter</a></nav>
+</section>
+
+  <section class="tool-category-section">
+
+    <h2>Similar browser tools</h2>
+
+    <div class="cards"><a class="card cat-dev" href="/timestamp-converter/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8" fill="currentColor" fill-opacity="0.18"/><path d="M12 9v4l2.5 2M10 2h4M12 2v3"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>Unix Timestamp Converter</strong>
+
+  <span>Convert Unix epoch timestamps to human-readable dates and dates to timestamps.</span>
+
+</a><a class="card cat-dev" href="/regex-tester/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M7 6v12M17 6v12M12 8v8M9.5 10.5l5 3M9.5 13.5l5-3"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>Regex Tester &amp; Debugger</strong>
+
+  <span>Test, validate, and debug regular expressions with real-time match highlighting.</span>
+
+</a><a class="card cat-dev" href="/sql-formatter/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3" fill="currentColor" fill-opacity="0.18"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/><path d="M12 15l2 2 4-4"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>SQL Formatter</strong>
+
+  <span>Beautify, indent, and format SQL queries with standard keyword capitalization.</span>
+
+</a><a class="card cat-dev" href="/json-formatter/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M8 8c-1.5 0-2 .8-2 2v1c0 .8-.5 1.5-1 1.5.5 0 1 .7 1 1.5v1c0 1.2.5 2 2 2" stroke-width="2"/><path d="M16 8c1.5 0 2 .8 2 2v1c0 .8.5 1.5 1 1.5-.5 0-1 .7-1 1.5v1c0 1.2-.5 2-2 2" stroke-width="2"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>JSON Formatter</strong>
+
+  <span>Format, validate, beautify, and minify JSON data with key sorting.</span>
+
+</a></div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner"><div class="footer-brand" style="display:flex;justify-content:center;align-items:center;margin-bottom:8px;">
+      <a class="logo" href="/" aria-label="Toolswick Homepage">
+        <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#2f5bff"/>
+          <rect x="7" y="7" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="17" y="7" width="8" height="8" rx="2" fill="#b7c4ff"/>
+          <rect x="17" y="17" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="7" y="17" width="8" height="8" rx="2" fill="#b7c4ff"/>
+        </svg>
+        <span class="logo-text">Toolswick<b>.</b></span>
+      </a>
+    </div>
+    <p class="footer-tagline" style="text-align:center;color:var(--muted);margin:0 0 14px;">Free online tools that run entirely in your browser — no sign-up, no uploads, your files never leave your device.</p>
+    <div class="footer-links" style="display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:18px 28px;margin-bottom:14px;">
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Service</a>
+      <a href="/cookies/">Cookie Policy</a>
+      <a href="/disclaimer/">Disclaimer</a>
+    </div>
+    <nav class="footer-content footer-map" aria-label="Browse tools by category"><div class="footer-col"><h4>Top PDF Tools</h4><div class="footer-links-list"><a href="/merge-pdf/">Merge PDF</a><a href="/split-pdf/">Split PDF</a><a href="/compress-pdf/">Compress PDF</a><a href="/pdf-to-image/">PDF to Image</a><a href="/jpg-to-pdf/">JPG to PDF</a><a href="/pdf-to-text/">PDF to Text</a></div></div><div class="footer-col"><h4>Popular Image Tools</h4><div class="footer-links-list"><a href="/compress-image/">Image Compressor</a><a href="/resize-image/">Image Resizer</a><a href="/crop-image/">Crop Image</a><a href="/convert-to-webp/">Convert to WebP</a><a href="/png-to-jpg/">PNG to JPG</a><a href="/image-base64/">Image to Base64</a></div></div><div class="footer-col"><h4>Developer Essentials</h4><div class="footer-links-list"><a href="/json-formatter/">JSON Formatter</a><a href="/base64-tool/">Base64 Tool</a><a href="/qr-code-generator/">QR Code Generator</a><a href="/regex-tester/">Regex Tester &amp; Debugger</a><a href="/password-generator/">Password Generator</a><a href="/word-counter/">Word Counter</a></div></div><div class="footer-col"><h4>Popular Calculators</h4><div class="footer-links-list"><a href="/percentage-calculator/">Percentage Calculator</a><a href="/age-calculator/">Age Calculator</a><a href="/bmi-calculator/">BMI Calculator</a><a href="/loan-calculator/">Loan Calculator</a><a href="/scientific-calculator/">Scientific Calculator</a><a href="/tax-calculator/">Sales Tax &amp; VAT Calculator</a></div></div></nav>
+    <p style="text-align:center;margin:0 0 14px;"><a href="/sitemap/">Browse all 175 free tools &rarr;</a></p>
+    <div class="footer-bottom" style="text-align:center;">
+      <p>&copy; 2026 Toolswick. All rights reserved. 100% Free &amp; Private Client-Side Tools.</p>
+    </div>
+  </div>
+  </footer>
+</div><!-- /.page -->
+</div><!-- /.shell -->
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="/js/tools-index.v4.js?v=4.3" defer></script><script src="/js/common.v2.js?v=4.7" defer></script><script src="/js/cron-generator.v2.js?v=4.3" defer></script>
+
+</body></html>
+

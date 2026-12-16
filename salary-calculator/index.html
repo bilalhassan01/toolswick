@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salary Calculator (Hourly to Annual) | Toolswick</title>
+<meta name="description" content="Use Salary Calculator online for free directly in your browser. Runs locally in your browser with zero uploads., no watermarks, and no sign-up required.">
+<link rel="canonical" href="https://toolswick.com/salary-calculator/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolswick">
+<meta property="og:title" content="Salary Calculator (Hourly to Annual) | Toolswick">
+<meta property="og:description" content="Use Salary Calculator online for free directly in your browser. Runs locally in your browser with zero uploads., no watermarks, and no sign-up required.">
+<meta property="og:url" content="https://toolswick.com/salary-calculator/">
+<meta property="og:image" content="https://toolswick.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Salary Calculator (Hourly to Annual) | Toolswick">
+<meta name="twitter:description" content="Use Salary Calculator online for free directly in your browser. Runs locally in your browser with zero uploads., no watermarks, and no sign-up required.">
+<meta name="twitter:image" content="https://toolswick.com/og-image.png">
+<meta name="theme-color" content="#111827">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>
+(function(){
+  try {
+    var t = localStorage.getItem('toolswick_theme');
+    document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+  } catch(e){ document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+
+
+
+<link rel="stylesheet" href="/css/site.v2.css?v=4.7">
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Salary &amp; Hourly Wage Converter", "url": "https://toolswick.com/salary-calculator/", "description": "Convert hourly pay rates into annual salary, monthly earnings, bi-weekly paychecks, and weekly wages with optional overtime calculation.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Toolswick", "url": "https://toolswick.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many working hours are in a typical year?", "acceptedAnswer": {"@type": "Answer", "text": "A standard full-time position of 40 hours per week for 52 weeks totals 2,080 working hours."}}, {"@type": "Question", "name": "What is the difference between bi-weekly and semi-monthly?", "acceptedAnswer": {"@type": "Answer", "text": "Bi-weekly pay occurs every two weeks (26 paychecks per year), whereas semi-monthly pay occurs twice per month (24 paychecks per year)."}}, {"@type": "Question", "name": "How does overtime pay work?", "acceptedAnswer": {"@type": "Answer", "text": "Overtime pay is typically calculated at 1.5 times your regular hourly rate for hours worked beyond 40 hours in a standard workweek."}}, {"@type": "Question", "name": "Does the calculator deduct tax?", "acceptedAnswer": {"@type": "Answer", "text": "No. The figures are gross pay, before tax and other deductions. Tax depends on where you live and your personal circumstances, so the tool shows the full amount and leaves tax to your payslip or a tax calculator."}}, {"@type": "Question", "name": "What if I work part-time or irregular hours?", "acceptedAnswer": {"@type": "Answer", "text": "Enter your actual average hours per week and the number of weeks you work each year. The calculator adjusts the annual total from those figures instead of assuming a full-time schedule, so part-time and seasonal work are covered too."}}, {"@type": "Question", "name": "Can I compare two different job offers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Run the first offer through the calculator and note the annual and monthly figures, then change the rate and hours to the second offer. Comparing the same breakdowns side by side makes the better offer clear."}}, {"@type": "Question", "name": "Is my pay information kept private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every calculation runs entirely in your browser. Your rates and hours are never uploaded or stored, and closing the tab leaves nothing behind."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolswick.com/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://toolswick.com/calculators/"}, {"@type": "ListItem", "position": 3, "name": "Salary & Hourly Wage Converter", "item": "https://toolswick.com/salary-calculator/"}]}</script>
+
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4MNTMKV6S9");window.addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-4MNTMKV6S9";document.head.appendChild(s);});</script>
+</head><body data-cat="calculators">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="shell">
+<div class="sb-backdrop" id="sbBackdrop"></div>
+<nav class="sb" aria-label="Main" id="sidebar">
+  <a class="brand" href="/" aria-label="Toolswick Desk Home">
+    <div class="brand-ic">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+      </svg>
+    </div>
+    <div class="brand-title">
+      <b>Toolswick</b>
+      <span>Utility Desk &middot; 175 Tools</span>
+    </div>
+  </a>
+
+  <div class="nh">Main</div>
+  <a class="nv" href="/" data-navcat="home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 11h7v9h-7zM4 14h7v6H4z"/></svg>
+    <span class="lab">All Tools</span>
+    <span class="bd">175</span>
+  </a>
+  <a class="nv" href="/sitemap/" data-navcat="sitemap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+    <span class="lab">Directory</span>
+  </a>
+
+  <div class="nh">Files &amp; Media</div>
+  <a class="nv" href="/pdf-tools/" data-navcat="pdf-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+    <span class="lab">PDF Tools</span>
+    <span class="bd">23</span>
+  </a>
+  <a class="nv" href="/image-tools/" data-navcat="image-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="lab">Image Tools</span>
+    <span class="bd">26</span>
+  </a>
+  <a class="nv" href="/audio-tools/" data-navcat="audio-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <span class="lab">Audio Tools</span>
+    <span class="bd">4</span>
+  </a>
+
+  <div class="nh">Data &amp; Math</div>
+  <a class="nv" href="/developer-data/" data-navcat="developer-data">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+    <span class="lab">Developer &amp; Data</span>
+    <span class="bd">50</span>
+  </a>
+  <a class="nv" href="/text-writing/" data-navcat="text-writing">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>
+    <span class="lab">Text &amp; Writing</span>
+    <span class="bd">14</span>
+  </a>
+  <a class="nv" href="/calculators/" data-navcat="calculators">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8" y2="11.01"/><line x1="12" y1="11" x2="12" y2="11.01"/><line x1="16" y1="11" x2="16" y2="11.01"/><line x1="8" y1="15" x2="8" y2="15.01"/><line x1="12" y1="15" x2="12" y2="15.01"/><line x1="16" y1="15" x2="16" y2="19"/></svg>
+    <span class="lab">Calculators</span>
+    <span class="bd">46</span>
+  </a>
+
+  <div class="nh">Utilities</div>
+  <a class="nv" href="/time-date/" data-navcat="time-date">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+    <span class="lab">Time &amp; Date</span>
+    <span class="bd">4</span>
+  </a>
+  <a class="nv" href="/productivity/" data-navcat="productivity">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    <span class="lab">Productivity</span>
+    <span class="bd">8</span>
+  </a>
+
+  <div class="sb-foot">
+    <div style="color:#ffffff;font-weight:600">100% Client-Side</div>
+    <div style="color:#7d879c;margin-top:2px">Browser Sandbox &middot; 0 Uploads</div>
+    <div class="sb-foot-links">
+      <a href="/privacy/">Privacy</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </div>
+  </div>
+</nav>
+<div class="page">
+<div class="top" id="topbar">
+  <button type="button" class="mobile-sb-btn" id="mobileSbBtn" aria-label="Open navigation menu">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <div class="find-wrap">
+    <svg class="find-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+    <input id="globalToolFinder" class="f" type="search" placeholder="Find a tool: compress pdf, image, json, loan..." autocomplete="off" aria-label="Find any tool">
+    <span class="find-kbd">/</span>
+    <div class="find-pop" id="globalFindPop" role="listbox" aria-label="Matching tools"></div>
+  </div>
+  <div class="top-spacer"></div>
+  <span class="top-status-pill"><span class="top-status-dot"></span>0 Uploads &middot; Private</span>
+  <span class="sub">View</span>
+  <div class="seg" role="group" aria-label="Theme mode">
+    <button type="button" class="on" data-theme-pick="light">Desk</button>
+    <button type="button" data-theme-pick="dark">Dark</button>
+  </div>
+</div>
+
+
+
+<main id="main">
+
+  <div class="desk-header">
+  <nav class="crumbs" aria-label="Breadcrumb">
+
+    <a href="/">Home</a> <span>&rsaquo;</span>
+
+    <a href="/calculators/">Calculators</a> <span>&rsaquo;</span>
+
+    <span>Salary &amp; Hourly Wage Converter</span>
+
+  </nav>
+  <div class="desk-title-row">
+    <div class="tool-header-title-row">
+
+      <div class="tool-header-icon-box cat-calc" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h20v14H2zM16 3H8v4h8zM12 12v4"/></svg>
+
+      </div>
+
+      <div>
+
+        <h1>Salary Calculator Online (Fast &amp; Accurate Calculation)</h1>
+
+        <p class="lead">Convert between hourly wages and annual salaries with comprehensive payroll period breakdowns.</p>
+
+      </div>
+
+    </div>
+    <div class="desk-stepper" aria-label="Workflow steps"><div class="desk-step is-active"><i>1</i>Input Data</div><div class="desk-step"><i>2</i>Configure</div><div class="desk-step"><i>3</i>View Result</div></div>
+  </div>
+</div>
+
+
+
+  <section class="tool-section" aria-label="Salary &amp; Hourly Wage Converter Workspace">
+
+    
+
+<div class="tool-workspace">
+
+  <div class="grid2">
+
+    <div class="card-box">
+
+      <div class="field">
+
+        <label for="salType">Calculate From</label>
+
+        <select id="salType" class="field">
+
+          <option value="hourly" selected>Hourly Wage</option>
+
+          <option value="annual">Annual Salary</option>
+
+        </select>
+
+      </div>
+
+      <div class="field" style="margin-top:10px;">
+
+        <label for="salAmount">Pay Rate / Amount</label>
+
+        <div style="display:flex; gap:8px;">
+
+          <select id="salCur" class="field" style="flex:0 0 75px;">
+
+            <option value="$">$</option>
+
+            <option value="€">€</option>
+
+            <option value="£">£</option>
+
+            <option value="¥">¥</option>
+
+            <option value="₹">₹</option>
+
+          <option value="PKR">PKR</option><option value="SAR">SAR</option><option value="AED">AED</option></select>
+
+          <input type="number" id="salAmount" value="30" min="0" step="any" class="field" style="flex:1;">
+
+        </div>
+
+      </div>
+
+      <div class="grid3" style="margin-top:10px; gap:8px;">
+
+        <div class="field" style="margin:0;">
+
+          <label for="salHours">Hours / Wk</label>
+
+          <input type="number" id="salHours" value="40" min="1" max="168" class="field">
+
+        </div>
+
+        <div class="field" style="margin:0;">
+
+          <label for="salDays">Days / Wk</label>
+
+          <input type="number" id="salDays" value="5" min="1" max="7" class="field">
+
+        </div>
+
+        <div class="field" style="margin:0;">
+
+          <label for="salWeeks">Weeks / Yr</label>
+
+          <input type="number" id="salWeeks" value="52" min="1" max="52" class="field">
+
+        </div>
+
+      </div>
+
+      <div style="margin-top:14px; padding-top:10px; border-top:1px solid var(--line);">
+
+        <strong style="font-size:0.9rem; display:block; margin-bottom:8px;">Overtime (Optional)</strong>
+
+        <div class="grid2" style="gap:8px;">
+
+          <div class="field" style="margin:0;">
+
+            <label for="salOtHours">OT Hours / Week</label>
+
+            <input type="number" id="salOtHours" value="0" min="0" step="0.5" class="field">
+
+          </div>
+
+          <div class="field" style="margin:0;">
+
+            <label for="salOtMult">OT Multiplier</label>
+
+            <select id="salOtMult" class="field">
+
+              <option value="1.5" selected>1.5x (Time & Half)</option>
+
+              <option value="2.0">2.0x (Double Time)</option>
+
+              <option value="1.0">1.0x (Straight Time)</option>
+
+            </select>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="card-box" style="display:flex; flex-direction:column; justify-content:center; background:var(--surface);">
+
+      <span style="font-size:0.85rem; color:var(--muted); text-transform:uppercase;">Annual Gross Salary</span>
+
+      <div id="salResAnnual" style="font-size:2rem; font-weight:700; color:var(--pri); margin:6px 0;">--</div>
+
+      <div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid var(--line); font-size:0.9rem;">
+
+        <span style="color:var(--muted);">Hourly Rate</span>
+
+        <strong id="salResHourly">--</strong>
+
+      </div>
+
+      <div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid var(--line); font-size:0.9rem;">
+
+        <span style="color:var(--muted);">Daily Pay</span>
+
+        <strong id="salResDaily">--</strong>
+
+      </div>
+
+      <div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid var(--line); font-size:0.9rem;">
+
+        <span style="color:var(--muted);">Weekly Pay</span>
+
+        <strong id="salResWeekly">--</strong>
+
+      </div>
+
+      <div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid var(--line); font-size:0.9rem;">
+
+        <span style="color:var(--muted);">Bi-Weekly Pay (26/yr)</span>
+
+        <strong id="salResBiweekly">--</strong>
+
+      </div>
+
+      <div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid var(--line); font-size:0.9rem;">
+
+        <span style="color:var(--muted);">Semi-Monthly (24/yr)</span>
+
+        <strong id="salResSemimonthly">--</strong>
+
+      </div>
+
+      <div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid var(--line); font-size:0.9rem;">
+
+        <span style="color:var(--muted);">Monthly Pay (12/yr)</span>
+
+        <strong id="salResMonthly">--</strong>
+
+      </div>
+
+      <div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid var(--line); font-size:0.9rem;">
+
+        <span style="color:var(--muted);">Overtime Total</span>
+
+        <strong id="salResOtTotal">--</strong>
+
+      </div>
+
+      <div style="display:flex; justify-content:space-between; padding:6px 0; margin-top:4px; font-size:0.95rem;">
+
+        <span style="font-weight:600; color:#38bdf8;">With Overtime Total</span>
+
+        <strong id="salResGrandTotal" style="color:#38bdf8;">--</strong>
+
+      </div>
+
+      <div style="margin-top:10px;">
+
+        <button type="button" class="btn small" id="salCopyBtn">Copy Breakdown</button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+
+  </section>
+
+
+
+  <section class="prose">
+<div class="tk-seo-lead"><strong>Overview:</strong> Use Salary Calculator online for free directly in your browser. Runs locally in your browser with zero uploads., no watermarks, and no sign-up required. More tools in this group are listed under <a href="/calculators/">Calculators</a>.</div>
+
+
+    <div>
+
+      <h2>Running Salary &amp; Hourly Wage Converter</h2>
+
+      <ol><li>Choose whether to calculate from an Hourly Wage or Annual Salary.</li><li>Enter your compensation rate and typical hours worked per week.</li><li>Adjust work days per week and annual weeks worked if applicable.</li><li>Optionally enter overtime hours and multiplier to view gross earnings.</li></ol>
+
+    </div>
+
+    <div>
+
+      <h2>Browser execution behavior</h2>
+
+      <p>Standard full-time employment assumes 40 hours per week across 52 weeks, totaling 2,080 annual working hours.</p><p>Payroll periods: Bi-weekly divides annual salary into 26 equal payments, while semi-monthly divides into 24 payments.</p><p>Calculations run 100% privately in local client memory.</p>
+
+    </div><div><h2>Zero-upload design advantages</h2><p>Pay is personal. Converting an hourly rate into an annual salary, or working out what a new job offer is really worth, should not mean typing your wages into a website that stores them. This tool does every calculation inside your own browser, on your device. Nothing you enter is uploaded, stored, or shared, and nothing remains behind when you close the tab. You can compare offers and check your pay in complete privacy.</p></div><div><h2>Quick reference guide</h2><p>Choose whether to start from an hourly wage or an annual salary. Enter your rate, then enter the hours you typically work each week. If your schedule differs from the standard, adjust the days worked per week and the weeks worked per year. The tool then shows your pay broken down by hour, week, month, and year, along with your expected paycheck for each pay period. If you work overtime, enter the extra hours and the overtime multiplier, and the tool adds the gross overtime earnings to the result. Change any figure and every breakdown updates instantly.</p></div><div><h2>Accuracy and format details</h2><p>The calculator is built on the standard full-time assumption of 40 hours a week across 52 weeks, which totals 2,080 working hours a year, and it adjusts that figure when you enter different hours or weeks. Pay periods are broken down exactly: a bi-weekly schedule divides the annual salary into 26 paychecks, while a semi-monthly schedule divides it into 24, so the two look different even though the yearly total is the same. The overtime section multiplies your extra hours by the multiplier you set, which is typically one and a half times your normal rate, and adds it to your gross earnings. Because every breakdown is shown together, you can see at a glance what an hourly rate means as a monthly budget, or what an annual salary means as an hourly figure.</p></div><div><h2>Who uses this utility</h2><p>Job seekers use the calculator to compare offers, turning an hourly rate from one employer into an annual figure they can set beside a salary from another. Freelancers and contractors use it to set their rates, checking what an hourly charge adds up to over a year. Employees use it to check a payslip, work out what a raise is worth per month, or see how overtime changes their take-home picture. Managers use it when budgeting for a new hire, and anyone negotiating pay uses it to translate between hourly, weekly, and annual figures so both sides are talking about the same number.</p></div>
+
+    <div>
+
+      <h2>Questions about privacy and limits</h2>
+
+      <details><summary>How many working hours are in a typical year?</summary><p>A standard full-time position of 40 hours per week for 52 weeks totals 2,080 working hours.</p></details><details><summary>What is the difference between bi-weekly and semi-monthly?</summary><p>Bi-weekly pay occurs every two weeks (26 paychecks per year), whereas semi-monthly pay occurs twice per month (24 paychecks per year).</p></details><details><summary>How does overtime pay work?</summary><p>Overtime pay is typically calculated at 1.5 times your regular hourly rate for hours worked beyond 40 hours in a standard workweek.</p></details><details><summary>Does the calculator deduct tax?</summary><p>No. The figures are gross pay, before tax and other deductions. Tax depends on where you live and your personal circumstances, so the tool shows the full amount and leaves tax to your payslip or a tax calculator.</p></details><details><summary>What if I work part-time or irregular hours?</summary><p>Enter your actual average hours per week and the number of weeks you work each year. The calculator adjusts the annual total from those figures instead of assuming a full-time schedule, so part-time and seasonal work are covered too.</p></details><details><summary>Can I compare two different job offers?</summary><p>Yes. Run the first offer through the calculator and note the annual and monthly figures, then change the rate and hours to the second offer. Comparing the same breakdowns side by side makes the better offer clear.</p></details><details><summary>Is my pay information kept private?</summary><p>Yes. Every calculation runs entirely in your browser. Your rates and hours are never uploaded or stored, and closing the tab leaves nothing behind.</p></details>
+
+    </div>
+
+  
+<aside class="tk-seo-callout"><strong>Pair this with:</strong> <a href="/mortgage-calculator/">Mortgage Calculator</a>, <a href="/date-calculator/">Date Calculator</a>, and <a href="/ratio-calculator/">Ratio Calculator</a>.</aside>
+</section>
+
+
+
+<section class="tool-chain-section" aria-label="Next steps">
+  <h2>Keep working locally</h2>
+  <p>Pair Salary Calculator with another local utility:</p>
+  <nav class="tool-chain"><a href="/interest-calculator/">Interest Calculator</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/tax-calculator/">Sales Tax &amp; VAT Calculator</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/discount-calculator/">Discount Calculator</a></nav>
+</section>
+
+  <section class="tool-category-section">
+
+    <h2>Similar browser tools</h2>
+
+    <div class="cards"><a class="card cat-calc" href="/interest-calculator/" data-category="calculators">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-calc" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M7 16l4-4 4 4 6-6"/></svg>
+
+    </div>
+
+    <span class="card-badge">Calculators</span>
+
+  </div>
+
+  <strong>Interest Calculator</strong>
+
+  <span>Calculate simple interest and compound interest with annual APY and amortization schedules.</span>
+
+</a><a class="card cat-calc" href="/tax-calculator/" data-category="calculators">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-calc" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+
+    </div>
+
+    <span class="card-badge">Calculators</span>
+
+  </div>
+
+  <strong>Sales Tax &amp; VAT Calculator</strong>
+
+  <span>Calculate VAT, GST, and sales tax with net to gross or gross to net reverse calculations.</span>
+
+</a><a class="card cat-calc" href="/discount-calculator/" data-category="calculators">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-calc" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82zM7 7h.01"/></svg>
+
+    </div>
+
+    <span class="card-badge">Calculators</span>
+
+  </div>
+
+  <strong>Discount Calculator</strong>
+
+  <span>Calculate final sales price, total savings, and optional tax for shopping discounts.</span>
+
+</a><a class="card cat-calc" href="/mortgage-calculator/" data-category="calculators">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-calc" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM9 22V12h6v10"/></svg>
+
+    </div>
+
+    <span class="card-badge">Calculators</span>
+
+  </div>
+
+  <strong>Mortgage Calculator</strong>
+
+  <span>Calculate monthly mortgage payments, loan amortization, property taxes, and total interest.</span>
+
+</a></div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner"><div class="footer-brand" style="display:flex;justify-content:center;align-items:center;margin-bottom:8px;">
+      <a class="logo" href="/" aria-label="Toolswick Homepage">
+        <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#2f5bff"/>
+          <rect x="7" y="7" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="17" y="7" width="8" height="8" rx="2" fill="#b7c4ff"/>
+          <rect x="17" y="17" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="7" y="17" width="8" height="8" rx="2" fill="#b7c4ff"/>
+        </svg>
+        <span class="logo-text">Toolswick<b>.</b></span>
+      </a>
+    </div>
+    <p class="footer-tagline" style="text-align:center;color:var(--muted);margin:0 0 14px;">Free online tools that run entirely in your browser — no sign-up, no uploads, your files never leave your device.</p>
+    <div class="footer-links" style="display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:18px 28px;margin-bottom:14px;">
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Service</a>
+      <a href="/cookies/">Cookie Policy</a>
+      <a href="/disclaimer/">Disclaimer</a>
+    </div>
+    <nav class="footer-content footer-map" aria-label="Browse tools by category"><div class="footer-col"><h4>Top PDF Tools</h4><div class="footer-links-list"><a href="/merge-pdf/">Merge PDF</a><a href="/split-pdf/">Split PDF</a><a href="/compress-pdf/">Compress PDF</a><a href="/pdf-to-image/">PDF to Image</a><a href="/jpg-to-pdf/">JPG to PDF</a><a href="/pdf-to-text/">PDF to Text</a></div></div><div class="footer-col"><h4>Popular Image Tools</h4><div class="footer-links-list"><a href="/compress-image/">Image Compressor</a><a href="/resize-image/">Image Resizer</a><a href="/crop-image/">Crop Image</a><a href="/convert-to-webp/">Convert to WebP</a><a href="/png-to-jpg/">PNG to JPG</a><a href="/image-base64/">Image to Base64</a></div></div><div class="footer-col"><h4>Developer Essentials</h4><div class="footer-links-list"><a href="/json-formatter/">JSON Formatter</a><a href="/base64-tool/">Base64 Tool</a><a href="/qr-code-generator/">QR Code Generator</a><a href="/regex-tester/">Regex Tester &amp; Debugger</a><a href="/password-generator/">Password Generator</a><a href="/word-counter/">Word Counter</a></div></div><div class="footer-col"><h4>Popular Calculators</h4><div class="footer-links-list"><a href="/percentage-calculator/">Percentage Calculator</a><a href="/age-calculator/">Age Calculator</a><a href="/bmi-calculator/">BMI Calculator</a><a href="/loan-calculator/">Loan Calculator</a><a href="/scientific-calculator/">Scientific Calculator</a><a href="/tax-calculator/">Sales Tax &amp; VAT Calculator</a></div></div></nav>
+    <p style="text-align:center;margin:0 0 14px;"><a href="/sitemap/">Browse all 175 free tools &rarr;</a></p>
+    <div class="footer-bottom" style="text-align:center;">
+      <p>&copy; 2026 Toolswick. All rights reserved. 100% Free &amp; Private Client-Side Tools.</p>
+    </div>
+  </div>
+  </footer>
+</div><!-- /.page -->
+</div><!-- /.shell -->
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="/js/tools-index.v4.js?v=4.3" defer></script><script src="/js/common.v2.js?v=4.7" defer></script><script src="/js/salary-calculator.v2.js?v=4.3" defer></script>
+
+</body></html>
+

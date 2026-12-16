@@ -1,0 +1,11 @@
+# Legacy removed/moved tool URLs redirected cleanly (301)
+/voice-recorder /audio-tools/ 301
+/voice-recorder/ /audio-tools/ 301
+/currency-converter /calculators/ 301
+/currency-converter/ /calculators/ 301
+/screen-recorder /productivity/ 301
+/screen-recorder/ /productivity/ 301
+/heic-to-jpg /image-tools/ 301
+/heic-to-jpg/ /image-tools/ 301
+/security /privacy/ 301
+/security/ /privacy/ 301

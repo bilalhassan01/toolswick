@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Date Calculator Online Free | Toolswick</title>
+<meta name="description" content="Use Date Calculator online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<link rel="canonical" href="https://toolswick.com/date-calculator/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolswick">
+<meta property="og:title" content="Date Calculator Online Free | Toolswick">
+<meta property="og:description" content="Use Date Calculator online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<meta property="og:url" content="https://toolswick.com/date-calculator/">
+<meta property="og:image" content="https://toolswick.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Date Calculator Online Free | Toolswick">
+<meta name="twitter:description" content="Use Date Calculator online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<meta name="twitter:image" content="https://toolswick.com/og-image.png">
+<meta name="theme-color" content="#111827">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>
+(function(){
+  try {
+    var t = localStorage.getItem('toolswick_theme');
+    document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+  } catch(e){ document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+
+
+
+<link rel="stylesheet" href="/css/site.v2.css?v=4.7">
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Date Difference &amp; Calendar Calculator", "url": "https://toolswick.com/date-calculator/", "description": "Calculate exact duration between dates in days, weeks, months, and years, or add/subtract business days from any target date.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Toolswick", "url": "https://toolswick.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does the date calculator handle leap years?", "acceptedAnswer": {"@type": "Answer", "text": "JavaScript native Date objects automatically account for leap year February 29th occurrences across all calendar years."}}, {"@type": "Question", "name": "Are public holidays excluded from business days?", "acceptedAnswer": {"@type": "Answer", "text": "This tool skips standard Saturday and Sunday weekends; regional bank holidays vary by jurisdiction and can be adjusted manually."}}, {"@type": "Question", "name": "Can I calculate negative dates backwards?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, subtracting days or selecting an earlier end date accurately calculates historical date offsets."}}, {"@type": "Question", "name": "What is the difference between the two modes?", "acceptedAnswer": {"@type": "Answer", "text": "Difference mode measures the span between two dates you choose, and reports it in days, weeks, business days, and years, months, and days. Add and subtract mode starts from one base date and moves it forward or backwards by the years, months, weeks, and days you enter."}}, {"@type": "Question", "name": "What does \"Include end date\" do?", "acceptedAnswer": {"@type": "Answer", "text": "It counts both the start day and the end day in the total. Without it, the count covers the days between the two dates; with it ticked, the total is one day longer."}}, {"@type": "Question", "name": "How are business days counted?", "acceptedAnswer": {"@type": "Answer", "text": "Business days skip Saturdays and Sundays, so only Monday to Friday counts. The result shows the number of working days in the span, which is the figure to use for project schedules and deadlines."}}, {"@type": "Question", "name": "Can I find the date a certain number of weeks from today?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Switch to the add mode, tap the Today button to set the base date, choose add, and enter the number of weeks. The result shows the target date and its day of the week."}}, {"@type": "Question", "name": "Does it show the day of the week for the result?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. When you add or subtract days, the result names both the target date and the day of the week, so you can see whether a deadline lands on a weekday or a weekend."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolswick.com/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://toolswick.com/calculators/"}, {"@type": "ListItem", "position": 3, "name": "Date Difference & Calendar Calculator", "item": "https://toolswick.com/date-calculator/"}]}</script>
+
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4MNTMKV6S9");window.addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-4MNTMKV6S9";document.head.appendChild(s);});</script>
+</head><body data-cat="calculators">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="shell">
+<div class="sb-backdrop" id="sbBackdrop"></div>
+<nav class="sb" aria-label="Main" id="sidebar">
+  <a class="brand" href="/" aria-label="Toolswick Desk Home">
+    <div class="brand-ic">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+      </svg>
+    </div>
+    <div class="brand-title">
+      <b>Toolswick</b>
+      <span>Utility Desk &middot; 175 Tools</span>
+    </div>
+  </a>
+
+  <div class="nh">Main</div>
+  <a class="nv" href="/" data-navcat="home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 11h7v9h-7zM4 14h7v6H4z"/></svg>
+    <span class="lab">All Tools</span>
+    <span class="bd">175</span>
+  </a>
+  <a class="nv" href="/sitemap/" data-navcat="sitemap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+    <span class="lab">Directory</span>
+  </a>
+
+  <div class="nh">Files &amp; Media</div>
+  <a class="nv" href="/pdf-tools/" data-navcat="pdf-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+    <span class="lab">PDF Tools</span>
+    <span class="bd">23</span>
+  </a>
+  <a class="nv" href="/image-tools/" data-navcat="image-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="lab">Image Tools</span>
+    <span class="bd">26</span>
+  </a>
+  <a class="nv" href="/audio-tools/" data-navcat="audio-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <span class="lab">Audio Tools</span>
+    <span class="bd">4</span>
+  </a>
+
+  <div class="nh">Data &amp; Math</div>
+  <a class="nv" href="/developer-data/" data-navcat="developer-data">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+    <span class="lab">Developer &amp; Data</span>
+    <span class="bd">50</span>
+  </a>
+  <a class="nv" href="/text-writing/" data-navcat="text-writing">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>
+    <span class="lab">Text &amp; Writing</span>
+    <span class="bd">14</span>
+  </a>
+  <a class="nv" href="/calculators/" data-navcat="calculators">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8" y2="11.01"/><line x1="12" y1="11" x2="12" y2="11.01"/><line x1="16" y1="11" x2="16" y2="11.01"/><line x1="8" y1="15" x2="8" y2="15.01"/><line x1="12" y1="15" x2="12" y2="15.01"/><line x1="16" y1="15" x2="16" y2="19"/></svg>
+    <span class="lab">Calculators</span>
+    <span class="bd">46</span>
+  </a>
+
+  <div class="nh">Utilities</div>
+  <a class="nv" href="/time-date/" data-navcat="time-date">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+    <span class="lab">Time &amp; Date</span>
+    <span class="bd">4</span>
+  </a>
+  <a class="nv" href="/productivity/" data-navcat="productivity">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    <span class="lab">Productivity</span>
+    <span class="bd">8</span>
+  </a>
+
+  <div class="sb-foot">
+    <div style="color:#ffffff;font-weight:600">100% Client-Side</div>
+    <div style="color:#7d879c;margin-top:2px">Browser Sandbox &middot; 0 Uploads</div>
+    <div class="sb-foot-links">
+      <a href="/privacy/">Privacy</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </div>
+  </div>
+</nav>
+<div class="page">
+<div class="top" id="topbar">
+  <button type="button" class="mobile-sb-btn" id="mobileSbBtn" aria-label="Open navigation menu">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <div class="find-wrap">
+    <svg class="find-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+    <input id="globalToolFinder" class="f" type="search" placeholder="Find a tool: compress pdf, image, json, loan..." autocomplete="off" aria-label="Find any tool">
+    <span class="find-kbd">/</span>
+    <div class="find-pop" id="globalFindPop" role="listbox" aria-label="Matching tools"></div>
+  </div>
+  <div class="top-spacer"></div>
+  <span class="top-status-pill"><span class="top-status-dot"></span>0 Uploads &middot; Private</span>
+  <span class="sub">View</span>
+  <div class="seg" role="group" aria-label="Theme mode">
+    <button type="button" class="on" data-theme-pick="light">Desk</button>
+    <button type="button" data-theme-pick="dark">Dark</button>
+  </div>
+</div>
+
+
+
+<main id="main">
+
+  <div class="desk-header">
+  <nav class="crumbs" aria-label="Breadcrumb">
+
+    <a href="/">Home</a> <span>&rsaquo;</span>
+
+    <a href="/calculators/">Calculators</a> <span>&rsaquo;</span>
+
+    <span>Date Difference &amp; Calendar Calculator</span>
+
+  </nav>
+  <div class="desk-title-row">
+    <div class="tool-header-title-row">
+
+      <div class="tool-header-icon-box cat-calc" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 4H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zM16 2v4M8 2v4M3 10h18"/></svg>
+
+      </div>
+
+      <div>
+
+        <h1>Date Calculator Online (Fast &amp; Accurate Calculation)</h1>
+
+        <p class="lead">Calculate date spans, working days, and future milestone deadlines accurately.</p>
+
+      </div>
+
+    </div>
+    <div class="desk-stepper" aria-label="Workflow steps"><div class="desk-step is-active"><i>1</i>Input Data</div><div class="desk-step"><i>2</i>Configure</div><div class="desk-step"><i>3</i>View Result</div></div>
+  </div>
+</div>
+
+
+
+  <section class="tool-section" aria-label="Date Difference &amp; Calendar Calculator Workspace">
+    <div class="tool-workspace">
+      <div class="tk-toolbar">
+        <div class="seg" role="tablist" aria-label="Date calculator mode">
+          <button type="button" id="dateTabDiff" class="on" role="tab">Difference Between Dates</button>
+          <button type="button" id="dateTabAdd" role="tab">Add / Subtract Duration</button>
+          <button type="button" id="dateTabInfo" role="tab">Calendar &amp; Week Info</button>
+        </div>
+        <button type="button" class="btn ghost small" id="dateCopySummaryBtn">Copy Summary</button>
+      </div>
+
+      <div id="datePanelDiff">
+        <div class="layout">
+          <div class="card-box">
+            <div class="field">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <label for="dateStart" style="margin:0;">Start Date</label>
+                <button type="button" class="btn ghost small" id="dateTodayStart">Today</button>
+              </div>
+              <input type="date" id="dateStart" style="margin-top:4px;">
+            </div>
+            <div class="field" style="margin-top:10px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <label for="dateEnd" style="margin:0;">End Date</label>
+                <div class="btns" style="gap:4px;">
+                  <button type="button" class="btn ghost small" id="dateSwapBtn" title="Swap Start and End">&uarr;&darr; Swap</button>
+                  <button type="button" class="btn ghost small" id="dateTodayEnd">Today</button>
+                </div>
+              </div>
+              <input type="date" id="dateEnd" style="margin-top:4px;">
+            </div>
+            <label class="field-label" style="margin-top:10px;">Quick End-Date Ranges</label>
+            <div class="chips" id="dateQuickRanges" style="margin-bottom:10px;">
+              <button type="button" class="chip" data-days="7">+7 Days</button>
+              <button type="button" class="chip" data-days="30">+30 Days</button>
+              <button type="button" class="chip" data-days="90">+90 Days</button>
+              <button type="button" class="chip" data-days="365">+1 Year</button>
+              <button type="button" class="chip" data-special="eom">End of Month</button>
+              <button type="button" class="chip" data-special="eoy">End of Year</button>
+            </div>
+            <label class="check"><input type="checkbox" id="dateIncEnd"> Include end date (+1 inclusive day)</label>
+            <div class="field" style="margin-top:8px;">
+              <label for="dateWeekendRule">Weekend Schedule</label>
+              <select id="dateWeekendRule">
+                <option value="sat_sun" selected>Saturday &amp; Sunday (Standard)</option>
+                <option value="fri_sat">Friday &amp; Saturday (Middle East)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="right">
+            <div class="card-box">
+              <span class="hd">Total Elapsed Days</span>
+              <div id="dateResDays" class="tk-hero-digits is-pri" style="margin:6px 0 12px;">--</div>
+              <div class="stats" style="margin-bottom:12px;">
+                <div><dt>Y / M / D Breakdown</dt><dd id="dateResYMD" style="font-size:15px;">--</dd></div>
+                <div><dt>Weeks + Days</dt><dd id="dateResWeeks" style="font-size:15px;">--</dd></div>
+                <div><dt>Business Days</dt><dd id="dateResBizDays" style="font-size:15px;color:var(--ok);">--</dd></div>
+                <div><dt>Weekend Days</dt><dd id="dateResWeekendDays" style="font-size:15px;">--</dd></div>
+              </div>
+              <div class="tk-list-item" style="margin-bottom:0;">
+                <span class="sub">Total Hours &amp; Minutes</span>
+                <strong class="mono" id="dateResHours">--</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="datePanelAdd" style="display:none;">
+        <div class="layout">
+          <div class="card-box">
+            <div class="field">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <label for="dateAddBase" style="margin:0;">Base Date</label>
+                <button type="button" class="btn ghost small" id="dateTodayBase">Today</button>
+              </div>
+              <input type="date" id="dateAddBase" style="margin-top:4px;">
+            </div>
+            <div class="field" style="margin-top:8px;">
+              <label for="dateAddOp">Operation</label>
+              <select id="dateAddOp">
+                <option value="add" selected>+ Add Duration</option>
+                <option value="sub">- Subtract Duration</option>
+              </select>
+            </div>
+            <div class="grid2" style="margin-top:8px;">
+              <div class="field"><label for="dateAddY">Years</label><input type="number" id="dateAddY" value="0" min="0" class="mono"></div>
+              <div class="field"><label for="dateAddM">Months</label><input type="number" id="dateAddM" value="0" min="0" class="mono"></div>
+              <div class="field"><label for="dateAddW">Weeks</label><input type="number" id="dateAddW" value="0" min="0" class="mono"></div>
+              <div class="field"><label for="dateAddD">Days</label><input type="number" id="dateAddD" value="30" min="0" class="mono"></div>
+            </div>
+            <label class="check"><input type="checkbox" id="dateAddBizOnly"> Count business days only (skip weekends)</label>
+          </div>
+          <div class="right">
+            <div class="card-box">
+              <span class="hd">Resulting Target Date</span>
+              <div id="dateResTargetDate" class="tk-hero-digits is-pri" style="font-size:26px;margin:8px 0;">--</div>
+              <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+                <span class="pill" id="dateResTargetDay">--</span>
+                <span class="pill ok" id="dateResTargetRel">--</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="datePanelInfo" style="display:none;">
+        <div class="grid2">
+          <div class="card-box">
+            <div class="field">
+              <label for="dateInfoInput">Inspect Any Calendar Date</label>
+              <input type="date" id="dateInfoInput">
+            </div>
+            <div class="chips">
+              <button type="button" class="chip" id="dateInfoTodayBtn">Jump to Today</button>
+            </div>
+          </div>
+          <div class="card-box">
+            <div class="stats" style="margin-bottom:0;">
+              <div><dt>Day of Week</dt><dd id="dateInfoDow" style="font-size:16px;">--</dd></div>
+              <div><dt>ISO Week</dt><dd id="dateInfoWeek" style="font-size:16px;">--</dd></div>
+              <div><dt>Day of Year</dt><dd id="dateInfoDoy" style="font-size:16px;">--</dd></div>
+              <div><dt>Quarter &amp; Leap Year</dt><dd id="dateInfoQuarter" style="font-size:16px;">--</dd></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="prose">
+<div class="tk-seo-lead"><strong>Overview:</strong> Use Date Calculator online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required. See companion utilities in <a href="/calculators/">Calculators</a>.</div>
+
+
+    <div>
+
+      <h2>Getting started with Date Difference &amp; Calendar Calculator</h2>
+
+      <ol><li>Choose &#x27;Difference Between Dates&#x27; or &#x27;Add / Subtract Days&#x27; mode.</li><li>Pick your start date and end date from the calendar selectors.</li><li>Check &#x27;Include end date&#x27; if counting inclusive calendar intervals.</li><li>Inspect total days, weeks, business days (skipping weekends), and full year/month breakdown.</li></ol>
+
+    </div>
+
+    <div>
+
+      <h2>How Date Difference &amp; Calendar Calculator handles your inputs</h2>
+
+      <p>The date difference engine evaluates elapsed time down to individual milliseconds while correctly handling varying month lengths and leap years.</p><p>Business day counting skips Saturdays and Sundays, computing true project work days.</p><p>Calculations run entirely client-side using JavaScript Date and Intl APIs.</p>
+
+    </div><div><h2>Keeping sensitive data off external servers</h2><p>Dates decide more than we admit: a project deadline, a visa window, a contract notice period, a birthday you cannot afford to miss. Getting the count wrong by a day can mean a missed flight or a late submission, yet most online date tools send your dates to a server and surround a simple count with tracking. This calculator works differently. Every date you enter is processed entirely inside your own browser, on your own device, using the browser&#x27;s own date functions. Nothing is uploaded, nothing is stored on a server, and there is no account to create before you can count a single day. Your plans, deadlines, and personal dates stay on your device, where they belong.</p></div><div><h2>Practical usage tips</h2><p>Using the calculator takes less than a minute, and everything happens on the same page. First, choose your mode: &quot;Difference Between Dates&quot; if you want the span between two dates, or &quot;Add / Subtract Days&quot; if you want to find a date in the future or the past. For a difference, pick your start date and end date from the calendar selectors, using the Today buttons to fill in either date in one tap. Tick &quot;Include end date&quot; if you want to count both the start and the end day, which matters when you are counting calendar days inclusively. The result shows the total days, the total weeks, the business days with weekends skipped, and a full breakdown in years, months, and days, plus the total hours. To add or subtract, pick a base date, choose add or subtract, enter the years, months, weeks, and days, and read the target date and its day of the week.</p></div><div><h2>How parameters affect output</h2><p>The date engine evaluates elapsed time down to individual milliseconds while correctly handling the awkward parts of the calendar: months of different lengths and leap years, including February 29th, are all accounted for automatically by the browser&#x27;s native date handling. The difference mode does more than count days. It breaks the span into years, months, and days so a duration reads naturally, two years, three months, and eleven days, rather than a bare number, and it shows the same span in weeks and in total hours for planning purposes. Business day counting skips Saturdays and Sundays, giving the true number of working days in a span, which is the figure project plans actually run on. The add-and-subtract mode moves a base date by any combination of years, months, weeks, and days, in either direction, and a business-days-only option steps through working days alone. The result names the target date and the day of the week it lands on.</p></div><div><h2>Typical user workflows</h2><p>A date calculator earns its keep wherever a deadline or a countdown matters. Project managers count the working days between a start date and a delivery date, since a span of thirty calendar days may hold only twenty-two working days, and the difference decides whether a schedule is realistic. Travellers count the days until a trip, or the days between two flights, and check whether a visa window covers the whole journey. HR teams work out notice periods and probation end dates, where counting inclusively or exclusively changes the answer by a day. Anyone planning an event counts backwards from the date to find when invitations, bookings, and preparations must happen. People marking anniversaries and milestones use the years-months-days breakdown to see exactly how long it has been.</p></div>
+
+    <div>
+
+      <h2>Date Difference &amp; Calendar Calculator FAQ</h2>
+
+      <details><summary>How does the date calculator handle leap years?</summary><p>JavaScript native Date objects automatically account for leap year February 29th occurrences across all calendar years.</p></details><details><summary>Are public holidays excluded from business days?</summary><p>This tool skips standard Saturday and Sunday weekends; regional bank holidays vary by jurisdiction and can be adjusted manually.</p></details><details><summary>Can I calculate negative dates backwards?</summary><p>Yes, subtracting days or selecting an earlier end date accurately calculates historical date offsets.</p></details><details><summary>What is the difference between the two modes?</summary><p>Difference mode measures the span between two dates you choose, and reports it in days, weeks, business days, and years, months, and days. Add and subtract mode starts from one base date and moves it forward or backwards by the years, months, weeks, and days you enter.</p></details><details><summary>What does &quot;Include end date&quot; do?</summary><p>It counts both the start day and the end day in the total. Without it, the count covers the days between the two dates; with it ticked, the total is one day longer.</p></details><details><summary>How are business days counted?</summary><p>Business days skip Saturdays and Sundays, so only Monday to Friday counts. The result shows the number of working days in the span, which is the figure to use for project schedules and deadlines.</p></details><details><summary>Can I find the date a certain number of weeks from today?</summary><p>Yes. Switch to the add mode, tap the Today button to set the base date, choose add, and enter the number of weeks. The result shows the target date and its day of the week.</p></details><details><summary>Does it show the day of the week for the result?</summary><p>Yes. When you add or subtract days, the result names both the target date and the day of the week, so you can see whether a deadline lands on a weekday or a weekend.</p></details>
+
+    </div>
+
+  
+<aside class="tk-seo-callout"><strong>Related tools:</strong> Try <a href="/ratio-calculator/">Ratio Calculator</a>, <a href="/gpa-calculator/">GPA Calculator</a>, and <a href="/world-clock/">World Clock directly</a> next in your browser.</aside>
+</section>
+
+
+
+<section class="tool-chain-section" aria-label="Next steps">
+  <h2>Related next tools</h2>
+  <p>Pair Date Calculator with another local utility:</p>
+  <nav class="tool-chain"><a href="/time-converter/">Time Converter</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/age-calculator/">Age Calculator</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/world-clock/">World Clock</a></nav>
+</section>
+
+  <section class="tool-category-section">
+
+    <h2>Explore Calculators</h2>
+
+    <div class="cards"><a class="card cat-calc" href="/time-converter/" data-category="calculators">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-calc" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zm0-14v4l3 3"/></svg>
+
+    </div>
+
+    <span class="card-badge">Calculators</span>
+
+  </div>
+
+  <strong>Time Converter</strong>
+
+  <span>Convert milliseconds, seconds, minutes, hours, days, weeks, months, and years.</span>
+
+</a><a class="card cat-calc" href="/age-calculator/" data-category="calculators">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-calc" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M3 9h18" stroke-width="2"/><path d="M8 2v4M16 2v4" stroke-width="2.2"/><circle cx="12" cy="15" r="3.5" fill="currentColor" fill-opacity="0.3"/><polyline points="12 13.5 12 15 13.5 15" stroke-width="1.8"/></svg>
+
+    </div>
+
+    <span class="card-badge">Calculators</span>
+
+  </div>
+
+  <strong>Age Calculator</strong>
+
+  <span>Calculate exact age in years, months, days, and total days lived.</span>
+
+</a><a class="card cat-calc" href="/world-clock/" data-category="calculators">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-calc" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8zm1-13h-2v6l5.25 3.15.75-1.23-4-2.42z"/></svg>
+
+    </div>
+
+    <span class="card-badge">Calculators</span>
+
+  </div>
+
+  <strong>World Clock</strong>
+
+  <span>Track live international timezones with meeting planner and synchronized global clocks.</span>
+
+</a><a class="card cat-calc" href="/stopwatch/" data-category="calculators">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-calc" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8zm0-13a1 1 0 0 0-1 1v4a1 1 0 0 0 .29.71l2.5 2.5a1 1 0 0 0 1.42-1.42L13 11.41V8a1 1 0 0 0-1-1z"/></svg>
+
+    </div>
+
+    <span class="card-badge">Calculators</span>
+
+  </div>
+
+  <strong>Online Stopwatch</strong>
+
+  <span>Precise millisecond stopwatch with lap tracking and countdown timer with Web Audio alert.</span>
+
+</a></div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner"><div class="footer-brand" style="display:flex;justify-content:center;align-items:center;margin-bottom:8px;">
+      <a class="logo" href="/" aria-label="Toolswick Homepage">
+        <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#2f5bff"/>
+          <rect x="7" y="7" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="17" y="7" width="8" height="8" rx="2" fill="#b7c4ff"/>
+          <rect x="17" y="17" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="7" y="17" width="8" height="8" rx="2" fill="#b7c4ff"/>
+        </svg>
+        <span class="logo-text">Toolswick<b>.</b></span>
+      </a>
+    </div>
+    <p class="footer-tagline" style="text-align:center;color:var(--muted);margin:0 0 14px;">Free online tools that run entirely in your browser — no sign-up, no uploads, your files never leave your device.</p>
+    <div class="footer-links" style="display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:18px 28px;margin-bottom:14px;">
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Service</a>
+      <a href="/cookies/">Cookie Policy</a>
+      <a href="/disclaimer/">Disclaimer</a>
+    </div>
+    <nav class="footer-content footer-map" aria-label="Browse tools by category"><div class="footer-col"><h4>Top PDF Tools</h4><div class="footer-links-list"><a href="/merge-pdf/">Merge PDF</a><a href="/split-pdf/">Split PDF</a><a href="/compress-pdf/">Compress PDF</a><a href="/pdf-to-image/">PDF to Image</a><a href="/jpg-to-pdf/">JPG to PDF</a><a href="/pdf-to-text/">PDF to Text</a></div></div><div class="footer-col"><h4>Popular Image Tools</h4><div class="footer-links-list"><a href="/compress-image/">Image Compressor</a><a href="/resize-image/">Image Resizer</a><a href="/crop-image/">Crop Image</a><a href="/convert-to-webp/">Convert to WebP</a><a href="/png-to-jpg/">PNG to JPG</a><a href="/image-base64/">Image to Base64</a></div></div><div class="footer-col"><h4>Developer Essentials</h4><div class="footer-links-list"><a href="/json-formatter/">JSON Formatter</a><a href="/base64-tool/">Base64 Tool</a><a href="/qr-code-generator/">QR Code Generator</a><a href="/regex-tester/">Regex Tester &amp; Debugger</a><a href="/password-generator/">Password Generator</a><a href="/word-counter/">Word Counter</a></div></div><div class="footer-col"><h4>Popular Calculators</h4><div class="footer-links-list"><a href="/percentage-calculator/">Percentage Calculator</a><a href="/age-calculator/">Age Calculator</a><a href="/bmi-calculator/">BMI Calculator</a><a href="/loan-calculator/">Loan Calculator</a><a href="/scientific-calculator/">Scientific Calculator</a><a href="/tax-calculator/">Sales Tax &amp; VAT Calculator</a></div></div></nav>
+    <p style="text-align:center;margin:0 0 14px;"><a href="/sitemap/">Browse all 175 free tools &rarr;</a></p>
+    <div class="footer-bottom" style="text-align:center;">
+      <p>&copy; 2026 Toolswick. All rights reserved. 100% Free &amp; Private Client-Side Tools.</p>
+    </div>
+  </div>
+  </footer>
+</div><!-- /.page -->
+</div><!-- /.shell -->
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="/js/tools-index.v4.js?v=4.3" defer></script><script src="/js/common.v2.js?v=4.7" defer></script><script src="/js/date-calculator.v2.js?v=4.7" defer></script>
+
+</body></html>
+

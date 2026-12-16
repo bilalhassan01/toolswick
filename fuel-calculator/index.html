@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fuel Cost Calculator Online Free | Toolswick</title>
+<meta name="description" content="Use Fuel Calculator online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<link rel="canonical" href="https://toolswick.com/fuel-calculator/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolswick">
+<meta property="og:title" content="Fuel Cost Calculator Online Free | Toolswick">
+<meta property="og:description" content="Use Fuel Calculator online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<meta property="og:url" content="https://toolswick.com/fuel-calculator/">
+<meta property="og:image" content="https://toolswick.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fuel Cost Calculator Online Free | Toolswick">
+<meta name="twitter:description" content="Use Fuel Calculator online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<meta name="twitter:image" content="https://toolswick.com/og-image.png">
+<meta name="theme-color" content="#111827">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>
+(function(){
+  try {
+    var t = localStorage.getItem('toolswick_theme');
+    document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+  } catch(e){ document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+
+
+
+<link rel="stylesheet" href="/css/site.v2.css?v=4.7">
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Fuel Cost &amp; Trip Economy Calculator", "url": "https://toolswick.com/fuel-calculator/", "description": "Calculate total trip fuel expense, gallons or liters consumed, cost per passenger, and cost per mile or kilometer.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Toolswick", "url": "https://toolswick.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I convert MPG to L/100km?", "acceptedAnswer": {"@type": "Answer", "text": "Divide 235.215 by the US MPG rating (for example, 30 MPG is approximately 7.84 L/100km)."}}, {"@type": "Question", "name": "How is cost per passenger calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Total fuel cost is divided evenly among the number of passengers traveling together."}}, {"@type": "Question", "name": "Can I calculate round trips?", "acceptedAnswer": {"@type": "Answer", "text": "Double your one-way travel distance to calculate the entire round-trip fuel expenditure."}}, {"@type": "Question", "name": "How accurate is the fuel estimate?", "acceptedAnswer": {"@type": "Answer", "text": "It is as accurate as the figures you enter. Real consumption varies with traffic, hills, air conditioning, and driving style, so treat the result as a good estimate rather than a guarantee — and keep a small margin in your budget."}}, {"@type": "Question", "name": "Should I use the manufacturer's consumption figure or my own?", "acceptedAnswer": {"@type": "Answer", "text": "Your own, if you know it. Manufacturer figures come from standardised tests, and most cars use more in everyday driving. Track a few fill-ups and use your real average for the most honest estimate."}}, {"@type": "Question", "name": "Can I include tolls and other trip costs?", "acceptedAnswer": {"@type": "Answer", "text": "No — this tool covers fuel only. Add tolls, parking, and food separately to get the full trip budget, using the fuel total as the starting point."}}, {"@type": "Question", "name": "What if fuel prices differ along my route?", "acceptedAnswer": {"@type": "Answer", "text": "Use the highest price you expect to pay, or an average of the prices along the way. The tool lets you change the price instantly, so you can test both and see the range."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolswick.com/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://toolswick.com/calculators/"}, {"@type": "ListItem", "position": 3, "name": "Fuel Cost & Trip Economy Calculator", "item": "https://toolswick.com/fuel-calculator/"}]}</script>
+
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4MNTMKV6S9");window.addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-4MNTMKV6S9";document.head.appendChild(s);});</script>
+</head><body data-cat="calculators">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="shell">
+<div class="sb-backdrop" id="sbBackdrop"></div>
+<nav class="sb" aria-label="Main" id="sidebar">
+  <a class="brand" href="/" aria-label="Toolswick Desk Home">
+    <div class="brand-ic">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+      </svg>
+    </div>
+    <div class="brand-title">
+      <b>Toolswick</b>
+      <span>Utility Desk &middot; 175 Tools</span>
+    </div>
+  </a>
+
+  <div class="nh">Main</div>
+  <a class="nv" href="/" data-navcat="home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 11h7v9h-7zM4 14h7v6H4z"/></svg>
+    <span class="lab">All Tools</span>
+    <span class="bd">175</span>
+  </a>
+  <a class="nv" href="/sitemap/" data-navcat="sitemap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+    <span class="lab">Directory</span>
+  </a>
+
+  <div class="nh">Files &amp; Media</div>
+  <a class="nv" href="/pdf-tools/" data-navcat="pdf-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+    <span class="lab">PDF Tools</span>
+    <span class="bd">23</span>
+  </a>
+  <a class="nv" href="/image-tools/" data-navcat="image-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="lab">Image Tools</span>
+    <span class="bd">26</span>
+  </a>
+  <a class="nv" href="/audio-tools/" data-navcat="audio-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <span class="lab">Audio Tools</span>
+    <span class="bd">4</span>
+  </a>
+
+  <div class="nh">Data &amp; Math</div>
+  <a class="nv" href="/developer-data/" data-navcat="developer-data">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+    <span class="lab">Developer &amp; Data</span>
+    <span class="bd">50</span>
+  </a>
+  <a class="nv" href="/text-writing/" data-navcat="text-writing">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>
+    <span class="lab">Text &amp; Writing</span>
+    <span class="bd">14</span>
+  </a>
+  <a class="nv" href="/calculators/" data-navcat="calculators">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8" y2="11.01"/><line x1="12" y1="11" x2="12" y2="11.01"/><line x1="16" y1="11" x2="16" y2="11.01"/><line x1="8" y1="15" x2="8" y2="15.01"/><line x1="12" y1="15" x2="12" y2="15.01"/><line x1="16" y1="15" x2="16" y2="19"/></svg>
+    <span class="lab">Calculators</span>
+    <span class="bd">46</span>
+  </a>
+
+  <div class="nh">Utilities</div>
+  <a class="nv" href="/time-date/" data-navcat="time-date">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+    <span class="lab">Time &amp; Date</span>
+    <span class="bd">4</span>
+  </a>
+  <a class="nv" href="/productivity/" data-navcat="productivity">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    <span class="lab">Productivity</span>
+    <span class="bd">8</span>
+  </a>
+
+  <div class="sb-foot">
+    <div style="color:#ffffff;font-weight:600">100% Client-Side</div>
+    <div style="color:#7d879c;margin-top:2px">Browser Sandbox &middot; 0 Uploads</div>
+    <div class="sb-foot-links">
+      <a href="/privacy/">Privacy</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </div>
+  </div>
+</nav>
+<div class="page">
+<div class="top" id="topbar">
+  <button type="button" class="mobile-sb-btn" id="mobileSbBtn" aria-label="Open navigation menu">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <div class="find-wrap">
+    <svg class="find-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+    <input id="globalToolFinder" class="f" type="search" placeholder="Find a tool: compress pdf, image, json, loan..." autocomplete="off" aria-label="Find any tool">
+    <span class="find-kbd">/</span>
+    <div class="find-pop" id="globalFindPop" role="listbox" aria-label="Matching tools"></div>
+  </div>
+  <div class="top-spacer"></div>
+  <span class="top-status-pill"><span class="top-status-dot"></span>0 Uploads &middot; Private</span>
+  <span class="sub">View</span>
+  <div class="seg" role="group" aria-label="Theme mode">
+    <button type="button" class="on" data-theme-pick="light">Desk</button>
+    <button type="button" data-theme-pick="dark">Dark</button>
+  </div>
+</div>
+
+
+
+<main id="main">
+
+  <div class="desk-header">
+  <nav class="crumbs" aria-label="Breadcrumb">
+
+    <a href="/">Home</a> <span>&rsaquo;</span>
+
+    <a href="/calculators/">Calculators</a> <span>&rsaquo;</span>
+
+    <span>Fuel Cost &amp; Trip Economy Calculator</span>
+
+  </nav>
+  <div class="desk-title-row">
+    <div class="tool-header-title-row">
+
+      <div class="tool-header-icon-box cat-calc" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 22h12M4 9h10M4 5h10a2 2 0 0 1 2 2v15H3V7a2 2 0 0 1 2-2zm14 4h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2"/></svg>
+
+      </div>
+
+      <div>
+
+        <h1>Fuel Calculator Online (Fast &amp; Accurate Calculation)</h1>
+
+        <p class="lead">Plan road trips, calculate gas expenses, and divide fuel costs fairly among travel passengers.</p>
+
+      </div>
+
+    </div>
+    <div class="desk-stepper" aria-label="Workflow steps"><div class="desk-step is-active"><i>1</i>Input Data</div><div class="desk-step"><i>2</i>Configure</div><div class="desk-step"><i>3</i>View Result</div></div>
+  </div>
+</div>
+
+
+
+  <section class="tool-section" aria-label="Fuel Cost &amp; Trip Economy Calculator Workspace">
+
+    
+
+<div class="tool-workspace">
+
+  <div class="grid2">
+
+    <div class="card-box">
+
+      <div class="field">
+
+        <label for="fuelUnit">Measurement System</label>
+
+        <select id="fuelUnit" class="field">
+
+          <option value="metric" selected>Metric (Kilometers, L/100km, $/L)</option>
+
+          <option value="imperial">Imperial (Miles, MPG, $/Gal)</option>
+
+        </select>
+
+      </div>
+
+      <div class="field" style="margin-top:10px;">
+
+        <label for="fuelDist">Trip Distance (<span id="fuelDistUnit">km</span>)</label>
+
+        <input type="number" id="fuelDist" value="350" min="0" step="any" class="field">
+
+      </div>
+
+      <div class="field" style="margin-top:10px;">
+
+        <label for="fuelEcon" id="fuelEconLabel">Fuel Economy (L/100km)</label>
+
+        <input type="number" id="fuelEcon" value="7.5" min="0.1" step="any" class="field">
+
+      </div>
+
+      <div class="grid2" style="margin-top:10px; gap:10px;">
+
+        <div class="field" style="margin:0;">
+
+          <label for="fuelPrice" id="fuelPriceUnit">Price per Liter</label>
+
+          <div style="display:flex; gap:6px;">
+
+            <select id="fuelCur" class="field" style="flex:0 0 65px;">
+
+              <option value="$">$</option>
+
+              <option value="€">€</option>
+
+              <option value="£">£</option>
+
+              <option value="¥">¥</option>
+
+              <option value="₹">₹</option>
+
+            <option value="PKR">PKR</option><option value="SAR">SAR</option><option value="AED">AED</option></select>
+
+            <input type="number" id="fuelPrice" value="1.65" min="0" step="any" class="field" style="flex:1;">
+
+          </div>
+
+        </div>
+
+        <div class="field" style="margin:0;">
+
+          <label for="fuelPass">Passengers Sharing</label>
+
+          <input type="number" id="fuelPass" value="1" min="1" max="50" class="field">
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="card-box" style="display:flex; flex-direction:column; justify-content:center; background:var(--surface);">
+
+      <span style="font-size:0.85rem; color:var(--muted); text-transform:uppercase;">Total Trip Fuel Cost</span>
+
+      <div id="fuelTotalCost" style="font-size:2rem; font-weight:700; color:var(--pri); margin:6px 0;">--</div>
+
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:10px 0; border-top:1px solid var(--line); padding-top:10px;">
+
+        <div>
+
+          <span style="font-size:0.8rem; color:var(--muted);">Total Fuel Volume</span>
+
+          <div id="fuelTotalFuel" style="font-size:1.05rem; font-weight:600;">--</div>
+
+        </div>
+
+        <div>
+
+          <span style="font-size:0.8rem; color:var(--muted);">Cost Per Person</span>
+
+          <div id="fuelCostPass" style="font-size:1.05rem; font-weight:600; color:#38bdf8;">--</div>
+
+        </div>
+
+        <div>
+
+          <span style="font-size:0.8rem; color:var(--muted);">Cost Per Distance</span>
+
+          <div id="fuelCostDist" style="font-size:1.05rem; font-weight:600;">--</div>
+
+        </div>
+
+        <div>
+
+          <span style="font-size:0.8rem; color:var(--muted);">Equivalent Economy</span>
+
+          <div id="fuelEquivEcon" style="font-size:1.05rem; font-weight:600;">--</div>
+
+        </div>
+
+      </div>
+
+      <div style="margin-top:6px;">
+
+        <button type="button" class="btn small" id="fuelCopyBtn">Copy Trip Summary</button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+
+  </section>
+
+
+
+  <section class="prose">
+<div class="tk-seo-lead"><strong>Overview:</strong> Use Fuel Calculator online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required. More tools in this group are listed under <a href="/calculators/">Calculators</a>.</div>
+
+
+    <div>
+
+      <h2>Running Fuel Cost &amp; Trip Economy Calculator</h2>
+
+      <ol><li>Choose your measurement system: Metric (km, L/100km, $/L) or Imperial (miles, MPG, $/gal).</li><li>Enter total planned trip distance.</li><li>Input vehicle fuel consumption rating and current fuel price per unit.</li><li>Specify passenger count to divide costs automatically.</li></ol>
+
+    </div>
+
+    <div>
+
+      <h2>Browser execution behavior</h2>
+
+      <p>In metric mode, total liters required equals (Distance / 100) × L/100km. In imperial mode, gallons required equals Distance / MPG.</p><p>The tool automatically converts fuel ratings between US MPG and European L/100km (MPG = 235.215 / L/100km).</p><p>Calculations execute entirely inside local browser memory with zero tracking.</p>
+
+    </div><div><h2>Zero-upload design advantages</h2><p>A fuel estimate involves your trip, your car, and the price you pay at the pump, details of your own travel that do not need to leave your device. This tool runs the whole calculation inside your browser, so the distances, consumption figures, and prices you type are never uploaded, never stored, and vanish when you close the tab. You get a clear trip budget without an account or any data leaving your machine.</p></div><div><h2>Quick reference guide</h2><p>First choose your measurement system: Metric (kilometres, litres per 100 km, price per litre) or Imperial (miles, miles per gallon, price per gallon). Enter the total trip distance, your vehicle&#x27;s fuel consumption, and the current fuel price. If you are travelling with others, enter the number of passengers and the tool divides the cost automatically. The results appear at once: total fuel needed, total cost, cost per passenger, and cost per mile or kilometre. Change any figure and the budget updates instantly.</p></div><div><h2>Accuracy and format details</h2><p>In metric mode, the litres needed equal the distance divided by 100, multiplied by the litres-per-100km figure; in imperial mode, gallons needed equal distance divided by miles per gallon. The tool also converts between the two consumption ratings automatically, US miles per gallon equals 235.215 divided by litres per 100 km, so you can compare a car rated in one system against a car rated in the other. The per-passenger split divides the total evenly, which settles the question of who owes what before the trip starts. Cost per mile or per kilometre is shown too, which is the figure that makes different trips easy to compare. If your route mixes city and motorway driving, try entering your real-world consumption rather than the best-case figure, most cars use more fuel in stop-start traffic than on a steady motorway run.</p></div><div><h2>Who uses this utility</h2><p>Road-trippers budget a holiday drive before leaving, checking whether the fuel cost fits the plan. Friends sharing a car split the fuel bill fairly with the per-passenger figure instead of arguing about it afterwards. Commuters compare the weekly cost of driving against a train or bus fare. Car buyers compare two models&#x27; consumption ratings in the same units to see which is genuinely cheaper to run. Delivery drivers and couriers work out the fuel cost of a day&#x27;s route and what it means per job.</p></div>
+
+    <div>
+
+      <h2>Questions about privacy and limits</h2>
+
+      <details><summary>How do I convert MPG to L/100km?</summary><p>Divide 235.215 by the US MPG rating (for example, 30 MPG is approximately 7.84 L/100km).</p></details><details><summary>How is cost per passenger calculated?</summary><p>Total fuel cost is divided evenly among the number of passengers traveling together.</p></details><details><summary>Can I calculate round trips?</summary><p>Double your one-way travel distance to calculate the entire round-trip fuel expenditure.</p></details><details><summary>How accurate is the fuel estimate?</summary><p>It is as accurate as the figures you enter. Real consumption varies with traffic, hills, air conditioning, and driving style, so treat the result as a good estimate rather than a guarantee, and keep a small margin in your budget.</p></details><details><summary>Should I use the manufacturer&#x27;s consumption figure or my own?</summary><p>Your own, if you know it. Manufacturer figures come from standardised tests, and most cars use more in everyday driving. Track a few fill-ups and use your real average for the most honest estimate.</p></details><details><summary>Can I include tolls and other trip costs?</summary><p>No, this tool covers fuel only. Add tolls, parking, and food separately to get the full trip budget, using the fuel total as the starting point.</p></details><details><summary>What if fuel prices differ along my route?</summary><p>Use the highest price you expect to pay, or an average of the prices along the way. The tool lets you change the price instantly, so you can test both and see the range.</p></details>
+
+    </div>
+
+  
+<aside class="tk-seo-callout"><strong>Pair this with:</strong> <a href="/salary-calculator/">Salary Calculator</a>, <a href="/mortgage-calculator/">Mortgage Calculator</a>, and <a href="/date-calculator/">Date Calculator</a>.</aside>
+</section>
+
+
+
+<section class="tool-chain-section" aria-label="Next steps">
+  <h2>Related next tools</h2>
+  <p>Pair Fuel Cost Calculator with another local utility:</p>
+  <nav class="tool-chain"><a href="/speed-converter/">Speed Converter</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/length-converter/">Length Converter</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/salary-calculator/">Salary Calculator</a></nav>
+</section>
+
+  <section class="tool-category-section">
+
+    <h2>Explore Calculators</h2>
+
+    <div class="cards"><a class="card cat-calc" href="/speed-converter/" data-category="calculators">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-calc" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 14l4-4m-8 2a7 7 0 1 1 12 0 7 7 0 0 1-12 0z"/></svg>
+
+    </div>
+
+    <span class="card-badge">Calculators</span>
+
+  </div>
+
+  <strong>Speed Converter</strong>
+
+  <span>Convert km/h, mph, m/s, knots, feet per second, and Mach speed numbers.</span>
+
+</a><a class="card cat-calc" href="/length-converter/" data-category="calculators">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-calc" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h20M7 9v6M12 7v10M17 9v6"/></svg>
+
+    </div>
+
+    <span class="card-badge">Calculators</span>
+
+  </div>
+
+  <strong>Length Converter</strong>
+
+  <span>Convert meters, feet, inches, kilometers, miles, centimeters, yards, and nautical miles.</span>
+
+</a><a class="card cat-calc" href="/salary-calculator/" data-category="calculators">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-calc" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h20v14H2zM16 3H8v4h8zM12 12v4"/></svg>
+
+    </div>
+
+    <span class="card-badge">Calculators</span>
+
+  </div>
+
+  <strong>Salary Calculator</strong>
+
+  <span>Convert hourly wage to annual salary, monthly, bi-weekly, and weekly pay with overtime.</span>
+
+</a><a class="card cat-calc" href="/discount-calculator/" data-category="calculators">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-calc" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82zM7 7h.01"/></svg>
+
+    </div>
+
+    <span class="card-badge">Calculators</span>
+
+  </div>
+
+  <strong>Discount Calculator</strong>
+
+  <span>Calculate final sales price, total savings, and optional tax for shopping discounts.</span>
+
+</a></div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner"><div class="footer-brand" style="display:flex;justify-content:center;align-items:center;margin-bottom:8px;">
+      <a class="logo" href="/" aria-label="Toolswick Homepage">
+        <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#2f5bff"/>
+          <rect x="7" y="7" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="17" y="7" width="8" height="8" rx="2" fill="#b7c4ff"/>
+          <rect x="17" y="17" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="7" y="17" width="8" height="8" rx="2" fill="#b7c4ff"/>
+        </svg>
+        <span class="logo-text">Toolswick<b>.</b></span>
+      </a>
+    </div>
+    <p class="footer-tagline" style="text-align:center;color:var(--muted);margin:0 0 14px;">Free online tools that run entirely in your browser — no sign-up, no uploads, your files never leave your device.</p>
+    <div class="footer-links" style="display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:18px 28px;margin-bottom:14px;">
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Service</a>
+      <a href="/cookies/">Cookie Policy</a>
+      <a href="/disclaimer/">Disclaimer</a>
+    </div>
+    <nav class="footer-content footer-map" aria-label="Browse tools by category"><div class="footer-col"><h4>Top PDF Tools</h4><div class="footer-links-list"><a href="/merge-pdf/">Merge PDF</a><a href="/split-pdf/">Split PDF</a><a href="/compress-pdf/">Compress PDF</a><a href="/pdf-to-image/">PDF to Image</a><a href="/jpg-to-pdf/">JPG to PDF</a><a href="/pdf-to-text/">PDF to Text</a></div></div><div class="footer-col"><h4>Popular Image Tools</h4><div class="footer-links-list"><a href="/compress-image/">Image Compressor</a><a href="/resize-image/">Image Resizer</a><a href="/crop-image/">Crop Image</a><a href="/convert-to-webp/">Convert to WebP</a><a href="/png-to-jpg/">PNG to JPG</a><a href="/image-base64/">Image to Base64</a></div></div><div class="footer-col"><h4>Developer Essentials</h4><div class="footer-links-list"><a href="/json-formatter/">JSON Formatter</a><a href="/base64-tool/">Base64 Tool</a><a href="/qr-code-generator/">QR Code Generator</a><a href="/regex-tester/">Regex Tester &amp; Debugger</a><a href="/password-generator/">Password Generator</a><a href="/word-counter/">Word Counter</a></div></div><div class="footer-col"><h4>Popular Calculators</h4><div class="footer-links-list"><a href="/percentage-calculator/">Percentage Calculator</a><a href="/age-calculator/">Age Calculator</a><a href="/bmi-calculator/">BMI Calculator</a><a href="/loan-calculator/">Loan Calculator</a><a href="/scientific-calculator/">Scientific Calculator</a><a href="/tax-calculator/">Sales Tax &amp; VAT Calculator</a></div></div></nav>
+    <p style="text-align:center;margin:0 0 14px;"><a href="/sitemap/">Browse all 175 free tools &rarr;</a></p>
+    <div class="footer-bottom" style="text-align:center;">
+      <p>&copy; 2026 Toolswick. All rights reserved. 100% Free &amp; Private Client-Side Tools.</p>
+    </div>
+  </div>
+  </footer>
+</div><!-- /.page -->
+</div><!-- /.shell -->
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="/js/tools-index.v4.js?v=4.3" defer></script><script src="/js/common.v2.js?v=4.7" defer></script><script src="/js/fuel-calculator.v2.js?v=4.3" defer></script>
+
+</body></html>
+

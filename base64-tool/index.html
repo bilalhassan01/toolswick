@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Base64 Encoder, Decoder &amp; File Converter | Toolswick</title>
+<meta name="description" content="Use Base64 Tool online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<link rel="canonical" href="https://toolswick.com/base64-tool/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolswick">
+<meta property="og:title" content="Base64 Encoder, Decoder &amp; File Converter | Toolswick">
+<meta property="og:description" content="Use Base64 Tool online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<meta property="og:url" content="https://toolswick.com/base64-tool/">
+<meta property="og:image" content="https://toolswick.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Base64 Encoder, Decoder &amp; File Converter | Toolswick">
+<meta name="twitter:description" content="Use Base64 Tool online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<meta name="twitter:image" content="https://toolswick.com/og-image.png">
+<meta name="theme-color" content="#111827">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>
+(function(){
+  try {
+    var t = localStorage.getItem('toolswick_theme');
+    document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+  } catch(e){ document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+
+
+
+<link rel="stylesheet" href="/css/site.v2.css?v=4.7">
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Base64 Encoder, Decoder &amp; File Converter", "url": "https://toolswick.com/base64-tool/", "description": "Encode and decode text, convert files to Base64 data URIs, and reconstruct binary files from Base64. Free and 100% private.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Toolswick", "url": "https://toolswick.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are international Unicode characters supported?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The text encoder handles full multi-byte UTF-8 character sets and emojis without encoding errors."}}, {"@type": "Question", "name": "Are international characters and emojis supported?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The text encoder handles full multi-byte UTF-8 character sets and emojis without encoding errors, so non-English text survives the round trip intact."}}, {"@type": "Question", "name": "What is the URL-safe format option?", "acceptedAnswer": {"@type": "Answer", "text": "Standard Base64 uses plus and slash, which have special meaning in URLs. The URL-safe option replaces them with a hyphen and an underscore, so the output can be placed in a link or filename safely."}}, {"@type": "Question", "name": "Can I convert a file to Base64, not just text?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Drop any file into the file mode — images, PDFs, audio, documents — and the tool produces a Base64 data URI, or raw Base64 with the prefix stripped."}}, {"@type": "Question", "name": "Is Base64 the same as encryption?", "acceptedAnswer": {"@type": "Answer", "text": "No. Base64 is an encoding that makes binary data safe to carry as text; anyone can decode it. It hides nothing, so never use it to protect secrets — use real encryption for that."}}, {"@type": "Question", "name": "Is there a size limit for files I convert?", "acceptedAnswer": {"@type": "Answer", "text": "There is no server-side limit, because nothing is uploaded. Conversion happens in your browser's memory, so the practical limit is your device's available memory — ordinary files of any size convert without trouble."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolswick.com/"}, {"@type": "ListItem", "position": 2, "name": "Developer & Data", "item": "https://toolswick.com/developer-data/"}, {"@type": "ListItem", "position": 3, "name": "Base64 Encoder, Decoder & File Converter", "item": "https://toolswick.com/base64-tool/"}]}</script>
+
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4MNTMKV6S9");window.addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-4MNTMKV6S9";document.head.appendChild(s);});</script>
+</head><body data-cat="developer-data">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="shell">
+<div class="sb-backdrop" id="sbBackdrop"></div>
+<nav class="sb" aria-label="Main" id="sidebar">
+  <a class="brand" href="/" aria-label="Toolswick Desk Home">
+    <div class="brand-ic">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+      </svg>
+    </div>
+    <div class="brand-title">
+      <b>Toolswick</b>
+      <span>Utility Desk &middot; 175 Tools</span>
+    </div>
+  </a>
+
+  <div class="nh">Main</div>
+  <a class="nv" href="/" data-navcat="home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 11h7v9h-7zM4 14h7v6H4z"/></svg>
+    <span class="lab">All Tools</span>
+    <span class="bd">175</span>
+  </a>
+  <a class="nv" href="/sitemap/" data-navcat="sitemap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+    <span class="lab">Directory</span>
+  </a>
+
+  <div class="nh">Files &amp; Media</div>
+  <a class="nv" href="/pdf-tools/" data-navcat="pdf-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+    <span class="lab">PDF Tools</span>
+    <span class="bd">23</span>
+  </a>
+  <a class="nv" href="/image-tools/" data-navcat="image-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="lab">Image Tools</span>
+    <span class="bd">26</span>
+  </a>
+  <a class="nv" href="/audio-tools/" data-navcat="audio-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <span class="lab">Audio Tools</span>
+    <span class="bd">4</span>
+  </a>
+
+  <div class="nh">Data &amp; Math</div>
+  <a class="nv" href="/developer-data/" data-navcat="developer-data">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+    <span class="lab">Developer &amp; Data</span>
+    <span class="bd">50</span>
+  </a>
+  <a class="nv" href="/text-writing/" data-navcat="text-writing">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>
+    <span class="lab">Text &amp; Writing</span>
+    <span class="bd">14</span>
+  </a>
+  <a class="nv" href="/calculators/" data-navcat="calculators">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8" y2="11.01"/><line x1="12" y1="11" x2="12" y2="11.01"/><line x1="16" y1="11" x2="16" y2="11.01"/><line x1="8" y1="15" x2="8" y2="15.01"/><line x1="12" y1="15" x2="12" y2="15.01"/><line x1="16" y1="15" x2="16" y2="19"/></svg>
+    <span class="lab">Calculators</span>
+    <span class="bd">46</span>
+  </a>
+
+  <div class="nh">Utilities</div>
+  <a class="nv" href="/time-date/" data-navcat="time-date">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+    <span class="lab">Time &amp; Date</span>
+    <span class="bd">4</span>
+  </a>
+  <a class="nv" href="/productivity/" data-navcat="productivity">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    <span class="lab">Productivity</span>
+    <span class="bd">8</span>
+  </a>
+
+  <div class="sb-foot">
+    <div style="color:#ffffff;font-weight:600">100% Client-Side</div>
+    <div style="color:#7d879c;margin-top:2px">Browser Sandbox &middot; 0 Uploads</div>
+    <div class="sb-foot-links">
+      <a href="/privacy/">Privacy</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </div>
+  </div>
+</nav>
+<div class="page">
+<div class="top" id="topbar">
+  <button type="button" class="mobile-sb-btn" id="mobileSbBtn" aria-label="Open navigation menu">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <div class="find-wrap">
+    <svg class="find-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+    <input id="globalToolFinder" class="f" type="search" placeholder="Find a tool: compress pdf, image, json, loan..." autocomplete="off" aria-label="Find any tool">
+    <span class="find-kbd">/</span>
+    <div class="find-pop" id="globalFindPop" role="listbox" aria-label="Matching tools"></div>
+  </div>
+  <div class="top-spacer"></div>
+  <span class="top-status-pill"><span class="top-status-dot"></span>0 Uploads &middot; Private</span>
+  <span class="sub">View</span>
+  <div class="seg" role="group" aria-label="Theme mode">
+    <button type="button" class="on" data-theme-pick="light">Desk</button>
+    <button type="button" data-theme-pick="dark">Dark</button>
+  </div>
+</div>
+
+
+
+<main id="main">
+
+  <div class="desk-header">
+  <nav class="crumbs" aria-label="Breadcrumb">
+
+    <a href="/">Home</a> <span>&rsaquo;</span>
+
+    <a href="/developer-data/">Developer &amp; Data</a> <span>&rsaquo;</span>
+
+    <span>Base64 Encoder, Decoder &amp; File Converter</span>
+
+  </nav>
+  <div class="desk-title-row">
+    <div class="tool-header-title-row">
+
+      <div class="tool-header-icon-box cat-dev" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M7 8l-3 4 3 4M17 8l3 4-3 4" stroke-width="2.2"/><circle cx="10.5" cy="12" r="1.2" fill="currentColor"/><circle cx="13.5" cy="12" r="1.2" fill="currentColor"/></svg>
+
+      </div>
+
+      <div>
+
+        <h1>Base64 Tool Online (Fast Developer Tool)</h1>
+
+        <p class="lead">Encode, decode, and transform text or files to Base64 strings directly in your browser.</p>
+
+      </div>
+
+    </div>
+    <div class="desk-stepper" aria-label="Workflow steps"><div class="desk-step is-active"><i>1</i>Upload File</div><div class="desk-step"><i>2</i>Configure</div><div class="desk-step"><i>3</i>Export Result</div></div>
+  </div>
+</div>
+
+
+
+  <section class="tool-section" aria-label="Base64 Encoder, Decoder &amp; File Converter Workspace">
+
+    
+
+<div class="tool-workspace">
+
+  <div class="b64-mode-tabs" role="tablist">
+
+    <button type="button" class="b64-mode-tab active" data-mode="modeText" role="tab" aria-selected="true">Text ↔ Base64</button>
+
+    <button type="button" class="b64-mode-tab" data-mode="modeFileToB64" role="tab" aria-selected="false">File → Base64</button>
+
+    <button type="button" class="b64-mode-tab" data-mode="modeB64ToFile" role="tab" aria-selected="false">Base64 → File Download</button>
+
+  </div>
+
+
+
+  <!-- Tab 1: Text -->
+
+  <div class="b64-mode-panel" id="modeText">
+
+    <div class="two">
+
+      <div class="field">
+
+        <label for="textIn">Input Text or Base64 String</label>
+
+        <textarea id="textIn" placeholder="Type or paste text or Base64 string here…">Hello, Toolswick! 🚀 100% Client-Side Privacy.</textarea>
+
+      </div>
+
+      <div class="field">
+
+        <label for="textOut">Result</label>
+
+        <textarea id="textOut" readonly placeholder="Output will appear here…"></textarea>
+
+      </div>
+
+    </div>
+
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-top:14px">
+
+      <label class="check"><input type="checkbox" id="urlSafeCheck">URL-safe format (- and _)</label>
+
+      <div class="btns">
+
+        <button type="button" class="btn" id="encodeTextBtn">Encode to Base64</button>
+
+        <button type="button" class="btn" id="decodeTextBtn">Decode to Text</button>
+
+        <button type="button" class="btn ghost" id="copyTextBtn">Copy Result</button>
+
+      </div>
+
+    </div>
+
+    <p id="textMsg" class="hint" style="margin-top:10px"></p>
+
+  </div>
+
+
+
+  <!-- Tab 2: File to Base64 -->
+
+  <div class="b64-mode-panel" id="modeFileToB64" hidden>
+
+    <label class="drop" id="fileDrop">
+
+      <input type="file" id="b64FileInputPicker">
+
+      <svg class="drop-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+
+      <strong>Drop any file here or click to browse</strong>
+
+      <span>Images, PDFs, audio, documents — converts to Data URI or raw Base64.</span>
+
+      <span class="drop-browse-btn">Choose File</span>
+
+    </label>
+
+    <div class="card-box" style="margin-top:14px">
+
+      <div class="field">
+
+        <label for="fileBase64Out">Generated Base64 Data URI</label>
+
+        <textarea id="fileBase64Out" readonly style="min-height:160px" placeholder="Base64 encoded file string will appear here…"></textarea>
+
+      </div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-top:10px">
+
+        <label class="check"><input type="checkbox" id="rawB64Only">Raw Base64 only (strip data:mime;base64, prefix)</label>
+
+        <div class="btns">
+
+          <button type="button" class="btn" id="copyFileB64Btn">Copy Base64</button>
+
+        </div>
+
+      </div>
+
+      <p id="fileMetaOut" class="hint" style="margin-top:8px"></p>
+
+    </div>
+
+  </div>
+
+
+
+  <!-- Tab 3: Base64 to File Download -->
+
+  <div class="b64-mode-panel" id="modeB64ToFile" hidden>
+
+    <div class="field">
+
+      <label for="b64FileInput">Paste Data URI or Raw Base64 String</label>
+
+      <textarea id="b64FileInput" placeholder="Paste data:image/png;base64,iVBORw0KGgoAAAANSUhEUg... or raw Base64 here"></textarea>
+
+    </div>
+
+    <div class="btns" style="margin-top:14px">
+
+      <button type="button" class="btn" id="b64ToFileBtn">Decode & Download File</button>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+
+  </section>
+
+
+
+  <section class="prose">
+<div class="tk-seo-lead"><strong>Overview:</strong> Use Base64 Tool online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required. Explore related utilities inside <a href="/developer-data/">Developer & Data</a>.</div>
+
+
+    <div>
+
+      <h2>Base64 Encoder, Decoder &amp; File Converter walkthrough</h2>
+
+      <ol><li>Choose your mode: Text conversion, File to Base64, or Base64 to File.</li><li>Input your content or drop a file.</li><li>Copy the result or download the reconstructed binary file.</li></ol>
+
+    </div>
+
+    <div>
+
+      <h2>Under the hood of Base64 Encoder, Decoder &amp; File Converter</h2>
+
+      <p>Base64 encodes binary data into ASCII characters for embedding in HTML, CSS, JSON payloads, and email headers.</p>
+
+    </div><div><h2>Private local operation</h2><p>Base64 shows up wherever binary data has to travel as text: images embedded in HTML, files attached to emails, tokens in API payloads, and credentials in configuration. The data being encoded is often sensitive, a document, an image, a private key, and pasting it into an online converter sends it to a server you do not control. This tool encodes and decodes entirely inside your browser. Your text and files are transformed in local memory and never leave your device, so a confidential file can become a Base64 string, or a Base64 string can become a file again, without any part of it crossing the network. There is no account and nothing is stored.</p></div><div><h2>Step ordering and presets</h2><p>The tool has three modes, and each takes seconds. For text, choose the text mode, type or paste your content into the input box, and click Encode to Base64 or Decode to Text. The result appears below, ready to copy. A URL-safe format option switches the output to use hyphens and highlights instead of plus and slash, which is what URLs and filenames require. For files, choose the file mode, drop any file into the box or click to browse, images, PDFs, audio, documents all work, and the tool generates a Base64 data URI, or raw Base64 with the prefix stripped if you prefer. To reverse the process, choose the Base64-to-file mode, paste a data URI or a raw Base64 string, and click to decode and download the reconstructed file. International text works throughout: the encoder handles full multi-byte UTF-8 characters and emojis without errors.</p></div><div><h2>Supported standards and edge cases</h2><p>Base64 is an encoding, not encryption: it represents binary data using only plain ASCII characters, so the data can travel safely through systems that only handle text. That is why it appears in HTML and CSS for embedded images, in JSON payloads, in email headers, and in data URIs. The trade-off is size, Base64 output is roughly a third larger than the original, which is why it is used for embedding and transport, not for storage.</p><p>This tool covers the full round trip. The text mode encodes and decodes strings, with proper UTF-8 handling so non-English text and emojis survive the conversion intact. The file mode converts any file into a Base64 data URI, the format browsers use to embed images and documents directly in a page, and can also output raw Base64 without the data URI prefix for APIs that expect it. The reverse mode takes a data URI or raw Base64 string and rebuilds the original binary file for download. A URL-safe option swaps the two characters that URLs treat specially, so the output can be placed in a link or a filename without breaking it. All of it runs locally, so even large files convert without an upload.Base64 output is roughly a third larger than the data it represents, which is the price of carrying binary data as text. That is fine for small embeds and short strings, but it is a reason not to Base64-encode very large files for storage, the encoding is a transport format, not a compression format. For the common cases, though, it is exactly right: a small logo embedded in a page as a data URI saves a network request, a file passed inside a JSON payload works where binary cannot go, and a string pasted into a document survives copy-and-paste intact. The tool&#x27;s three modes cover the full round trip, so whatever direction the data needs to travel, it can be converted locally without an upload.</p></div><div><h2>Example tasks</h2><p>Base64 is a daily tool for developers and a handy one for everyone else. A web developer embeds a small logo directly in a page as a data URI, avoiding an extra request. An API integration passes a file inside a JSON payload, which only accepts text. Someone receives a Base64 string in an email and needs the original file back. A configuration file stores a certificate or an image as text. A test requires a sample file encoded as a string.</p><p>It is also useful for sharing. A Base64 string can be pasted into a chat, a document, or a code file, places where a binary file cannot go, and decoded back into the original file on the other end. Because the conversion happens entirely in your browser, the underlying file never has to be uploaded anywhere to make that happen.It is also useful for sharing. A Base64 string can be pasted into a chat, a document, or a code file, places where a binary file cannot go, and decoded back into the original file on the other end. Because the conversion happens entirely in your browser, the underlying file never has to be uploaded anywhere to make that happen. Developers embed small images directly in a single HTML file this way, so a page works as one self-contained file with no separate image requests at all.</p></div>
+
+    <div>
+
+      <h2>Helpful notes and FAQs</h2>
+
+      <details><summary>Are international Unicode characters supported?</summary><p>Yes. The text encoder handles full multi-byte UTF-8 character sets and emojis without encoding errors.</p></details><details><summary>Are international characters and emojis supported?</summary><p>Yes. The text encoder handles full multi-byte UTF-8 character sets and emojis without encoding errors, so non-English text survives the round trip intact.</p></details><details><summary>What is the URL-safe format option?</summary><p>Standard Base64 uses plus and slash, which have special meaning in URLs. The URL-safe option replaces them with a hyphen and an highlight, so the output can be placed in a link or filename safely.</p></details><details><summary>Can I convert a file to Base64, not just text?</summary><p>Yes. Drop any file into the file mode, images, PDFs, audio, documents, and the tool produces a Base64 data URI, or raw Base64 with the prefix stripped.</p></details><details><summary>Is Base64 the same as encryption?</summary><p>No. Base64 is an encoding that makes binary data safe to carry as text; anyone can decode it. It hides nothing, so never use it to protect secrets, use real encryption for that.</p></details><details><summary>Is there a size limit for files I convert?</summary><p>There is no server-side limit, because nothing is uploaded. Conversion happens in your browser&#x27;s memory, so the practical limit is your device&#x27;s available memory, ordinary files of any size convert without trouble.</p></details>
+
+    </div>
+
+  
+<aside class="tk-seo-callout"><strong>Related tools:</strong> Try <a href="/remove-exif/">EXIF Metadata Remover</a>, <a href="/word-counter/">Word Counter</a>, and <a href="/json-formatter/">JSON Formatter</a> next in your browser.</aside>
+</section>
+
+
+
+<section class="tool-chain-section" aria-label="Next steps">
+  <h2>Recommended next step</h2>
+  <p>Pair Base64 Tool with another local utility:</p>
+  <nav class="tool-chain"><a href="/json-formatter/">JSON Formatter</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/svg-to-png/">SVG to PNG</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/qr-code-generator/">QR Code Generator</a></nav>
+</section>
+
+  <section class="tool-category-section">
+
+    <h2>Other free Developer & Data</h2>
+
+    <div class="cards"><a class="card cat-dev" href="/json-formatter/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M8 8c-1.5 0-2 .8-2 2v1c0 .8-.5 1.5-1 1.5.5 0 1 .7 1 1.5v1c0 1.2.5 2 2 2" stroke-width="2"/><path d="M16 8c1.5 0 2 .8 2 2v1c0 .8.5 1.5 1 1.5-.5 0-1 .7-1 1.5v1c0 1.2-.5 2-2 2" stroke-width="2"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>JSON Formatter</strong>
+
+  <span>Format, validate, beautify, and minify JSON data with key sorting.</span>
+
+</a><a class="card cat-dev" href="/svg-to-png/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z" fill="currentColor" fill-opacity="0.22"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/><circle cx="12" cy="7" r="1.8" fill="currentColor"/></svg>
+
+    </div>
+
+    <span class="card-badge new">New</span>
+
+  </div>
+
+  <strong>SVG to PNG</strong>
+
+  <span>Sanitize and render SVG vectors into high-DPI PNG images.</span>
+
+</a><a class="card cat-dev" href="/qr-code-generator/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5" fill="currentColor" fill-opacity="0.25"/><rect x="5" y="5" width="3" height="3" fill="currentColor"/><rect x="14" y="3" width="7" height="7" rx="1.5" fill="currentColor" fill-opacity="0.25"/><rect x="16" y="5" width="3" height="3" fill="currentColor"/><rect x="3" y="14" width="7" height="7" rx="1.5" fill="currentColor" fill-opacity="0.25"/><rect x="5" y="16" width="3" height="3" fill="currentColor"/><rect x="14" y="14" width="3" height="3" fill="currentColor"/><rect x="18" y="18" width="3" height="3" fill="currentColor"/><rect x="14" y="18" width="2" height="2" fill="currentColor"/><rect x="18" y="14" width="2" height="2" fill="currentColor"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>QR Code Generator</strong>
+
+  <span>Generate custom QR codes for websites and text in PNG and SVG formats.</span>
+
+</a><a class="card cat-dev" href="/word-counter/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="currentColor" fill-opacity="0.18"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13" stroke-width="2.2"/><line x1="8" y1="17" x2="13" y2="17" stroke-width="2.2"/><rect x="8" y="9" width="3" height="1.8" rx="0.5" fill="currentColor"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>Word Counter</strong>
+
+  <span>Live count of words, characters, sentences, paragraphs, and reading time.</span>
+
+</a></div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner"><div class="footer-brand" style="display:flex;justify-content:center;align-items:center;margin-bottom:8px;">
+      <a class="logo" href="/" aria-label="Toolswick Homepage">
+        <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#2f5bff"/>
+          <rect x="7" y="7" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="17" y="7" width="8" height="8" rx="2" fill="#b7c4ff"/>
+          <rect x="17" y="17" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="7" y="17" width="8" height="8" rx="2" fill="#b7c4ff"/>
+        </svg>
+        <span class="logo-text">Toolswick<b>.</b></span>
+      </a>
+    </div>
+    <p class="footer-tagline" style="text-align:center;color:var(--muted);margin:0 0 14px;">Free online tools that run entirely in your browser — no sign-up, no uploads, your files never leave your device.</p>
+    <div class="footer-links" style="display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:18px 28px;margin-bottom:14px;">
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Service</a>
+      <a href="/cookies/">Cookie Policy</a>
+      <a href="/disclaimer/">Disclaimer</a>
+    </div>
+    <nav class="footer-content footer-map" aria-label="Browse tools by category"><div class="footer-col"><h4>Top PDF Tools</h4><div class="footer-links-list"><a href="/merge-pdf/">Merge PDF</a><a href="/split-pdf/">Split PDF</a><a href="/compress-pdf/">Compress PDF</a><a href="/pdf-to-image/">PDF to Image</a><a href="/jpg-to-pdf/">JPG to PDF</a><a href="/pdf-to-text/">PDF to Text</a></div></div><div class="footer-col"><h4>Popular Image Tools</h4><div class="footer-links-list"><a href="/compress-image/">Image Compressor</a><a href="/resize-image/">Image Resizer</a><a href="/crop-image/">Crop Image</a><a href="/convert-to-webp/">Convert to WebP</a><a href="/png-to-jpg/">PNG to JPG</a><a href="/image-base64/">Image to Base64</a></div></div><div class="footer-col"><h4>Developer Essentials</h4><div class="footer-links-list"><a href="/json-formatter/">JSON Formatter</a><a href="/base64-tool/">Base64 Tool</a><a href="/qr-code-generator/">QR Code Generator</a><a href="/regex-tester/">Regex Tester &amp; Debugger</a><a href="/password-generator/">Password Generator</a><a href="/word-counter/">Word Counter</a></div></div><div class="footer-col"><h4>Popular Calculators</h4><div class="footer-links-list"><a href="/percentage-calculator/">Percentage Calculator</a><a href="/age-calculator/">Age Calculator</a><a href="/bmi-calculator/">BMI Calculator</a><a href="/loan-calculator/">Loan Calculator</a><a href="/scientific-calculator/">Scientific Calculator</a><a href="/tax-calculator/">Sales Tax &amp; VAT Calculator</a></div></div></nav>
+    <p style="text-align:center;margin:0 0 14px;"><a href="/sitemap/">Browse all 175 free tools &rarr;</a></p>
+    <div class="footer-bottom" style="text-align:center;">
+      <p>&copy; 2026 Toolswick. All rights reserved. 100% Free &amp; Private Client-Side Tools.</p>
+    </div>
+  </div>
+  </footer>
+</div><!-- /.page -->
+</div><!-- /.shell -->
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="/js/tools-index.v4.js?v=4.3" defer></script><script src="/js/common.v2.js?v=4.7" defer></script><script src="/js/base64-tool.v2.js?v=4.3" defer></script>
+
+</body></html>
+

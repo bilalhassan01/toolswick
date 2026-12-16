@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Image Color Picker &amp; Palette Extractor | Toolswick</title>
+<meta name="description" content="Use Color Picker online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<link rel="canonical" href="https://toolswick.com/color-picker/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolswick">
+<meta property="og:title" content="Image Color Picker &amp; Palette Extractor | Toolswick">
+<meta property="og:description" content="Use Color Picker online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<meta property="og:url" content="https://toolswick.com/color-picker/">
+<meta property="og:image" content="https://toolswick.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Image Color Picker &amp; Palette Extractor | Toolswick">
+<meta name="twitter:description" content="Use Color Picker online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<meta name="twitter:image" content="https://toolswick.com/og-image.png">
+<meta name="theme-color" content="#111827">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>
+(function(){
+  try {
+    var t = localStorage.getItem('toolswick_theme');
+    document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+  } catch(e){ document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+
+
+
+<link rel="stylesheet" href="/css/site.v2.css?v=4.7">
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Image Color Picker &amp; Palette Extractor", "url": "https://toolswick.com/color-picker/", "description": "Sample exact pixel colors from photos with an interactive magnifying loupe. Extract dominant color palettes in HEX, RGB, and HSL codes.", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Toolswick", "url": "https://toolswick.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I copy RGB and HSL values?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, one-click copy buttons are provided for HEX (#ffffff), RGB (255, 255, 255), and HSL (0, 0%, 100%)."}}, {"@type": "Question", "name": "How are dominant colors chosen?", "acceptedAnswer": {"@type": "Answer", "text": "The tool quantizes colors into 5-bit color buckets and ranks them by pixel frequency across the entire image."}}, {"@type": "Question", "name": "Can I zoom in to pick individual pixels?", "acceptedAnswer": {"@type": "Answer", "text": "The magnifying loupe displays exact pixel coordinates and colors dynamically on hover."}}, {"@type": "Question", "name": "What kinds of images work best?", "acceptedAnswer": {"@type": "Answer", "text": "Any photo or illustration works, but flat areas of solid colour give the cleanest samples. Busy textures and gradients change from pixel to pixel, so hover slowly and use the loupe to land on the exact spot."}}, {"@type": "Question", "name": "Can I save a palette to use later?", "acceptedAnswer": {"@type": "Answer", "text": "Each palette chip copies its code with one click, so paste the codes straight into your design tool, stylesheet, or notes while you have the image open."}}, {"@type": "Question", "name": "Why do two pixels side by side show different colours?", "acceptedAnswer": {"@type": "Answer", "text": "Photographs are full of tiny variation: compression, gradients, and anti-aliasing blend neighbouring pixels together. The loupe shows the true value of each individual pixel, so nearby pixels can genuinely differ."}}, {"@type": "Question", "name": "How exact is the sampled colour?", "acceptedAnswer": {"@type": "Answer", "text": "It is the exact value stored in the image file for that pixel. Bear in mind that screens differ, so the same code can look slightly different on another monitor — the code itself does not change."}}, {"@type": "Question", "name": "Can I pick a colour from a screenshot?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Upload any image, including a screenshot, and sample from it exactly the same way as from a photograph."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolswick.com/"}, {"@type": "ListItem", "position": 2, "name": "Image Tools", "item": "https://toolswick.com/image-tools/"}, {"@type": "ListItem", "position": 3, "name": "Image Color Picker & Palette Extractor", "item": "https://toolswick.com/color-picker/"}]}</script>
+
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4MNTMKV6S9");window.addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-4MNTMKV6S9";document.head.appendChild(s);});</script>
+</head><body data-cat="image-tools">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="shell">
+<div class="sb-backdrop" id="sbBackdrop"></div>
+<nav class="sb" aria-label="Main" id="sidebar">
+  <a class="brand" href="/" aria-label="Toolswick Desk Home">
+    <div class="brand-ic">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+      </svg>
+    </div>
+    <div class="brand-title">
+      <b>Toolswick</b>
+      <span>Utility Desk &middot; 175 Tools</span>
+    </div>
+  </a>
+
+  <div class="nh">Main</div>
+  <a class="nv" href="/" data-navcat="home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 11h7v9h-7zM4 14h7v6H4z"/></svg>
+    <span class="lab">All Tools</span>
+    <span class="bd">175</span>
+  </a>
+  <a class="nv" href="/sitemap/" data-navcat="sitemap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+    <span class="lab">Directory</span>
+  </a>
+
+  <div class="nh">Files &amp; Media</div>
+  <a class="nv" href="/pdf-tools/" data-navcat="pdf-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+    <span class="lab">PDF Tools</span>
+    <span class="bd">23</span>
+  </a>
+  <a class="nv" href="/image-tools/" data-navcat="image-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="lab">Image Tools</span>
+    <span class="bd">26</span>
+  </a>
+  <a class="nv" href="/audio-tools/" data-navcat="audio-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <span class="lab">Audio Tools</span>
+    <span class="bd">4</span>
+  </a>
+
+  <div class="nh">Data &amp; Math</div>
+  <a class="nv" href="/developer-data/" data-navcat="developer-data">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+    <span class="lab">Developer &amp; Data</span>
+    <span class="bd">50</span>
+  </a>
+  <a class="nv" href="/text-writing/" data-navcat="text-writing">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>
+    <span class="lab">Text &amp; Writing</span>
+    <span class="bd">14</span>
+  </a>
+  <a class="nv" href="/calculators/" data-navcat="calculators">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8" y2="11.01"/><line x1="12" y1="11" x2="12" y2="11.01"/><line x1="16" y1="11" x2="16" y2="11.01"/><line x1="8" y1="15" x2="8" y2="15.01"/><line x1="12" y1="15" x2="12" y2="15.01"/><line x1="16" y1="15" x2="16" y2="19"/></svg>
+    <span class="lab">Calculators</span>
+    <span class="bd">46</span>
+  </a>
+
+  <div class="nh">Utilities</div>
+  <a class="nv" href="/time-date/" data-navcat="time-date">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+    <span class="lab">Time &amp; Date</span>
+    <span class="bd">4</span>
+  </a>
+  <a class="nv" href="/productivity/" data-navcat="productivity">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    <span class="lab">Productivity</span>
+    <span class="bd">8</span>
+  </a>
+
+  <div class="sb-foot">
+    <div style="color:#ffffff;font-weight:600">100% Client-Side</div>
+    <div style="color:#7d879c;margin-top:2px">Browser Sandbox &middot; 0 Uploads</div>
+    <div class="sb-foot-links">
+      <a href="/privacy/">Privacy</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </div>
+  </div>
+</nav>
+<div class="page">
+<div class="top" id="topbar">
+  <button type="button" class="mobile-sb-btn" id="mobileSbBtn" aria-label="Open navigation menu">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <div class="find-wrap">
+    <svg class="find-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+    <input id="globalToolFinder" class="f" type="search" placeholder="Find a tool: compress pdf, image, json, loan..." autocomplete="off" aria-label="Find any tool">
+    <span class="find-kbd">/</span>
+    <div class="find-pop" id="globalFindPop" role="listbox" aria-label="Matching tools"></div>
+  </div>
+  <div class="top-spacer"></div>
+  <span class="top-status-pill"><span class="top-status-dot"></span>0 Uploads &middot; Private</span>
+  <span class="sub">View</span>
+  <div class="seg" role="group" aria-label="Theme mode">
+    <button type="button" class="on" data-theme-pick="light">Desk</button>
+    <button type="button" data-theme-pick="dark">Dark</button>
+  </div>
+</div>
+
+
+
+<main id="main">
+
+  <div class="desk-header">
+  <nav class="crumbs" aria-label="Breadcrumb">
+
+    <a href="/">Home</a> <span>&rsaquo;</span>
+
+    <a href="/image-tools/">Image Tools</a> <span>&rsaquo;</span>
+
+    <span>Image Color Picker &amp; Palette Extractor</span>
+
+  </nav>
+  <div class="desk-title-row">
+    <div class="tool-header-title-row">
+
+      <div class="tool-header-icon-box cat-image" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C6.49 2 2 6.49 2 12s4.49 10 10 10c1.38 0 2.5-1.12 2.5-2.5 0-.61-.23-1.2-.64-1.67-.08-.1-.13-.21-.13-.33 0-.28.22-.5.5-.5H16c3.31 0 6-2.69 6-6 0-4.96-4.49-9-10-9z"/></svg>
+
+      </div>
+
+      <div>
+
+        <h1>Color Picker Online (Free, Lossless &amp; Private)</h1>
+
+        <p class="lead">Sample exact pixel colors from photos with a magnifying loupe and extract dominant color palettes.</p>
+
+      </div>
+
+    </div>
+    <div class="desk-stepper" aria-label="Workflow steps"><div class="desk-step is-active"><i>1</i>Upload File</div><div class="desk-step"><i>2</i>Configure</div><div class="desk-step"><i>3</i>Export Result</div></div>
+  </div>
+</div>
+
+
+
+  <section class="tool-section" aria-label="Image Color Picker &amp; Palette Extractor Workspace">
+
+    
+
+<div class="tool-workspace">
+
+  <label class="drop" id="cpDrop">
+
+    <input type="file" id="cpFile" accept="image/*">
+
+    <div class="drop-icon-box" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C6.49 2 2 6.49 2 12s4.49 10 10 10c1.38 0 2.5-1.12 2.5-2.5 0-.61-.23-1.2-.64-1.67-.08-.1-.13-.21-.13-.33 0-.28.22-.5.5-.5H16c3.31 0 6-2.69 6-6 0-4.96-4.49-9-10-9z"/></svg>
+
+    </div>
+
+    <strong>Drop image here to pick colors & extract palette</strong>
+
+    <span>Hover and click anywhere to sample pixel colors in HEX, RGB, and HSL.</span>
+
+    <span class="drop-browse-btn">Choose Image</span>
+
+  </label>
+
+  <div id="cpWorkspace" style="display:none;">
+
+    <div class="grid2" style="margin-bottom:16px;">
+
+      <div class="card-box">
+
+        <h3 style="margin-top:0; margin-bottom:12px; font-size:1.05rem;">Selected Color</h3>
+
+        <div style="display:flex; gap:14px; align-items:center; margin-bottom:14px;">
+
+          <div id="cpSwatch" style="width:70px; height:70px; border-radius:10px; background:#3b82f6; box-shadow:0 2px 10px rgba(0,0,0,0.3); border:2px solid var(--line);"></div>
+
+          <div style="flex:1;">
+
+            <div class="field" style="margin-bottom:6px;">
+
+              <div style="display:flex; justify-content:space-between;">
+
+                <label for="cpHex" style="margin:0; font-size:0.8rem;">HEX</label>
+
+                <button type="button" class="btn ghost small cp-copy-btn" data-target="cpHex" style="font-size:11px; padding:1px 6px;">Copy</button>
+
+              </div>
+
+              <input type="text" id="cpHex" readonly value="#3b82f6" style="font-family:monospace; padding:4px 8px; font-size:0.9rem;">
+
+            </div>
+
+            <div class="field" style="margin-bottom:6px;">
+
+              <div style="display:flex; justify-content:space-between;">
+
+                <label for="cpRgb" style="margin:0; font-size:0.8rem;">RGB</label>
+
+                <button type="button" class="btn ghost small cp-copy-btn" data-target="cpRgb" style="font-size:11px; padding:1px 6px;">Copy</button>
+
+              </div>
+
+              <input type="text" id="cpRgb" readonly value="rgb(59, 130, 246)" style="font-family:monospace; padding:4px 8px; font-size:0.9rem;">
+
+            </div>
+
+            <div class="field" style="margin:0;">
+
+              <div style="display:flex; justify-content:space-between;">
+
+                <label for="cpHsl" style="margin:0; font-size:0.8rem;">HSL</label>
+
+                <button type="button" class="btn ghost small cp-copy-btn" data-target="cpHsl" style="font-size:11px; padding:1px 6px;">Copy</button>
+
+              </div>
+
+              <input type="text" id="cpHsl" readonly value="hsl(217, 91%, 60%)" style="font-family:monospace; padding:4px 8px; font-size:0.9rem;">
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <div style="border-top:1px solid var(--line); padding-top:12px;">
+
+          <label style="font-size:0.85rem; font-weight:600; display:block; margin-bottom:8px;">Dominant Color Palette (Top 6)</label>
+
+          <div id="cpPalette" style="display:flex; gap:6px;"></div>
+
+        </div>
+
+      </div>
+
+      <div class="card-box" style="position:relative; text-align:center; overflow:auto; background:var(--card); padding:16px;">
+
+        <canvas id="cpCanvas" style="max-width:100%; height:auto; cursor:crosshair; box-shadow:0 4px 20px rgba(0,0,0,0.5);"></canvas>
+
+        <div id="cpLoupe" style="display:none; position:fixed; z-index:99; pointer-events:none; padding:4px 8px; border-radius:4px; font-size:11px; font-family:monospace; color:#fff; text-shadow:0 1px 2px #000; box-shadow:0 2px 6px rgba(0,0,0,0.4);">#000000</div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+
+  </section>
+
+
+
+  <section class="prose">
+<div class="tk-seo-lead"><strong>Overview:</strong> Use Color Picker online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required. Explore related utilities inside <a href="/image-tools/">Image Tools</a>.</div>
+
+
+    <div>
+
+      <h2>Using the Image Color Picker &amp; Palette Extractor workspace</h2>
+
+      <ol><li>Upload any photo or illustration into the color canvas.</li><li>Move your cursor over the image to preview exact pixel colors with the real-time loupe.</li><li>Click anywhere to pin and copy the color in HEX, RGB, or HSL format.</li><li>Click any of the 6 dominant palette chips to copy their codes instantly.</li></ol>
+
+    </div>
+
+    <div>
+
+      <h2>Client-side processing notes</h2>
+
+      <p>The color extraction algorithm uses spatial bucket quantization to group color frequencies and identify dominant brand palettes.</p><p>Pixel color data is sampled from 32-bit RGBA canvas buffers directly on your device CPU.</p><p>Running image edits in local browser memory avoids upload queues and keeps private photos offline-safe.</p>
+
+    </div><div><h2>Local execution compared with uploads</h2><p>Matching a colour from a photo by eye is guesswork. You can spend an hour nudging a swatch closer to the shade in a picture and still be wrong, because screens, lighting, and memory all lie a little. The usual fix is an eyedropper app that needs installing, or an upload site that wants your image on its server first. This tool takes the simpler route: your photo is loaded into your own browser, and the exact pixel colours are sampled from the image data on your device. Nothing is uploaded, nothing is stored, and there is no account to create. The colour you copy is the colour that is actually in the file, not an approximation, and not a copy sitting on someone else&#x27;s server. That makes it a quick, private way to name any colour you can see in a picture.</p></div><div><h2>Workspace behavior notes</h2><p>Sampling a colour takes seconds. First, upload any photo or illustration into the colour canvas. Second, move your cursor over the image and watch the magnifying loupe, which previews the exact pixel colour under your pointer in real time, along with its coordinates. Third, click anywhere to pin that colour and copy it in HEX, RGB, or HSL format, whichever your design tool or code expects. Fourth, look at the six dominant palette chips the tool extracts from the whole image, and click any chip to copy its code instantly. That is the whole workflow: hover, click, copy, and the colour is ready to paste wherever you need it.</p></div><div><h2>Output specifications</h2><p>Under the surface, the tool reads colour data from 32-bit RGBA canvas buffers directly on your device&#x27;s processor, so every sample is the true value of the pixel you clicked, not a screenshot of your screen or a compressed preview. The magnifying loupe zooms into the area under your cursor, showing exact pixel coordinates and colours as you move, which makes it possible to pick out a single thread of colour in a busy photograph instead of landing somewhere nearby. The palette extraction works differently: it groups the image&#x27;s colours into 5-bit buckets using spatial bucket quantization, then ranks those buckets by how often each colour appears across the whole image. The six most frequent colours become the palette chips, a ready-made summary of the image&#x27;s dominant tones, useful when you need a colour scheme rather than a single shade.</p></div><div><h2>Everyday examples</h2><p>Designers use it to pull an exact brand colour out of a logo, a product photo, or a client&#x27;s reference image, instead of guessing from a screenshot. Web developers sample a colour from a mockup or a photograph and paste the HEX code straight into their stylesheet. Painters and decorators match a shade from a fabric swatch, a piece of furniture, or a room photo before buying paint. Artists building a palette from a reference photograph get six dominant colours in one click, which is a faster starting point than choosing swatches from scratch. It also helps anyone who has ever been asked &quot;what colour is that, exactly?&quot;, whether for a presentation, a print job, or a home project, and needed an answer with a code attached, not a vague description.</p></div>
+
+    <div>
+
+      <h2>Quick answers and troubleshooting</h2>
+
+      <details><summary>Can I copy RGB and HSL values?</summary><p>Yes, one-click copy buttons are provided for HEX (#ffffff), RGB (255, 255, 255), and HSL (0, 0%, 100%).</p></details><details><summary>How are dominant colors chosen?</summary><p>The tool quantizes colors into 5-bit color buckets and ranks them by pixel frequency across the entire image.</p></details><details><summary>Can I zoom in to pick individual pixels?</summary><p>The magnifying loupe displays exact pixel coordinates and colors dynamically on hover.</p></details><details><summary>What kinds of images work best?</summary><p>Any photo or illustration works, but flat areas of solid colour give the cleanest samples. Busy textures and gradients change from pixel to pixel, so hover slowly and use the loupe to land on the exact spot.</p></details><details><summary>Can I save a palette to use later?</summary><p>Each palette chip copies its code with one click, so paste the codes straight into your design tool, stylesheet, or notes while you have the image open.</p></details><details><summary>Why do two pixels side by side show different colours?</summary><p>Photographs are full of tiny variation: compression, gradients, and anti-aliasing blend neighbouring pixels together. The loupe shows the true value of each individual pixel, so nearby pixels can genuinely differ.</p></details><details><summary>How exact is the sampled colour?</summary><p>It is the exact value stored in the image file for that pixel. Bear in mind that screens differ, so the same code can look slightly different on another monitor, the code itself does not change.</p></details><details><summary>Can I pick a colour from a screenshot?</summary><p>Yes. Upload any image, including a screenshot, and sample from it exactly the same way as from a photograph.</p></details>
+
+    </div>
+
+  
+<aside class="tk-seo-callout"><strong>Related tools:</strong> Try <a href="/favicon-generator/">Favicon Generator directly</a>, <a href="/photo-collage/">Photo Collage Maker</a>, and <a href="/meme-generator/">Meme Generator</a> next in your browser.</aside>
+</section>
+
+
+
+<section class="tool-chain-section" aria-label="Next steps">
+  <h2>Recommended next step</h2>
+  <p>Pair Image Color Picker with another local utility:</p>
+  <nav class="tool-chain"><a href="/image-effects/">Image Effects Studio</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/color-converter/">Color Converter</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/favicon-generator/">Favicon Generator</a></nav>
+</section>
+
+  <section class="tool-category-section">
+
+    <h2>Other free Image Tools</h2>
+
+    <div class="cards"><a class="card cat-image" href="/image-effects/" data-category="image-tools">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-image" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+
+    </div>
+
+    <span class="card-badge">Image</span>
+
+  </div>
+
+  <strong>Image Effects Studio</strong>
+
+  <span>Apply borders, rounded corners, blur, pixelate, grayscale, and adjustments.</span>
+
+</a><a class="card cat-image" href="/favicon-generator/" data-category="image-tools">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-image" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h18v18H3z M8 8h8v8H8z"/></svg>
+
+    </div>
+
+    <span class="card-badge">Image</span>
+
+  </div>
+
+  <strong>Favicon Generator</strong>
+
+  <span>Generate standard 16x16, 32x32, 48x48, and 180x180 app icons with ZIP download.</span>
+
+</a><a class="card cat-image" href="/crop-image/" data-category="image-tools">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-image" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2v14a2 2 0 0 0 2 2h14M18 22V8a2 2 0 0 0-2-2H2"/></svg>
+
+    </div>
+
+    <span class="card-badge">Image</span>
+
+  </div>
+
+  <strong>Crop Image</strong>
+
+  <span>Crop photos and graphics with aspect ratio presets and draggable canvas box.</span>
+
+</a><a class="card cat-image" href="/exif-viewer/" data-category="image-tools">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-image" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0z M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/></svg>
+
+    </div>
+
+    <span class="card-badge">Image</span>
+
+  </div>
+
+  <strong>EXIF Data Viewer</strong>
+
+  <span>Inspect camera settings, shutter speed, ISO, focal length, and GPS tags.</span>
+
+</a></div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner"><div class="footer-brand" style="display:flex;justify-content:center;align-items:center;margin-bottom:8px;">
+      <a class="logo" href="/" aria-label="Toolswick Homepage">
+        <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#2f5bff"/>
+          <rect x="7" y="7" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="17" y="7" width="8" height="8" rx="2" fill="#b7c4ff"/>
+          <rect x="17" y="17" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="7" y="17" width="8" height="8" rx="2" fill="#b7c4ff"/>
+        </svg>
+        <span class="logo-text">Toolswick<b>.</b></span>
+      </a>
+    </div>
+    <p class="footer-tagline" style="text-align:center;color:var(--muted);margin:0 0 14px;">Free online tools that run entirely in your browser — no sign-up, no uploads, your files never leave your device.</p>
+    <div class="footer-links" style="display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:18px 28px;margin-bottom:14px;">
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Service</a>
+      <a href="/cookies/">Cookie Policy</a>
+      <a href="/disclaimer/">Disclaimer</a>
+    </div>
+    <nav class="footer-content footer-map" aria-label="Browse tools by category"><div class="footer-col"><h4>Top PDF Tools</h4><div class="footer-links-list"><a href="/merge-pdf/">Merge PDF</a><a href="/split-pdf/">Split PDF</a><a href="/compress-pdf/">Compress PDF</a><a href="/pdf-to-image/">PDF to Image</a><a href="/jpg-to-pdf/">JPG to PDF</a><a href="/pdf-to-text/">PDF to Text</a></div></div><div class="footer-col"><h4>Popular Image Tools</h4><div class="footer-links-list"><a href="/compress-image/">Image Compressor</a><a href="/resize-image/">Image Resizer</a><a href="/crop-image/">Crop Image</a><a href="/convert-to-webp/">Convert to WebP</a><a href="/png-to-jpg/">PNG to JPG</a><a href="/image-base64/">Image to Base64</a></div></div><div class="footer-col"><h4>Developer Essentials</h4><div class="footer-links-list"><a href="/json-formatter/">JSON Formatter</a><a href="/base64-tool/">Base64 Tool</a><a href="/qr-code-generator/">QR Code Generator</a><a href="/regex-tester/">Regex Tester &amp; Debugger</a><a href="/password-generator/">Password Generator</a><a href="/word-counter/">Word Counter</a></div></div><div class="footer-col"><h4>Popular Calculators</h4><div class="footer-links-list"><a href="/percentage-calculator/">Percentage Calculator</a><a href="/age-calculator/">Age Calculator</a><a href="/bmi-calculator/">BMI Calculator</a><a href="/loan-calculator/">Loan Calculator</a><a href="/scientific-calculator/">Scientific Calculator</a><a href="/tax-calculator/">Sales Tax &amp; VAT Calculator</a></div></div></nav>
+    <p style="text-align:center;margin:0 0 14px;"><a href="/sitemap/">Browse all 175 free tools &rarr;</a></p>
+    <div class="footer-bottom" style="text-align:center;">
+      <p>&copy; 2026 Toolswick. All rights reserved. 100% Free &amp; Private Client-Side Tools.</p>
+    </div>
+  </div>
+  </footer>
+</div><!-- /.page -->
+</div><!-- /.shell -->
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="/js/tools-index.v4.js?v=4.3" defer></script><script src="/js/common.v2.js?v=4.7" defer></script><script src="/js/color-picker.v2.js?v=4.3" defer></script>
+
+</body></html>
+

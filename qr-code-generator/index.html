@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QR Code Generator Online (PNG &amp; SVG) | Toolswick</title>
+<meta name="description" content="Create custom high-resolution QR codes for URLs, WiFi passwords, text, and contact cards online for free. Download PNG or SVG instantly.">
+<link rel="canonical" href="https://toolswick.com/qr-code-generator/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolswick">
+<meta property="og:title" content="QR Code Generator Online (PNG &amp; SVG) | Toolswick">
+<meta property="og:description" content="Create custom high-resolution QR codes for URLs, WiFi passwords, text, and contact cards online for free. Download PNG or SVG instantly.">
+<meta property="og:url" content="https://toolswick.com/qr-code-generator/">
+<meta property="og:image" content="https://toolswick.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="QR Code Generator Online (PNG &amp; SVG) | Toolswick">
+<meta name="twitter:description" content="Create custom high-resolution QR codes for URLs, WiFi passwords, text, and contact cards online for free. Download PNG or SVG instantly.">
+<meta name="twitter:image" content="https://toolswick.com/og-image.png">
+<meta name="theme-color" content="#111827">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>
+(function(){
+  try {
+    var t = localStorage.getItem('toolswick_theme');
+    document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+  } catch(e){ document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+
+
+
+<link rel="stylesheet" href="/css/site.v2.css?v=4.7">
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Free QR Code Generator", "url": "https://toolswick.com/qr-code-generator/", "description": "Create custom QR codes for websites, text, and contact information. Customize colors and error correction. Download PNG and SVG.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Toolswick", "url": "https://toolswick.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do these QR codes ever expire?", "acceptedAnswer": {"@type": "Answer", "text": "Never. The data is encoded directly into the pixel matrix without third-party redirects."}}, {"@type": "Question", "name": "Can I put a logo in the middle of a QR code?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if you use a high error correction level. The code can tolerate the centre being covered, so a small logo fits there while the code still scans reliably."}}, {"@type": "Question", "name": "What is error correction, and which level should I choose?", "acceptedAnswer": {"@type": "Answer", "text": "Error correction lets a damaged or partly covered code still scan. Low tolerates 7 percent damage, Medium 15 percent, Quartile 25 percent, and High 30 percent. Use High for printed codes that might get dirty or scuffed."}}, {"@type": "Question", "name": "Which download format should I use, PNG or SVG?", "acceptedAnswer": {"@type": "Answer", "text": "PNG suits screens, messaging, and documents. SVG suits anything printed, because it scales to any size without losing sharpness."}}, {"@type": "Question", "name": "Is the data I enter stored anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The code is generated entirely in your browser. Your URLs, Wi-Fi passwords, and contact details never leave your device."}}, {"@type": "Question", "name": "How large should I print a QR code?", "acceptedAnswer": {"@type": "Answer", "text": "Large enough to scan from the distance a real person will stand at. A code on a business card is scanned up close, while a poster code must be much bigger. Always test the printed code with a phone before printing a batch."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolswick.com/"}, {"@type": "ListItem", "position": 2, "name": "Developer & Data", "item": "https://toolswick.com/developer-data/"}, {"@type": "ListItem", "position": 3, "name": "Free QR Code Generator", "item": "https://toolswick.com/qr-code-generator/"}]}</script>
+
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4MNTMKV6S9");window.addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-4MNTMKV6S9";document.head.appendChild(s);});</script>
+</head><body data-cat="developer-data">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="shell">
+<div class="sb-backdrop" id="sbBackdrop"></div>
+<nav class="sb" aria-label="Main" id="sidebar">
+  <a class="brand" href="/" aria-label="Toolswick Desk Home">
+    <div class="brand-ic">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+      </svg>
+    </div>
+    <div class="brand-title">
+      <b>Toolswick</b>
+      <span>Utility Desk &middot; 175 Tools</span>
+    </div>
+  </a>
+
+  <div class="nh">Main</div>
+  <a class="nv" href="/" data-navcat="home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 11h7v9h-7zM4 14h7v6H4z"/></svg>
+    <span class="lab">All Tools</span>
+    <span class="bd">175</span>
+  </a>
+  <a class="nv" href="/sitemap/" data-navcat="sitemap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+    <span class="lab">Directory</span>
+  </a>
+
+  <div class="nh">Files &amp; Media</div>
+  <a class="nv" href="/pdf-tools/" data-navcat="pdf-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+    <span class="lab">PDF Tools</span>
+    <span class="bd">23</span>
+  </a>
+  <a class="nv" href="/image-tools/" data-navcat="image-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="lab">Image Tools</span>
+    <span class="bd">26</span>
+  </a>
+  <a class="nv" href="/audio-tools/" data-navcat="audio-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <span class="lab">Audio Tools</span>
+    <span class="bd">4</span>
+  </a>
+
+  <div class="nh">Data &amp; Math</div>
+  <a class="nv" href="/developer-data/" data-navcat="developer-data">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+    <span class="lab">Developer &amp; Data</span>
+    <span class="bd">50</span>
+  </a>
+  <a class="nv" href="/text-writing/" data-navcat="text-writing">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>
+    <span class="lab">Text &amp; Writing</span>
+    <span class="bd">14</span>
+  </a>
+  <a class="nv" href="/calculators/" data-navcat="calculators">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8" y2="11.01"/><line x1="12" y1="11" x2="12" y2="11.01"/><line x1="16" y1="11" x2="16" y2="11.01"/><line x1="8" y1="15" x2="8" y2="15.01"/><line x1="12" y1="15" x2="12" y2="15.01"/><line x1="16" y1="15" x2="16" y2="19"/></svg>
+    <span class="lab">Calculators</span>
+    <span class="bd">46</span>
+  </a>
+
+  <div class="nh">Utilities</div>
+  <a class="nv" href="/time-date/" data-navcat="time-date">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+    <span class="lab">Time &amp; Date</span>
+    <span class="bd">4</span>
+  </a>
+  <a class="nv" href="/productivity/" data-navcat="productivity">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    <span class="lab">Productivity</span>
+    <span class="bd">8</span>
+  </a>
+
+  <div class="sb-foot">
+    <div style="color:#ffffff;font-weight:600">100% Client-Side</div>
+    <div style="color:#7d879c;margin-top:2px">Browser Sandbox &middot; 0 Uploads</div>
+    <div class="sb-foot-links">
+      <a href="/privacy/">Privacy</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </div>
+  </div>
+</nav>
+<div class="page">
+<div class="top" id="topbar">
+  <button type="button" class="mobile-sb-btn" id="mobileSbBtn" aria-label="Open navigation menu">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <div class="find-wrap">
+    <svg class="find-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+    <input id="globalToolFinder" class="f" type="search" placeholder="Find a tool: compress pdf, image, json, loan..." autocomplete="off" aria-label="Find any tool">
+    <span class="find-kbd">/</span>
+    <div class="find-pop" id="globalFindPop" role="listbox" aria-label="Matching tools"></div>
+  </div>
+  <div class="top-spacer"></div>
+  <span class="top-status-pill"><span class="top-status-dot"></span>0 Uploads &middot; Private</span>
+  <span class="sub">View</span>
+  <div class="seg" role="group" aria-label="Theme mode">
+    <button type="button" class="on" data-theme-pick="light">Desk</button>
+    <button type="button" data-theme-pick="dark">Dark</button>
+  </div>
+</div>
+
+
+
+<main id="main">
+
+  <div class="desk-header">
+  <nav class="crumbs" aria-label="Breadcrumb">
+
+    <a href="/">Home</a> <span>&rsaquo;</span>
+
+    <a href="/developer-data/">Developer &amp; Data</a> <span>&rsaquo;</span>
+
+    <span>Free QR Code Generator</span>
+
+  </nav>
+  <div class="desk-title-row">
+    <div class="tool-header-title-row">
+
+      <div class="tool-header-icon-box cat-dev" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5" fill="currentColor" fill-opacity="0.25"/><rect x="5" y="5" width="3" height="3" fill="currentColor"/><rect x="14" y="3" width="7" height="7" rx="1.5" fill="currentColor" fill-opacity="0.25"/><rect x="16" y="5" width="3" height="3" fill="currentColor"/><rect x="3" y="14" width="7" height="7" rx="1.5" fill="currentColor" fill-opacity="0.25"/><rect x="5" y="16" width="3" height="3" fill="currentColor"/><rect x="14" y="14" width="3" height="3" fill="currentColor"/><rect x="18" y="18" width="3" height="3" fill="currentColor"/><rect x="14" y="18" width="2" height="2" fill="currentColor"/><rect x="18" y="14" width="2" height="2" fill="currentColor"/></svg>
+
+      </div>
+
+      <div>
+
+        <h1>Custom QR Code Generator Online Free</h1>
+
+        <p class="lead">Generate scannable QR codes for marketing, business cards, signs, and menus with zero expiration.</p>
+
+      </div>
+
+    </div>
+    <div class="desk-stepper" aria-label="Workflow steps"><div class="desk-step is-active"><i>1</i>Input Data</div><div class="desk-step"><i>2</i>Configure</div><div class="desk-step"><i>3</i>View Result</div></div>
+  </div>
+</div>
+
+
+
+  <section class="tool-section" aria-label="Free QR Code Generator Workspace">
+
+    
+
+<div class="tool-workspace">
+
+  <div class="two">
+
+    <div class="card-box">
+
+      <div style="display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap;">
+
+        <button type="button" class="btn qr-mode-tab active sm" data-mode="url">URL / Text</button>
+
+        <button type="button" class="btn ghost qr-mode-tab sm" data-mode="wifi">Wi-Fi</button>
+
+        <button type="button" class="btn ghost qr-mode-tab sm" data-mode="vcard">vCard</button>
+
+        <button type="button" class="btn ghost qr-mode-tab sm" data-mode="email">Email</button>
+
+        <button type="button" class="btn ghost qr-mode-tab sm" data-mode="sms">SMS</button>
+
+      </div>
+
+      <div id="qrPanel_url" class="qr-tab-panel">
+
+        <div class="field">
+
+          <label for="qtext">Website URL or Text</label>
+
+          <textarea id="qtext" style="min-height:90px">https://toolswick.com</textarea>
+
+        </div>
+
+      </div>
+
+      <div id="qrPanel_wifi" class="qr-tab-panel" style="display:none;">
+
+        <div class="field"><label for="qrWifiSsid">Network Name (SSID)</label><input type="text" id="qrWifiSsid" placeholder="e.g. Home_Network"></div>
+
+        <div class="grid2" style="margin-top:8px;">
+
+          <div class="field"><label for="qrWifiPass">Password</label><input type="text" id="qrWifiPass" placeholder="Network password"></div>
+
+          <div class="field"><label for="qrWifiEnc">Encryption</label><select id="qrWifiEnc"><option value="WPA" selected>WPA/WPA2</option><option value="WEP">WEP</option><option value="nopass">None (Open)</option></select></div>
+
+        </div>
+
+        <label class="check" style="font-size:0.85rem;margin-top:8px;"><input type="checkbox" id="qrWifiHidden"> Hidden Network</label>
+
+      </div>
+
+      <div id="qrPanel_vcard" class="qr-tab-panel" style="display:none;">
+
+        <div class="field"><label for="qrVcName">Full Name</label><input type="text" id="qrVcName" placeholder="e.g. Sarah Jenkins"></div>
+
+        <div class="grid2" style="margin-top:8px;">
+
+          <div class="field"><label for="qrVcTel">Phone Number</label><input type="text" id="qrVcTel" placeholder="+1 (555) 019-2834"></div>
+
+          <div class="field"><label for="qrVcEmail">Email Address</label><input type="email" id="qrVcEmail" placeholder="sarah@example.com"></div>
+
+        </div>
+
+        <div class="field" style="margin-top:8px;"><label for="qrVcOrg">Organization / Company</label><input type="text" id="qrVcOrg" placeholder="Acme Global Inc."></div>
+
+      </div>
+
+      <div id="qrPanel_email" class="qr-tab-panel" style="display:none;">
+
+        <div class="field"><label for="qrEmailTo">Recipient Email</label><input type="email" id="qrEmailTo" placeholder="support@example.com"></div>
+
+        <div class="field" style="margin-top:8px;"><label for="qrEmailSubj">Subject</label><input type="text" id="qrEmailSubj" placeholder="Inquiry about services"></div>
+
+        <div class="field" style="margin-top:8px;"><label for="qrEmailBody">Body Message</label><textarea id="qrEmailBody" rows="3" placeholder="Type your email body..."></textarea></div>
+
+      </div>
+
+      <div id="qrPanel_sms" class="qr-tab-panel" style="display:none;">
+
+        <div class="field"><label for="qrSmsNum">Phone Number</label><input type="text" id="qrSmsNum" placeholder="+1 (555) 019-2834"></div>
+
+        <div class="field" style="margin-top:8px;"><label for="qrSmsMsg">Pre-filled SMS Message</label><textarea id="qrSmsMsg" rows="3" placeholder="Hello, I would like to..."></textarea></div>
+
+      </div>
+
+      <div class="grid2">
+
+        <div class="field">
+
+          <label for="qsize">Pixel Dimension</label>
+
+          <select id="qsize">
+
+            <option value="256">256 × 256 px</option>
+
+            <option value="512" selected>512 × 512 px</option>
+
+            <option value="1024">1024 × 1024 px</option>
+
+            <option value="2048">2048 × 2048 px</option>
+
+          </select>
+
+        </div>
+
+        <div class="field">
+
+          <label for="qec">Error Correction</label>
+
+          <select id="qec">
+
+            <option value="L">Low (7%)</option>
+
+            <option value="M" selected>Medium (15%)</option>
+
+            <option value="Q">Quartile (25%)</option>
+
+            <option value="H">High (30%)</option>
+
+          </select>
+
+        </div>
+
+        <div class="field">
+
+          <label for="qfg">Pattern Color</label>
+
+          <input type="color" id="qfg" value="#000000">
+
+        </div>
+
+        <div class="field">
+
+          <label for="qbg">Background Color</label>
+
+          <input type="color" id="qbg" value="#ffffff">
+
+        </div>
+
+      </div>
+
+      <p class="hint" id="qmsg" role="status" style="margin-top:8px"></p>
+
+    </div>
+
+    <div class="card-box" style="align-items:center; justify-content:center; text-align:center">
+
+      <canvas id="qcanvas" width="512" height="512" aria-label="Generated QR Code Preview" style="max-width:280px; width:100%; height:auto; border:1px solid var(--line); border-radius:8px"></canvas>
+
+      <div class="btns" style="margin-top:16px; justify-content:center">
+
+        <button type="button" class="btn" id="qpng">Download PNG</button>
+
+        <button type="button" class="btn ghost" id="qsvg">Download Scalable SVG</button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+
+  </section>
+
+
+
+  <section class="prose">
+<div class="tk-seo-lead"><strong>Overview:</strong> Create custom high-resolution QR codes for URLs, WiFi passwords, text, and contact cards online for free. Download PNG or SVG instantly. Explore related utilities inside <a href="/developer-data/">Developer & Data</a>.</div>
+
+
+    <div>
+
+      <h2>How to use Free QR Code Generator</h2>
+
+      <ol><li>Enter a destination URL or text.</li><li>Choose your resolution, colors, and error correction level.</li><li>Download as PNG for digital display or SVG for scalable print.</li></ol>
+
+    </div>
+
+    <div>
+
+      <h2>How Free QR Code Generator runs in your browser</h2>
+
+      <p>Generates standard static QR codes containing literal data. Because no redirect server is used, your QR codes will never expire or break.</p>
+
+    </div><div><h2>Why keep Free QR Code Generator data local</h2><p>A QR code is a small picture with a big job: it carries a web address, a Wi-Fi password, or someone&#x27;s contact details. Many QR generators create the code on their servers, or worse, wrap your link in a redirect service that tracks scans and can break or expire. That means your QR code depends on a third party staying in business, and your link passes through their systems. This tool generates standard static QR codes entirely in your browser. The data is encoded directly into the pixel matrix, with no redirect server in between, so the code never expires, never breaks, and never phones home. Nothing you type, not a URL, not a Wi-Fi password, not a phone number, leaves your device.</p></div><div><h2>Input and output workflow</h2><p>Creating a QR code takes a minute. First, choose the type: a website URL or plain text, a Wi-Fi network, a vCard contact, an email, or an SMS. Each type shows the right fields, a URL needs just the address, while Wi-Fi asks for the network name, password, and encryption type (WPA/WPA2, WEP, or open), plus whether the network is hidden. A vCard takes a name, phone number, email address, and organization; email takes a recipient, subject, and message; SMS takes a phone number and a pre-filled message. Second, customize the appearance: pick a pixel size (256, 512, 1024, or 2048), an error correction level, and pattern and background colours. Third, download the code as a PNG for screens and messaging, or as a scalable SVG for print, where it stays sharp at any size. Test it with your phone camera before printing a batch.</p></div><div><h2>Methodology and precision</h2><p>A static QR code is simply your data drawn as a grid of dark and light squares. Because there is no redirect server, the code contains the data itself: a scanner reads the URL, the Wi-Fi credentials, or the contact card directly from the pattern. That is why these codes never expire and never stop working, there is no service to shut down and no link to rot. A printed code from years ago scans exactly as well as one made today.</p><p>Error correction is what keeps a code readable when it is imperfect. The four levels, Low at 7 percent, Medium at 15 percent, Quartile at 25 percent, and High at 30 percent, describe how much of the code can be damaged or covered while it still scans. High correction is the right choice for codes printed on packaging, stuck on a wall, or placed where they might get dirty or partially covered; it also lets you place a small logo in the centre. Higher correction makes the pattern denser, so balance it against the size: a small code with high correction can be hard to scan, while a larger code handles it quickly. Resolution matters too, 256 pixels suits a screen, 1024 or 2048 suits print, and SVG is the best choice for anything printed, because it scales without losing sharpness.A QR code can hold only so much data, and longer content makes a denser pattern that is harder to scan, a very long URL produces a crowded code that needs a larger print size to read reliably. Keeping the destination short, or using a short link, gives a cleaner code that scans quickly from further away. Print size matters too: a code on a poster viewed from metres away must be far larger than a code on a business card held in the hand. The rule is simple, print it, then test it with a phone from the distance a real person will stand at. If it scans quickly, the size is right.</p></div><div><h2>Common practical scenarios</h2><p>QR codes bridge the physical and the digital. A restaurant prints a code on the table that opens its menu. A shop puts one on a receipt that opens its store page. A café shares its Wi-Fi with a code on the counter, so guests connect without typing a long password. A business card carries a vCard code that adds the contact to a phone in one scan. An event poster links to tickets, a product label links to instructions, and a payment counter links to a payment page.</p><p>They are just as useful for personal sharing. A code on a wedding invitation links to the gift list. A code in a presentation links to a survey. A code on a parcel links to tracking. Because these codes are static, they are safe to print in bulk, they will still work years later, with no subscription and no service to maintain.They are just as useful for personal sharing. A code on a wedding invitation links to the gift list. A code in a presentation links to a survey. A code on a parcel links to tracking. Because these codes are static, they are safe to print in bulk, they will still work years later, with no subscription and no service to maintain. The same permanence suits payments and tickets: a printed code at a counter or on a ticket works every time, because there is no server in between that could fail or change the destination.</p></div>
+
+    <div>
+
+      <h2>Common questions</h2>
+
+      <details><summary>Do these QR codes ever expire?</summary><p>Never. The data is encoded directly into the pixel matrix without third-party redirects.</p></details><details><summary>Can I put a logo in the middle of a QR code?</summary><p>Yes, if you use a high error correction level. The code can tolerate the centre being covered, so a small logo fits there while the code still scans reliably.</p></details><details><summary>What is error correction, and which level should I choose?</summary><p>Error correction lets a damaged or partly covered code still scan. Low tolerates 7 percent damage, Medium 15 percent, Quartile 25 percent, and High 30 percent. Use High for printed codes that might get dirty or scuffed.</p></details><details><summary>Which download format should I use, PNG or SVG?</summary><p>PNG suits screens, messaging, and documents. SVG suits anything printed, because it scales to any size without losing sharpness.</p></details><details><summary>Is the data I enter stored anywhere?</summary><p>No. The code is generated entirely in your browser. Your URLs, Wi-Fi passwords, and contact details never leave your device.</p></details><details><summary>How large should I print a QR code?</summary><p>Large enough to scan from the distance a real person will stand at. A code on a business card is scanned up close, while a poster code must be much bigger. Always test the printed code with a phone before printing a batch.</p></details>
+
+    </div>
+
+  
+<aside class="tk-seo-callout"><strong>Related tools:</strong> Try <a href="/url-encoder/">URL Encoder & Decoder directly</a>, <a href="/html-encoder/">HTML Entity Encoder</a>, and <a href="/csv-json/">CSV to JSON Converter</a> next in your browser.</aside>
+</section>
+
+
+
+<section class="tool-chain-section" aria-label="Next steps">
+  <h2>Recommended next step</h2>
+  <p>Pair QR Code Generator with another local utility:</p>
+  <nav class="tool-chain"><a href="/svg-to-png/">SVG to PNG</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/base64-tool/">Base64 Tool</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/json-formatter/">JSON Formatter</a></nav>
+</section>
+
+  <section class="tool-category-section">
+
+    <h2>Other free Developer & Data</h2>
+
+    <div class="cards"><a class="card cat-dev" href="/svg-to-png/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z" fill="currentColor" fill-opacity="0.22"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/><circle cx="12" cy="7" r="1.8" fill="currentColor"/></svg>
+
+    </div>
+
+    <span class="card-badge new">New</span>
+
+  </div>
+
+  <strong>SVG to PNG</strong>
+
+  <span>Sanitize and render SVG vectors into high-DPI PNG images.</span>
+
+</a><a class="card cat-dev" href="/base64-tool/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M7 8l-3 4 3 4M17 8l3 4-3 4" stroke-width="2.2"/><circle cx="10.5" cy="12" r="1.2" fill="currentColor"/><circle cx="13.5" cy="12" r="1.2" fill="currentColor"/></svg>
+
+    </div>
+
+    <span class="card-badge new">New</span>
+
+  </div>
+
+  <strong>Base64 Tool</strong>
+
+  <span>Encode/decode text, data URIs, and convert any file to Base64.</span>
+
+</a><a class="card cat-dev" href="/json-formatter/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M8 8c-1.5 0-2 .8-2 2v1c0 .8-.5 1.5-1 1.5.5 0 1 .7 1 1.5v1c0 1.2.5 2 2 2" stroke-width="2"/><path d="M16 8c1.5 0 2 .8 2 2v1c0 .8.5 1.5 1 1.5-.5 0-1 .7-1 1.5v1c0 1.2-.5 2-2 2" stroke-width="2"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>JSON Formatter</strong>
+
+  <span>Format, validate, beautify, and minify JSON data with key sorting.</span>
+
+</a><a class="card cat-dev" href="/word-counter/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="currentColor" fill-opacity="0.18"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13" stroke-width="2.2"/><line x1="8" y1="17" x2="13" y2="17" stroke-width="2.2"/><rect x="8" y="9" width="3" height="1.8" rx="0.5" fill="currentColor"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>Word Counter</strong>
+
+  <span>Live count of words, characters, sentences, paragraphs, and reading time.</span>
+
+</a></div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner"><div class="footer-brand" style="display:flex;justify-content:center;align-items:center;margin-bottom:8px;">
+      <a class="logo" href="/" aria-label="Toolswick Homepage">
+        <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#2f5bff"/>
+          <rect x="7" y="7" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="17" y="7" width="8" height="8" rx="2" fill="#b7c4ff"/>
+          <rect x="17" y="17" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="7" y="17" width="8" height="8" rx="2" fill="#b7c4ff"/>
+        </svg>
+        <span class="logo-text">Toolswick<b>.</b></span>
+      </a>
+    </div>
+    <p class="footer-tagline" style="text-align:center;color:var(--muted);margin:0 0 14px;">Free online tools that run entirely in your browser — no sign-up, no uploads, your files never leave your device.</p>
+    <div class="footer-links" style="display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:18px 28px;margin-bottom:14px;">
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Service</a>
+      <a href="/cookies/">Cookie Policy</a>
+      <a href="/disclaimer/">Disclaimer</a>
+    </div>
+    <nav class="footer-content footer-map" aria-label="Browse tools by category"><div class="footer-col"><h4>Top PDF Tools</h4><div class="footer-links-list"><a href="/merge-pdf/">Merge PDF</a><a href="/split-pdf/">Split PDF</a><a href="/compress-pdf/">Compress PDF</a><a href="/pdf-to-image/">PDF to Image</a><a href="/jpg-to-pdf/">JPG to PDF</a><a href="/pdf-to-text/">PDF to Text</a></div></div><div class="footer-col"><h4>Popular Image Tools</h4><div class="footer-links-list"><a href="/compress-image/">Image Compressor</a><a href="/resize-image/">Image Resizer</a><a href="/crop-image/">Crop Image</a><a href="/convert-to-webp/">Convert to WebP</a><a href="/png-to-jpg/">PNG to JPG</a><a href="/image-base64/">Image to Base64</a></div></div><div class="footer-col"><h4>Developer Essentials</h4><div class="footer-links-list"><a href="/json-formatter/">JSON Formatter</a><a href="/base64-tool/">Base64 Tool</a><a href="/qr-code-generator/">QR Code Generator</a><a href="/regex-tester/">Regex Tester &amp; Debugger</a><a href="/password-generator/">Password Generator</a><a href="/word-counter/">Word Counter</a></div></div><div class="footer-col"><h4>Popular Calculators</h4><div class="footer-links-list"><a href="/percentage-calculator/">Percentage Calculator</a><a href="/age-calculator/">Age Calculator</a><a href="/bmi-calculator/">BMI Calculator</a><a href="/loan-calculator/">Loan Calculator</a><a href="/scientific-calculator/">Scientific Calculator</a><a href="/tax-calculator/">Sales Tax &amp; VAT Calculator</a></div></div></nav>
+    <p style="text-align:center;margin:0 0 14px;"><a href="/sitemap/">Browse all 175 free tools &rarr;</a></p>
+    <div class="footer-bottom" style="text-align:center;">
+      <p>&copy; 2026 Toolswick. All rights reserved. 100% Free &amp; Private Client-Side Tools.</p>
+    </div>
+  </div>
+  </footer>
+</div><!-- /.page -->
+</div><!-- /.shell -->
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="/js/tools-index.v4.js?v=4.3" defer></script><script src="/js/common.v2.js?v=4.7" defer></script><script src="/vendor/qrcode.js" defer></script><script src="/vendor/qrcode_UTF8.js" defer></script><script src="/js/qr-code.v2.js?v=4.3" defer></script>
+
+</body></html>
+

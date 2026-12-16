@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Image to Base64 Data URI Converter | Toolswick</title>
+<meta name="description" content="Use Image Base64 online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<link rel="canonical" href="https://toolswick.com/image-base64/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolswick">
+<meta property="og:title" content="Image to Base64 Data URI Converter | Toolswick">
+<meta property="og:description" content="Use Image Base64 online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<meta property="og:url" content="https://toolswick.com/image-base64/">
+<meta property="og:image" content="https://toolswick.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Image to Base64 Data URI Converter | Toolswick">
+<meta name="twitter:description" content="Use Image Base64 online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<meta name="twitter:image" content="https://toolswick.com/og-image.png">
+<meta name="theme-color" content="#111827">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>
+(function(){
+  try {
+    var t = localStorage.getItem('toolswick_theme');
+    document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+  } catch(e){ document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+
+
+
+<link rel="stylesheet" href="/css/site.v2.css?v=4.7">
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Image to Base64 &amp; Base64 to Image", "url": "https://toolswick.com/image-base64/", "description": "Convert images to Base64 Data URI strings for HTML and CSS embedding, or decode Base64 code into downloadable PNG/JPG photos.", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Toolswick", "url": "https://toolswick.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When should I use Base64 images?", "acceptedAnswer": {"@type": "Answer", "text": "Base64 is ideal for small icons, favicons, email signatures, and single-file HTML documents."}}, {"@type": "Question", "name": "Does Base64 increase file size?", "acceptedAnswer": {"@type": "Answer", "text": "Base64 encoding increases data volume by approximately 33% due to representing 3 binary bytes as 4 ASCII characters."}}, {"@type": "Question", "name": "Can I decode raw Base64 strings without headers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the decoder automatically prepends standard PNG headers if omitted."}}, {"@type": "Question", "name": "What exactly is a Data URI?", "acceptedAnswer": {"@type": "Answer", "text": "It includes a file's contents directly in a text string: data:, the image type, ;base64, then the encoded data. A browser reads it and renders the image as if it had downloaded a file, with no separate request."}}, {"@type": "Question", "name": "Can I decode a Base64 string someone sent me?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Switch to Base64 to Image mode, paste the string, and the tool previews the reconstructed picture. If it is the image you expected, download it as a PNG or JPG."}}, {"@type": "Question", "name": "What image formats can I encode?", "acceptedAnswer": {"@type": "Answer", "text": "Drop in a PNG, JPG, or other common image file and the tool encodes it as-is, carrying its media type into the Data URI — what you encode is what you get back."}}, {"@type": "Question", "name": "Is there a size limit on the images I convert?", "acceptedAnswer": {"@type": "Answer", "text": "There is no server-side limit, because no server is involved. In practice, though, Base64 suits small images: a large photo produces an extremely long string that is awkward to paste and slows pages down. Keep it to icons, logos, and small graphics."}}, {"@type": "Question", "name": "Will the HTML snippet work in any browser?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Data URIs are supported by all modern browsers, and the snippet is a standard image tag with the encoded data inline. Paste it in and the image renders without any separate file."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolswick.com/"}, {"@type": "ListItem", "position": 2, "name": "Image Tools", "item": "https://toolswick.com/image-tools/"}, {"@type": "ListItem", "position": 3, "name": "Image to Base64 & Base64 to Image", "item": "https://toolswick.com/image-base64/"}]}</script>
+
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4MNTMKV6S9");window.addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-4MNTMKV6S9";document.head.appendChild(s);});</script>
+</head><body data-cat="image-tools">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="shell">
+<div class="sb-backdrop" id="sbBackdrop"></div>
+<nav class="sb" aria-label="Main" id="sidebar">
+  <a class="brand" href="/" aria-label="Toolswick Desk Home">
+    <div class="brand-ic">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+      </svg>
+    </div>
+    <div class="brand-title">
+      <b>Toolswick</b>
+      <span>Utility Desk &middot; 175 Tools</span>
+    </div>
+  </a>
+
+  <div class="nh">Main</div>
+  <a class="nv" href="/" data-navcat="home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 11h7v9h-7zM4 14h7v6H4z"/></svg>
+    <span class="lab">All Tools</span>
+    <span class="bd">175</span>
+  </a>
+  <a class="nv" href="/sitemap/" data-navcat="sitemap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+    <span class="lab">Directory</span>
+  </a>
+
+  <div class="nh">Files &amp; Media</div>
+  <a class="nv" href="/pdf-tools/" data-navcat="pdf-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+    <span class="lab">PDF Tools</span>
+    <span class="bd">23</span>
+  </a>
+  <a class="nv" href="/image-tools/" data-navcat="image-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="lab">Image Tools</span>
+    <span class="bd">26</span>
+  </a>
+  <a class="nv" href="/audio-tools/" data-navcat="audio-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <span class="lab">Audio Tools</span>
+    <span class="bd">4</span>
+  </a>
+
+  <div class="nh">Data &amp; Math</div>
+  <a class="nv" href="/developer-data/" data-navcat="developer-data">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+    <span class="lab">Developer &amp; Data</span>
+    <span class="bd">50</span>
+  </a>
+  <a class="nv" href="/text-writing/" data-navcat="text-writing">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>
+    <span class="lab">Text &amp; Writing</span>
+    <span class="bd">14</span>
+  </a>
+  <a class="nv" href="/calculators/" data-navcat="calculators">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8" y2="11.01"/><line x1="12" y1="11" x2="12" y2="11.01"/><line x1="16" y1="11" x2="16" y2="11.01"/><line x1="8" y1="15" x2="8" y2="15.01"/><line x1="12" y1="15" x2="12" y2="15.01"/><line x1="16" y1="15" x2="16" y2="19"/></svg>
+    <span class="lab">Calculators</span>
+    <span class="bd">46</span>
+  </a>
+
+  <div class="nh">Utilities</div>
+  <a class="nv" href="/time-date/" data-navcat="time-date">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+    <span class="lab">Time &amp; Date</span>
+    <span class="bd">4</span>
+  </a>
+  <a class="nv" href="/productivity/" data-navcat="productivity">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    <span class="lab">Productivity</span>
+    <span class="bd">8</span>
+  </a>
+
+  <div class="sb-foot">
+    <div style="color:#ffffff;font-weight:600">100% Client-Side</div>
+    <div style="color:#7d879c;margin-top:2px">Browser Sandbox &middot; 0 Uploads</div>
+    <div class="sb-foot-links">
+      <a href="/privacy/">Privacy</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </div>
+  </div>
+</nav>
+<div class="page">
+<div class="top" id="topbar">
+  <button type="button" class="mobile-sb-btn" id="mobileSbBtn" aria-label="Open navigation menu">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <div class="find-wrap">
+    <svg class="find-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+    <input id="globalToolFinder" class="f" type="search" placeholder="Find a tool: compress pdf, image, json, loan..." autocomplete="off" aria-label="Find any tool">
+    <span class="find-kbd">/</span>
+    <div class="find-pop" id="globalFindPop" role="listbox" aria-label="Matching tools"></div>
+  </div>
+  <div class="top-spacer"></div>
+  <span class="top-status-pill"><span class="top-status-dot"></span>0 Uploads &middot; Private</span>
+  <span class="sub">View</span>
+  <div class="seg" role="group" aria-label="Theme mode">
+    <button type="button" class="on" data-theme-pick="light">Desk</button>
+    <button type="button" data-theme-pick="dark">Dark</button>
+  </div>
+</div>
+
+
+
+<main id="main">
+
+  <div class="desk-header">
+  <nav class="crumbs" aria-label="Breadcrumb">
+
+    <a href="/">Home</a> <span>&rsaquo;</span>
+
+    <a href="/image-tools/">Image Tools</a> <span>&rsaquo;</span>
+
+    <span>Image to Base64 &amp; Base64 to Image</span>
+
+  </nav>
+  <div class="desk-title-row">
+    <div class="tool-header-title-row">
+
+      <div class="tool-header-icon-box cat-image" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M14 13l2-2 4 4M3 17l5-5 4 4"/></svg>
+
+      </div>
+
+      <div>
+
+        <h1>Image Base64 Online (Free, Lossless &amp; Private)</h1>
+
+        <p class="lead">Convert photos into Base64 Data URI strings or reconstruct images from raw Base64 code.</p>
+
+      </div>
+
+    </div>
+    <div class="desk-stepper" aria-label="Workflow steps"><div class="desk-step is-active"><i>1</i>Upload File</div><div class="desk-step"><i>2</i>Configure</div><div class="desk-step"><i>3</i>Export Result</div></div>
+  </div>
+</div>
+
+
+
+  <section class="tool-section" aria-label="Image to Base64 &amp; Base64 to Image Workspace">
+
+    
+
+<div class="tool-workspace">
+
+  <div class="seg" style="margin-bottom:16px;">
+
+    <button type="button" id="b64TabImg2B64" class="btn active">Image &rarr; Base64</button>
+
+    <button type="button" id="b64TabB642Img" class="btn ghost">Base64 &rarr; Image</button>
+
+  </div>
+
+  <div id="b64PanelImg2B64">
+
+    <label class="drop" id="b64Drop">
+
+      <input type="file" id="b64File" accept="image/*">
+
+      <div class="drop-icon-box" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>
+
+      </div>
+
+      <strong>Drop image here to convert to Base64</strong>
+
+      <span>Generates Data URI string, HTML img tag, and CSS background code.</span>
+
+      <span class="drop-browse-btn">Choose Image</span>
+
+    </label>
+
+    <div id="b64ResultBox" style="display:none; margin-top:16px;">
+
+      <div class="grid2">
+
+        <div class="card-box" style="text-align:center;">
+
+          <img id="b64Thumb" style="max-width:100%; max-height:200px; border-radius:8px; object-fit:contain; background:#111; margin-bottom:8px;" alt="Image preview">
+
+          <div id="b64LengthInfo" style="font-size:0.85rem; color:var(--muted);">--</div>
+
+        </div>
+
+        <div class="card-box">
+
+          <div class="field">
+
+            <label for="b64Output">Base64 Data URI</label>
+
+            <textarea id="b64Output" readonly style="font-family:monospace; font-size:12px; min-height:120px;"></textarea>
+
+          </div>
+
+          <div style="display:flex; gap:6px; flex-wrap:wrap; margin-top:10px;">
+
+            <button type="button" class="btn small" id="b64CopyRaw">Copy Base64</button>
+
+            <button type="button" class="btn ghost small" id="b64CopyHtml">Copy HTML &lt;img&gt;</button>
+
+            <button type="button" class="btn ghost small" id="b64CopyCss">Copy CSS url()</button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div id="b64PanelB642Img" style="display:none;">
+
+    <div class="card-box">
+
+      <div class="field">
+
+        <label for="b64InputText">Paste Base64 String or Data URI</label>
+
+        <textarea id="b64InputText" placeholder="Paste data:image/png;base64,... or raw Base64 string here…" style="font-family:monospace; font-size:12px; min-height:120px;"></textarea>
+
+      </div>
+
+      <div style="margin-top:10px;">
+
+        <button type="button" class="btn" id="b64DecodeBtn">Decode to Image</button>
+
+      </div>
+
+      <p id="b64DecodeError" class="bad" role="alert" style="display:none; margin-top:10px;"></p>
+
+    </div>
+
+    <div id="b64DecodeResult" class="card-box" style="display:none; margin-top:16px; text-align:center;">
+
+      <h3 style="margin-top:0; margin-bottom:12px;">Decoded Image Preview</h3>
+
+      <div style="overflow:auto; max-height:400px; margin-bottom:14px; background:#111; padding:10px; border-radius:8px;">
+
+        <canvas id="b64PreviewCanvas" style="max-width:100%; height:auto;"></canvas>
+
+      </div>
+
+      <div style="display:flex; gap:10px; justify-content:center;">
+
+        <button type="button" class="btn small" id="b64DownloadPng">Download PNG</button>
+
+        <button type="button" class="btn ghost small" id="b64DownloadJpg">Download JPG</button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+
+  </section>
+
+
+
+  <section class="prose">
+<div class="tk-seo-lead"><strong>Overview:</strong> Use Image Base64 online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required. More tools in this group are listed under <a href="/image-tools/">Image Tools</a>.</div>
+
+
+    <div>
+
+      <h2>Steps for Image to Base64 &amp; Base64 to Image</h2>
+
+      <ol><li>Choose your mode: &#x27;Image to Base64&#x27; or &#x27;Base64 to Image&#x27;.</li><li>In Image mode, drop your picture to generate full Data URI strings with 1-click HTML and CSS snippets.</li><li>In Base64 mode, paste encoded text to preview and download the reconstructed file.</li><li>Click &#x27;Copy&#x27; to copy strings directly to your clipboard.</li></ol>
+
+    </div>
+
+    <div>
+
+      <h2>Technical details for Image to Base64 &amp; Base64 to Image</h2>
+
+      <p>Base64 converts binary image bytes into 64 safe ASCII characters, allowing direct embedding into HTML img tags, CSS background-image rules, and JSON payloads.</p><p>Embedding small icons as Base64 eliminates redundant HTTP round-trips and improves initial page load speed.</p><p>Pixel decoding and re-encoding run locally in HTML5 Canvas memory, so raw photos never touch a third-party server.</p>
+
+    </div><div><h2>Client-side privacy benefits</h2><p>Sometimes an image needs to live inside text rather than beside it: a small icon embedded in a web page, a logo in an email signature, a picture tucked into a single self-contained HTML file, or an image carried inside a JSON payload. Base64 makes that possible by turning binary image data into plain ASCII text that can sit safely inside code, stylesheets, and messages. Doing that conversion on a server means uploading your image to someone else&#x27;s computer first, a poor trade for personal photos or client graphics. This tool encodes and decodes Base64 entirely in your browser, using local memory and the Canvas API. Your images never leave your device, nothing is stored anywhere, and the strings and files you produce stay yours.</p></div><div><h2>Controls and options summary</h2><p>The tool works in two directions, and you start by choosing your mode. In Image to Base64 mode, drop your picture into the workspace and the tool generates the full Data URI string at once. It also prepares ready-to-use HTML and CSS snippets with one click, so you can paste an image tag or a background-image rule straight into your code. In Base64 to Image mode, paste an encoded string into the box instead: the tool previews the reconstructed picture so you can confirm it is the right one, then lets you download it as a PNG or JPG file. A Copy button puts any string directly on your clipboard. Switching modes is instant, and you can encode or decode as many images as you like in one session.</p></div><div><h2>Formats, limits, and compatibility</h2><p>Base64 represents binary data using 64 safe ASCII characters, turning every 3 bytes of image data into 4 characters of text. The result is a Data URI: a string starting with the image&#x27;s media type, such as data:image/png;base64, followed by the encoded data. A browser reading that string can render the image without fetching a separate file, which is why embedding small icons this way can remove extra network requests and speed up a page&#x27;s first load. The trade-off is size: encoding inflates the data by about 33%, so a 90 KB image becomes roughly 120 KB of text. That is why Base64 suits small images, icons, logos, and signatures, and not large photographs, where the bloat outweighs the benefit. The decoder is forgiving about input: if you paste raw Base64 without a header, it assumes the image is a PNG and reconstructs it anyway. Decoded images can be downloaded as PNG, or as JPG at high quality. Because everything runs locally, long strings are generated instantly with no upload and no waiting.</p></div><div><h2>When this tool helps most</h2><p>Web developers embed small icons and logos directly in HTML and CSS, cutting out separate image requests and keeping a page self-contained. Email designers use Base64 images in signatures and templates, so the picture travels with the message instead of depending on an external host. Anyone building a single-file HTML report or a downloadable page embeds charts and images so the file works on its own. App and API developers pass images inside JSON payloads, where binary data is not allowed but text is. It also works in reverse: a developer who receives a Base64 string in a message, a bug report, or an API response pastes it here to see the image and save it as a normal file. Teachers and document makers embed a diagram in a snippet of code they can share as plain text, with no attachment needed.</p></div>
+
+    <div>
+
+      <h2>Frequently asked questions</h2>
+
+      <details><summary>When should I use Base64 images?</summary><p>Base64 is ideal for small icons, favicons, email signatures, and single-file HTML documents.</p></details><details><summary>Does Base64 increase file size?</summary><p>Base64 encoding increases data volume by approximately 33% due to representing 3 binary bytes as 4 ASCII characters.</p></details><details><summary>Can I decode raw Base64 strings without headers?</summary><p>Yes, the decoder automatically prepends standard PNG headers if omitted.</p></details><details><summary>What exactly is a Data URI?</summary><p>It includes a file&#x27;s contents directly in a text string: data:, the image type, ;base64, then the encoded data. A browser reads it and renders the image as if it had downloaded a file, with no separate request.</p></details><details><summary>Can I decode a Base64 string someone sent me?</summary><p>Yes. Switch to Base64 to Image mode, paste the string, and the tool previews the reconstructed picture. If it is the image you expected, download it as a PNG or JPG.</p></details><details><summary>What image formats can I encode?</summary><p>Drop in a PNG, JPG, or other common image file and the tool encodes it as-is, carrying its media type into the Data URI, what you encode is what you get back.</p></details><details><summary>Is there a size limit on the images I convert?</summary><p>There is no server-side limit, because no server is involved. In practice, though, Base64 suits small images: a large photo produces an extremely long string that is awkward to paste and slows pages down. Keep it to icons, logos, and small graphics.</p></details><details><summary>Will the HTML snippet work in any browser?</summary><p>Yes. Data URIs are supported by all modern browsers, and the snippet is a standard image tag with the encoded data inline. Paste it in and the image renders without any separate file.</p></details>
+
+    </div>
+
+  
+<aside class="tk-seo-callout"><strong>Pair this with:</strong> <a href="/color-picker/">Image Color Picker</a>, <a href="/favicon-generator/">Favicon Generator directly</a>, and <a href="/photo-collage/">Photo Collage Maker</a>.</aside>
+</section>
+
+
+
+<section class="tool-chain-section" aria-label="Next steps">
+  <h2>Related next tools</h2>
+  <p>Pair Image to Base64 with another local utility:</p>
+  <nav class="tool-chain"><a href="/favicon-generator/">Favicon Generator</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/svg-to-png/">SVG to PNG</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/compress-image/">Image Compressor</a></nav>
+</section>
+
+  <section class="tool-category-section">
+
+    <h2>Explore Image Tools</h2>
+
+    <div class="cards"><a class="card cat-dev" href="/base64-tool/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M7 8l-3 4 3 4M17 8l3 4-3 4" stroke-width="2.2"/><circle cx="10.5" cy="12" r="1.2" fill="currentColor"/><circle cx="13.5" cy="12" r="1.2" fill="currentColor"/></svg>
+
+    </div>
+
+    <span class="card-badge new">New</span>
+
+  </div>
+
+  <strong>Base64 Tool</strong>
+
+  <span>Encode/decode text, data URIs, and convert any file to Base64.</span>
+
+</a><a class="card cat-image" href="/favicon-generator/" data-category="image-tools">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-image" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h18v18H3z M8 8h8v8H8z"/></svg>
+
+    </div>
+
+    <span class="card-badge">Image</span>
+
+  </div>
+
+  <strong>Favicon Generator</strong>
+
+  <span>Generate standard 16x16, 32x32, 48x48, and 180x180 app icons with ZIP download.</span>
+
+</a><a class="card cat-dev" href="/svg-to-png/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z" fill="currentColor" fill-opacity="0.22"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/><circle cx="12" cy="7" r="1.8" fill="currentColor"/></svg>
+
+    </div>
+
+    <span class="card-badge new">New</span>
+
+  </div>
+
+  <strong>SVG to PNG</strong>
+
+  <span>Sanitize and render SVG vectors into high-DPI PNG images.</span>
+
+</a><a class="card cat-image" href="/image-info/" data-category="image-tools">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-image" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v4m0 4h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
+
+    </div>
+
+    <span class="card-badge">Image</span>
+
+  </div>
+
+  <strong>Image Details Checker</strong>
+
+  <span>Check pixel dimensions, megapixels, aspect ratio, file size, and print dimensions.</span>
+
+</a></div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner"><div class="footer-brand" style="display:flex;justify-content:center;align-items:center;margin-bottom:8px;">
+      <a class="logo" href="/" aria-label="Toolswick Homepage">
+        <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#2f5bff"/>
+          <rect x="7" y="7" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="17" y="7" width="8" height="8" rx="2" fill="#b7c4ff"/>
+          <rect x="17" y="17" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="7" y="17" width="8" height="8" rx="2" fill="#b7c4ff"/>
+        </svg>
+        <span class="logo-text">Toolswick<b>.</b></span>
+      </a>
+    </div>
+    <p class="footer-tagline" style="text-align:center;color:var(--muted);margin:0 0 14px;">Free online tools that run entirely in your browser — no sign-up, no uploads, your files never leave your device.</p>
+    <div class="footer-links" style="display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:18px 28px;margin-bottom:14px;">
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Service</a>
+      <a href="/cookies/">Cookie Policy</a>
+      <a href="/disclaimer/">Disclaimer</a>
+    </div>
+    <nav class="footer-content footer-map" aria-label="Browse tools by category"><div class="footer-col"><h4>Top PDF Tools</h4><div class="footer-links-list"><a href="/merge-pdf/">Merge PDF</a><a href="/split-pdf/">Split PDF</a><a href="/compress-pdf/">Compress PDF</a><a href="/pdf-to-image/">PDF to Image</a><a href="/jpg-to-pdf/">JPG to PDF</a><a href="/pdf-to-text/">PDF to Text</a></div></div><div class="footer-col"><h4>Popular Image Tools</h4><div class="footer-links-list"><a href="/compress-image/">Image Compressor</a><a href="/resize-image/">Image Resizer</a><a href="/crop-image/">Crop Image</a><a href="/convert-to-webp/">Convert to WebP</a><a href="/png-to-jpg/">PNG to JPG</a><a href="/image-base64/">Image to Base64</a></div></div><div class="footer-col"><h4>Developer Essentials</h4><div class="footer-links-list"><a href="/json-formatter/">JSON Formatter</a><a href="/base64-tool/">Base64 Tool</a><a href="/qr-code-generator/">QR Code Generator</a><a href="/regex-tester/">Regex Tester &amp; Debugger</a><a href="/password-generator/">Password Generator</a><a href="/word-counter/">Word Counter</a></div></div><div class="footer-col"><h4>Popular Calculators</h4><div class="footer-links-list"><a href="/percentage-calculator/">Percentage Calculator</a><a href="/age-calculator/">Age Calculator</a><a href="/bmi-calculator/">BMI Calculator</a><a href="/loan-calculator/">Loan Calculator</a><a href="/scientific-calculator/">Scientific Calculator</a><a href="/tax-calculator/">Sales Tax &amp; VAT Calculator</a></div></div></nav>
+    <p style="text-align:center;margin:0 0 14px;"><a href="/sitemap/">Browse all 175 free tools &rarr;</a></p>
+    <div class="footer-bottom" style="text-align:center;">
+      <p>&copy; 2026 Toolswick. All rights reserved. 100% Free &amp; Private Client-Side Tools.</p>
+    </div>
+  </div>
+  </footer>
+</div><!-- /.page -->
+</div><!-- /.shell -->
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="/js/tools-index.v4.js?v=4.3" defer></script><script src="/js/common.v2.js?v=4.7" defer></script><script src="/js/image-base64.v2.js?v=4.3" defer></script>
+
+</body></html>
+

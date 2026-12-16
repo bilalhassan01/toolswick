@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign PDF Online Free (Zero Uploads) | Toolswick</title>
+<meta name="description" content="Sign PDF documents online for free. Draw, type, or upload electronic signature with zero file uploads. 100% private in-browser digital signing.">
+<link rel="canonical" href="https://toolswick.com/sign-pdf/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolswick">
+<meta property="og:title" content="Sign PDF Online Free (Zero Uploads) | Toolswick">
+<meta property="og:description" content="Sign PDF documents online for free. Draw, type, or upload electronic signature with zero file uploads. 100% private in-browser digital signing.">
+<meta property="og:url" content="https://toolswick.com/sign-pdf/">
+<meta property="og:image" content="https://toolswick.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sign PDF Online Free (Zero Uploads) | Toolswick">
+<meta name="twitter:description" content="Sign PDF documents online for free. Draw, type, or upload electronic signature with zero file uploads. 100% private in-browser digital signing.">
+<meta name="twitter:image" content="https://toolswick.com/og-image.png">
+<meta name="theme-color" content="#111827">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>
+(function(){
+  try {
+    var t = localStorage.getItem('toolswick_theme');
+    document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+  } catch(e){ document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+
+<link rel="stylesheet" href="/css/site.v2.css?v=4.7">
+
+
+
+<style>
+.sig-tabs{display:flex;gap:8px;margin-bottom:16px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.sig-tab{padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--surface-raised);cursor:pointer;font-weight:600;font-size:14px;color:var(--ink);transition:all .2s ease}
+.sig-tab.active{background:#d946ef;color:#ffffff;border-color:#d946ef}
+.sig-canvas-wrap{border:2px dashed var(--line-strong);border-radius:12px;background:#ffffff;display:inline-block;cursor:crosshair;box-shadow:inset 0 1px 3px rgba(0,0,0,0.05)}
+.sig-tools-row{display:flex;align-items:center;gap:12px;margin-top:10px;flex-wrap:wrap}
+.sig-color-btn{width:28px;height:28px;border-radius:50%;border:2px solid transparent;cursor:pointer;transition:transform .15s ease}
+.sig-color-btn.active{border-color:var(--ink);transform:scale(1.15)}
+.pdf-viewer-wrap{position:relative;margin:20px auto;display:flex;justify-content:center;background:var(--surface-raised);padding:20px;border-radius:14px;border:1px solid var(--line);overflow:auto}
+.page-canvas-wrapper{position:relative;box-shadow:0 6px 20px rgba(0,0,0,0.15);background:#ffffff}
+.sig-overlay{position:absolute;cursor:move;border:2px dashed #d946ef;background:rgba(217,70,239,0.08);user-select:none;display:none}
+.sig-overlay img{width:100%;height:100%;pointer-events:none}
+.sig-resize-handle{position:absolute;right:-7px;bottom:-7px;width:14px;height:14px;border-radius:50%;background:#d946ef;cursor:nwse-resize;border:2px solid #ffffff}
+.page-nav-bar{display:flex;align-items:center;justify-content:center;gap:12px;margin:16px 0}
+.page-nav-bar input{width:54px;text-align:center;padding:6px;border-radius:6px;border:1px solid var(--line);font-weight:600}
+</style>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Sign PDF", "url": "https://toolswick.com/sign-pdf/", "description": "Sign PDF documents online for free. Draw, type, or upload your electronic signature, position it on any page, and download the signed PDF.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Toolswick", "url": "https://toolswick.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is my signature or document uploaded to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No, never. Toolswick signs documents 100% client-side in your browser memory using pdf-lib. No bytes leave your device."}}, {"@type": "Question", "name": "Are electronic signatures created here legally binding?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, in most jurisdictions (including the US ESIGN Act and EU eIDAS regulations), standard electronic signatures are valid for agreements, contracts, and business forms."}}, {"@type": "Question", "name": "Can I sign on mobile devices or tablets?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The signature pad supports smooth finger touch and stylus drawing on iOS, Android, tablets, and desktop computers."}}, {"@type": "Question", "name": "Can I place signatures on multiple pages?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can navigate between pages, add multiple signature instances, and resize or reposition each one freely."}}, {"@type": "Question", "name": "Is there a file size limit or watermarking?", "acceptedAnswer": {"@type": "Answer", "text": "There are zero watermarks, zero hidden fees, and no file limits other than your local device memory capacity."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolswick.com/"}, {"@type": "ListItem", "position": 2, "name": "PDF Tools", "item": "https://toolswick.com/pdf-tools/"}, {"@type": "ListItem", "position": 3, "name": "Sign PDF", "item": "https://toolswick.com/sign-pdf/"}]}</script>
+</head>
+<body data-cat="pdf-tools">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="shell">
+<div class="sb-backdrop" id="sbBackdrop"></div>
+<nav class="sb" aria-label="Main" id="sidebar">
+  <a class="brand" href="/" aria-label="Toolswick Desk Home">
+    <div class="brand-ic">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+      </svg>
+    </div>
+    <div class="brand-title">
+      <b>Toolswick</b>
+      <span>Utility Desk &middot; 175 Tools</span>
+    </div>
+  </a>
+
+  <div class="nh">Main</div>
+  <a class="nv" href="/" data-navcat="home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 11h7v9h-7zM4 14h7v6H4z"/></svg>
+    <span class="lab">All Tools</span>
+    <span class="bd">175</span>
+  </a>
+  <a class="nv" href="/sitemap/" data-navcat="sitemap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+    <span class="lab">Directory</span>
+  </a>
+
+  <div class="nh">Files &amp; Media</div>
+  <a class="nv" href="/pdf-tools/" data-navcat="pdf-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+    <span class="lab">PDF Tools</span>
+    <span class="bd">23</span>
+  </a>
+  <a class="nv" href="/image-tools/" data-navcat="image-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="lab">Image Tools</span>
+    <span class="bd">26</span>
+  </a>
+  <a class="nv" href="/audio-tools/" data-navcat="audio-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <span class="lab">Audio Tools</span>
+    <span class="bd">4</span>
+  </a>
+
+  <div class="nh">Data &amp; Math</div>
+  <a class="nv" href="/developer-data/" data-navcat="developer-data">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+    <span class="lab">Developer &amp; Data</span>
+    <span class="bd">50</span>
+  </a>
+  <a class="nv" href="/text-writing/" data-navcat="text-writing">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>
+    <span class="lab">Text &amp; Writing</span>
+    <span class="bd">14</span>
+  </a>
+  <a class="nv" href="/calculators/" data-navcat="calculators">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8" y2="11.01"/><line x1="12" y1="11" x2="12" y2="11.01"/><line x1="16" y1="11" x2="16" y2="11.01"/><line x1="8" y1="15" x2="8" y2="15.01"/><line x1="12" y1="15" x2="12" y2="15.01"/><line x1="16" y1="15" x2="16" y2="19"/></svg>
+    <span class="lab">Calculators</span>
+    <span class="bd">46</span>
+  </a>
+
+  <div class="nh">Utilities</div>
+  <a class="nv" href="/time-date/" data-navcat="time-date">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+    <span class="lab">Time &amp; Date</span>
+    <span class="bd">4</span>
+  </a>
+  <a class="nv" href="/productivity/" data-navcat="productivity">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    <span class="lab">Productivity</span>
+    <span class="bd">8</span>
+  </a>
+
+  <div class="sb-foot">
+    <div style="color:#ffffff;font-weight:600">100% Client-Side</div>
+    <div style="color:#7d879c;margin-top:2px">Browser Sandbox &middot; 0 Uploads</div>
+    <div class="sb-foot-links">
+      <a href="/privacy/">Privacy</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </div>
+  </div>
+</nav>
+<div class="page">
+<div class="top" id="topbar">
+  <button type="button" class="mobile-sb-btn" id="mobileSbBtn" aria-label="Open navigation menu">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <div class="find-wrap">
+    <svg class="find-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+    <input id="globalToolFinder" class="f" type="search" placeholder="Find a tool: compress pdf, image, json, loan..." autocomplete="off" aria-label="Find any tool">
+    <span class="find-kbd">/</span>
+    <div class="find-pop" id="globalFindPop" role="listbox" aria-label="Matching tools"></div>
+  </div>
+  <div class="top-spacer"></div>
+  <span class="top-status-pill"><span class="top-status-dot"></span>0 Uploads &middot; Private</span>
+  <span class="sub">View</span>
+  <div class="seg" role="group" aria-label="Theme mode">
+    <button type="button" class="on" data-theme-pick="light">Desk</button>
+    <button type="button" data-theme-pick="dark">Dark</button>
+  </div>
+</div>
+
+
+<main id="main">
+  <div class="desk-header">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span>&rsaquo;</span>
+    <a href="/pdf-tools/">PDF Tools</a> <span>&rsaquo;</span>
+    <span>Sign PDF</span>
+  </nav>
+  <div class="desk-title-row">
+    <div class="tool-header-title-row">
+      <div class="tool-header-icon-box icon-tile-magenta" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 19.5v.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8.5L20 7.5V14"/><path d="M13 18l4-4 3 3-4 4h-3v-3z"/></svg>
+      </div>
+      <div>
+        <h1>Sign PDF Documents Online (Free, Fast & 100% Private)</h1>
+        <p class="lead">Add your electronic signature to any PDF document online. Draw, type, or upload your signature, place it on any page, and save instantly.</p>
+      </div>
+    </div>
+    <div class="desk-stepper" aria-label="Workflow steps"><div class="desk-step is-active"><i>1</i>Upload File</div><div class="desk-step"><i>2</i>Configure</div><div class="desk-step"><i>3</i>Export Result</div></div>
+  </div>
+</div>
+
+  <section class="tool-section" aria-label="Sign PDF Workspace">
+    <div class="tool-workspace">
+      <!-- File Drop Area -->
+      <label class="drop" id="dropZone" style="cursor:pointer">
+        <input type="file" id="fileInput" accept="application/pdf,.pdf" style="display:none">
+        <div class="drop-icon-box icon-tile-magenta" aria-hidden="true" style="margin:0 auto 14px;">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 18l4-4 2 2-4 4h-2v-2z"/></svg>
+        </div>
+        <strong>Drop your PDF here or click to browse</strong>
+        <p class="drop-sub" style="margin-top:6px;color:var(--muted);font-size:13px">100% Private Client-Side Processing · Zero Server Uploads · No Sign-up Needed</p>
+      </label>
+
+      <!-- Main Workspace -->
+      <div id="toolWorkspace" style="display:none;margin-top:24px;">
+        <div class="panel" style="margin-bottom:20px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:16px;">
+            <div style="font-weight:700;font-size:16px;" id="fileInfoBar">Document.pdf</div>
+            <button type="button" class="btn primary" id="btnDownloadSigned" style="background:#d946ef;border-color:#d946ef;color:#fff;">
+              Download Signed PDF
+            </button>
+          </div>
+
+          <!-- Signature Creator Tabs -->
+          <h3 style="margin:16px 0 10px;font-size:15px;">1. Create Your Signature</h3>
+          <div class="sig-tabs">
+            <button type="button" class="sig-tab active" id="tabDraw">Draw Signature</button>
+            <button type="button" class="sig-tab" id="tabType">Type Signature</button>
+            <button type="button" class="sig-tab" id="tabUpload">Upload Image</button>
+          </div>
+
+          <!-- Draw View -->
+          <div id="viewDraw">
+            <div class="sig-canvas-wrap">
+              <canvas id="sigDrawCanvas" width="560" height="160" style="width:100%;max-width:560px;height:160px;display:block;"></canvas>
+            </div>
+            <div class="sig-tools-row">
+              <span>Color:</span>
+              <button type="button" class="sig-color-btn active" data-color="#000000" style="background:#000000;" title="Black"></button>
+              <button type="button" class="sig-color-btn" data-color="#2563eb" style="background:#2563eb;" title="Blue"></button>
+              <button type="button" class="sig-color-btn" data-color="#dc2626" style="background:#dc2626;" title="Red"></button>
+              <button type="button" class="btn ghost" id="btnClearSig" style="margin-left:auto;">Clear Pad</button>
+            </div>
+          </div>
+
+          <!-- Type View -->
+          <div id="viewType" style="display:none;">
+            <div style="display:grid;grid-template-columns:1fr 180px;gap:12px;margin-bottom:12px;">
+              <input type="text" id="typeSigInput" class="f" placeholder="Type your full name..." style="padding:10px 14px!important;height:44px!important;">
+              <select id="typeFontSelect" style="padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--surface);">
+                <option value="Brush Script MT">Cursive Script</option>
+                <option value="Segoe Script">Elegant Script</option>
+                <option value="Lucida Handwriting">Handwriting</option>
+                <option value="cursive">Classic Cursive</option>
+              </select>
+            </div>
+            <div style="border:1px solid var(--line);border-radius:8px;padding:16px;background:#ffffff;text-align:center;min-height:80px;">
+              <img id="typePreviewImg" style="display:none;max-height:80px;margin:0 auto;" alt="Signature Preview">
+            </div>
+          </div>
+
+          <!-- Upload View -->
+          <div id="viewUpload" style="display:none;">
+            <input type="file" id="uploadSigFile" accept="image/png,image/jpeg,image/webp">
+            <div style="margin-top:12px;text-align:center;">
+              <img id="uploadPreviewImg" style="display:none;max-height:100px;margin:0 auto;border:1px dashed var(--line);border-radius:8px;padding:8px;" alt="Uploaded Signature">
+            </div>
+          </div>
+
+          <!-- Placement Action -->
+          <div style="margin-top:16px;display:flex;gap:10px;align-items:center;">
+            <button type="button" class="btn primary" id="btnPlaceSignature" style="background:var(--pri);border-color:var(--pri);color:#fff;">
+              Place Signature on Page
+            </button>
+            <button type="button" class="btn danger" id="btnRemoveSignature">
+              Remove from Page
+            </button>
+            <span style="font-size:13px;color:var(--muted);margin-left:8px;">(Tip: Drag the signature overlay to position it, or drag the handle to resize)</span>
+          </div>
+
+          <!-- Page Navigation -->
+          <div class="page-nav-bar">
+            <button type="button" class="btn ghost" id="prevPageBtn">&larr; Previous Page</button>
+            <span>Page <input type="number" id="pageInput" min="1" value="1"> of <strong id="totalPagesLabel">1</strong></span>
+            <button type="button" class="btn ghost" id="nextPageBtn">Next Page &rarr;</button>
+          </div>
+
+          <!-- Visual PDF Preview -->
+          <div class="pdf-viewer-wrap" id="pdfPageContainer">
+            <div class="page-canvas-wrapper" id="pageCanvasWrapper">
+              <canvas id="pdfPageCanvas"></canvas>
+              <!-- Signature Drag Overlay -->
+              <div class="sig-overlay" id="signatureOverlay">
+                <img id="sigOverlayImg" src="" alt="Placed Signature">
+                <div class="sig-resize-handle" id="sigResizeHandle" title="Drag to resize"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="prose">
+<div class="tk-seo-lead"><strong>Overview:</strong> Sign PDF documents online for free. Draw, type, or upload electronic signature with zero file uploads. 100% private in-browser digital signing. Part of the browser-based <a href="/pdf-tools/">PDF Tools</a> collection.</div>
+
+    <h2>How to Sign a PDF Document Online</h2>
+    <ol>
+      <li><strong>Select your PDF</strong>: Drag and drop your document into the box above.</li>
+      <li><strong>Create your signature</strong>: Draw your electronic signature with your mouse or stylus, type your name in cursive, or upload an image.</li>
+      <li><strong>Place &amp; size</strong>: Click "Place Signature", then drag it to your signature line and drag the corner handle to resize.</li>
+      <li><strong>Download</strong>: Click "Download Signed PDF" to save the legally valid signed document straight to your computer.</li>
+    </ol>
+<div><h2>Supported signature methods and layout controls</h2><p>You can generate a signature by drawing directly on an HTML5 stroke canvas, typing text rendered onto clean vector typography, or importing a transparent PNG scan. Each signature layer tracks independent coordinates and proportional scale handles across every page in the PDF so multi-page contracts, rental leases, and NDA packets stay aligned when printed or opened in desktop readers.</p><h2>Export compatibility and legal formatting</h2><p>After placement, <code>pdf-lib</code> embeds the alpha-composited signature artwork directly into each targeted page content stream rather than attaching loose form annotations that older viewers strip out. Documents export without watermarks, page caps, or compression damage to existing searchable text.</p></div>
+<div>
+      <h2>Sign PDF walkthrough</h2>
+      <ol><li><strong>Upload PDF Document:</strong> Select or drop your PDF contract, form, or document into the in-browser canvas.</li><li><strong>Create Your Signature:</strong> Draw with mouse/touchpad, type using elegant cursive fonts, or upload your signature image.</li><li><strong>Position & Download:</strong> Drag and resize your signature onto any page, then click 'Download Signed PDF' instantly.</li></ol>
+    </div>
+    <div>
+      <h2>Under the hood of Sign PDF</h2>
+      <p>Client-side vector embedding using pdf-lib. Supports drawing canvas coordinates, custom cursive typography rendering, and alpha-transparent PNG embedding directly into PDF graphics streams.</p>
+      <p>Processing completes inside the local browser runtime so original and exported PDFs never leave your device.</p>
+    </div>
+    <div>
+      <h2>Private local operation</h2>
+      <p>Contracts, lease agreements, NDA forms, and tax declarations contain highly sensitive personal and financial information. Conventional online signers upload your files and signature images to remote third-party databases. Toolswick guarantees absolute confidentiality by performing 100% of the cryptographic embedding in your local browser sandbox.</p>
+    </div>
+    <div>
+      <h2>Example tasks</h2>
+      <p>Signing employment contracts, freelance invoices, real estate leases, NDA agreements, parental consent forms, and official tax submissions.</p>
+    </div>
+    <div>
+      <h2>Helpful notes and FAQs</h2>
+      <details><summary>Is my signature or document uploaded to a server?</summary><p>No, never. Toolswick signs documents 100% client-side in your browser memory using pdf-lib. No bytes leave your device.</p></details><details><summary>Are electronic signatures created here legally binding?</summary><p>Yes, in most jurisdictions (including the US ESIGN Act and EU eIDAS regulations), standard electronic signatures are valid for agreements, contracts, and business forms.</p></details><details><summary>Can I sign on mobile devices or tablets?</summary><p>Yes. The signature pad supports smooth finger touch and stylus drawing on iOS, Android, tablets, and desktop computers.</p></details><details><summary>Can I place signatures on multiple pages?</summary><p>Yes. You can navigate between pages, add multiple signature instances, and resize or reposition each one freely.</p></details><details><summary>Is there a file size limit or watermarking?</summary><p>There are zero watermarks, zero hidden fees, and no file limits other than your local device memory capacity.</p></details>
+    </div>
+  
+<aside class="tk-seo-callout"><strong>Helpful next steps:</strong> Switch directly to <a href="/protect-pdf/">Protect PDF</a>, <a href="/unlock-pdf/">Unlock PDF</a>, and <a href="/flatten-pdf/">Flatten PDF directly</a>.</aside>
+</section>
+
+
+<section class="tool-chain-section" aria-label="Next steps">
+  <h2>Related next tools</h2>
+  <p>Pair Sign PDF with another local utility:</p>
+  <nav class="tool-chain"><a href="/protect-pdf/">Protect PDF</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/unlock-pdf/">Unlock PDF</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/duplicate-pdf-pages/">Duplicate PDF Pages</a></nav>
+</section>
+
+<section class="tool-category-section">
+
+    <h2>Explore PDF Tools</h2>
+
+    <div class="cards"><a class="card cat-pdf" href="/merge-pdf/" data-category="pdf-tools">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-pdf" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z" fill="currentColor" fill-opacity="0.18"/><polyline points="14 3 14 8 19 8"/><circle cx="12" cy="15" r="4" fill="currentColor" fill-opacity="0.25"/><path d="M12 13v4m-2-2h4" stroke-width="2.2"/></svg>
+
+    </div>
+
+    <span class="card-badge">PDF</span>
+
+  </div>
+
+  <strong>Merge PDF</strong>
+
+  <span>Combine multiple PDF documents into a single organized file.</span>
+
+</a><a class="card cat-pdf" href="/split-pdf/" data-category="pdf-tools">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-pdf" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="currentColor" fill-opacity="0.18"/><polyline points="14 2 14 8 20 8"/><circle cx="9" cy="14" r="2" fill="currentColor"/><circle cx="9" cy="18" r="2" fill="currentColor"/><path d="M16 12L11 15m5 5l-5-3" stroke-width="2"/></svg>
+
+    </div>
+
+    <span class="card-badge">PDF</span>
+
+  </div>
+
+  <strong>Split PDF</strong>
+
+  <span>Extract specific page ranges or split every page into separate PDFs.</span>
+
+</a><a class="card cat-pdf" href="/pdf-to-image/" data-category="pdf-tools">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-pdf" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="currentColor" fill-opacity="0.18"/><polyline points="14 2 14 8 20 8"/><circle cx="9" cy="14" r="1.5" fill="currentColor"/><polyline points="16 17 13 13 8 18" stroke-width="1.8"/></svg>
+
+    </div>
+
+    <span class="card-badge new">New</span>
+
+  </div>
+
+  <strong>PDF to Image</strong>
+
+  <span>Convert every page of your PDF into high-resolution JPG or PNG images directly in your browser.</span>
+
+</a><a class="card cat-pdf" href="/delete-pdf-pages/" data-category="pdf-tools">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-pdf" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="currentColor" fill-opacity="0.18"/><polyline points="14 2 14 8 20 8"/><circle cx="12" cy="15" r="4.5" fill="currentColor" fill-opacity="0.25"/><line x1="9.5" y1="15" x2="14.5" y2="15" stroke-width="2.5"/></svg>
+
+    </div>
+
+    <span class="card-badge new">New</span>
+
+  </div>
+
+  <strong>Delete PDF Pages</strong>
+
+  <span>Remove unwanted pages from any PDF document visually.</span>
+
+</a></div>
+
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner"><div class="footer-brand" style="display:flex;justify-content:center;align-items:center;margin-bottom:8px;">
+      <a class="logo" href="/" aria-label="Toolswick Homepage">
+        <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#2f5bff"/>
+          <rect x="7" y="7" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="17" y="7" width="8" height="8" rx="2" fill="#b7c4ff"/>
+          <rect x="17" y="17" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="7" y="17" width="8" height="8" rx="2" fill="#b7c4ff"/>
+        </svg>
+        <span class="logo-text">Toolswick<b>.</b></span>
+      </a>
+    </div>
+    <p class="footer-tagline" style="text-align:center;color:var(--muted);margin:0 0 14px;">Free online tools that run entirely in your browser — no sign-up, no uploads, your files never leave your device.</p>
+    <div class="footer-links" style="display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:18px 28px;margin-bottom:14px;">
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Service</a>
+      <a href="/cookies/">Cookie Policy</a>
+      <a href="/disclaimer/">Disclaimer</a>
+    </div>
+    <nav class="footer-content footer-map" aria-label="Browse tools by category"><div class="footer-col"><h4>Top PDF Tools</h4><div class="footer-links-list"><a href="/merge-pdf/">Merge PDF</a><a href="/split-pdf/">Split PDF</a><a href="/compress-pdf/">Compress PDF</a><a href="/pdf-to-image/">PDF to Image</a><a href="/jpg-to-pdf/">JPG to PDF</a><a href="/pdf-to-text/">PDF to Text</a></div></div><div class="footer-col"><h4>Popular Image Tools</h4><div class="footer-links-list"><a href="/compress-image/">Image Compressor</a><a href="/resize-image/">Image Resizer</a><a href="/crop-image/">Crop Image</a><a href="/convert-to-webp/">Convert to WebP</a><a href="/png-to-jpg/">PNG to JPG</a><a href="/image-base64/">Image to Base64</a></div></div><div class="footer-col"><h4>Developer Essentials</h4><div class="footer-links-list"><a href="/json-formatter/">JSON Formatter</a><a href="/base64-tool/">Base64 Tool</a><a href="/qr-code-generator/">QR Code Generator</a><a href="/regex-tester/">Regex Tester &amp; Debugger</a><a href="/password-generator/">Password Generator</a><a href="/word-counter/">Word Counter</a></div></div><div class="footer-col"><h4>Popular Calculators</h4><div class="footer-links-list"><a href="/percentage-calculator/">Percentage Calculator</a><a href="/age-calculator/">Age Calculator</a><a href="/bmi-calculator/">BMI Calculator</a><a href="/loan-calculator/">Loan Calculator</a><a href="/scientific-calculator/">Scientific Calculator</a><a href="/tax-calculator/">Sales Tax &amp; VAT Calculator</a></div></div></nav>
+    <p style="text-align:center;margin:0 0 14px;"><a href="/sitemap/">Browse all 175 free tools &rarr;</a></p>
+    <div class="footer-bottom" style="text-align:center;">
+      <p>&copy; 2026 Toolswick. All rights reserved. 100% Free &amp; Private Client-Side Tools.</p>
+    </div>
+  </div>
+  </footer>
+</div><!-- /.page -->
+</div><!-- /.shell -->
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="/js/tools-index.v4.js?v=4.3" defer></script><script src="/js/common.v2.js?v=4.7" defer></script>
+<script src="/vendor/pdf.min.js" defer></script>
+<script src="/vendor/pdf-lib.min.js" defer></script>
+<script src="/js/pdf-sign.v2.js?v=4.3" defer></script>
+</body>
+</html>

@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regex Tester &amp; Live Match Debugger | Toolswick</title>
+<meta name="description" content="Use Regex Tester online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<link rel="canonical" href="https://toolswick.com/regex-tester/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolswick">
+<meta property="og:title" content="Regex Tester &amp; Live Match Debugger | Toolswick">
+<meta property="og:description" content="Use Regex Tester online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<meta property="og:url" content="https://toolswick.com/regex-tester/">
+<meta property="og:image" content="https://toolswick.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Regex Tester &amp; Live Match Debugger | Toolswick">
+<meta name="twitter:description" content="Use Regex Tester online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<meta name="twitter:image" content="https://toolswick.com/og-image.png">
+<meta name="theme-color" content="#111827">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>
+(function(){
+  try {
+    var t = localStorage.getItem('toolswick_theme');
+    document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+  } catch(e){ document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+
+
+
+<link rel="stylesheet" href="/css/site.v2.css?v=4.7">
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Regular Expression Tester &amp; Debugger", "url": "https://toolswick.com/regex-tester/", "description": "Test and debug JavaScript regular expressions online with live match highlighting, capture group extraction, and index tracking.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Toolswick", "url": "https://toolswick.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which regex flavor is used by this tester?", "acceptedAnswer": {"@type": "Answer", "text": "It runs natively on the browser's ECMAScript (JavaScript) RegExp engine, supporting standard lookaheads, lookbehinds, and capture groups."}}, {"@type": "Question", "name": "What does the 's' (dotAll) flag do?", "acceptedAnswer": {"@type": "Answer", "text": "The 's' flag allows the dot (.) character to match newline characters (\\n), enabling multiline pattern matching across line breaks."}}, {"@type": "Question", "name": "Can I test capture groups?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, all parenthesized capture groups are extracted and displayed with their respective group numbers and index ranges."}}, {"@type": "Question", "name": "Which regex flavor does this tester use?", "acceptedAnswer": {"@type": "Answer", "text": "It runs natively on the browser's ECMAScript (JavaScript) RegExp engine, supporting standard lookaheads, lookbehinds, and capture groups — the same engine your JavaScript code uses."}}, {"@type": "Question", "name": "What does the dotAll (s) flag do?", "acceptedAnswer": {"@type": "Answer", "text": "Normally the dot matches any character except a newline. The s flag lets the dot match newline characters too, so a pattern can match across multiple lines."}}, {"@type": "Question", "name": "Why does my pattern match too much?", "acceptedAnswer": {"@type": "Answer", "text": "Usually a greedy quantifier is the cause — a pattern like .* grabs as much as it can. Make it lazy (.*?) or narrow the pattern to exactly what you want, and watch the highlighting update."}}, {"@type": "Question", "name": "Is my test data sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Regex evaluation occurs locally in your browser sandbox. Sensitive log files and user data are never sent to external servers."}}, {"@type": "Question", "name": "Can I test a pattern against several lines of text?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Paste multi-line text into the test area and use the multiline flag (m) so start and end anchors work on each line. Matches highlight across the whole text in real time."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolswick.com/"}, {"@type": "ListItem", "position": 2, "name": "Developer & Data", "item": "https://toolswick.com/developer-data/"}, {"@type": "ListItem", "position": 3, "name": "Regular Expression Tester & Debugger", "item": "https://toolswick.com/regex-tester/"}]}</script>
+
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4MNTMKV6S9");window.addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-4MNTMKV6S9";document.head.appendChild(s);});</script>
+</head><body data-cat="developer-data">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="shell">
+<div class="sb-backdrop" id="sbBackdrop"></div>
+<nav class="sb" aria-label="Main" id="sidebar">
+  <a class="brand" href="/" aria-label="Toolswick Desk Home">
+    <div class="brand-ic">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+      </svg>
+    </div>
+    <div class="brand-title">
+      <b>Toolswick</b>
+      <span>Utility Desk &middot; 175 Tools</span>
+    </div>
+  </a>
+
+  <div class="nh">Main</div>
+  <a class="nv" href="/" data-navcat="home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 11h7v9h-7zM4 14h7v6H4z"/></svg>
+    <span class="lab">All Tools</span>
+    <span class="bd">175</span>
+  </a>
+  <a class="nv" href="/sitemap/" data-navcat="sitemap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+    <span class="lab">Directory</span>
+  </a>
+
+  <div class="nh">Files &amp; Media</div>
+  <a class="nv" href="/pdf-tools/" data-navcat="pdf-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+    <span class="lab">PDF Tools</span>
+    <span class="bd">23</span>
+  </a>
+  <a class="nv" href="/image-tools/" data-navcat="image-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="lab">Image Tools</span>
+    <span class="bd">26</span>
+  </a>
+  <a class="nv" href="/audio-tools/" data-navcat="audio-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <span class="lab">Audio Tools</span>
+    <span class="bd">4</span>
+  </a>
+
+  <div class="nh">Data &amp; Math</div>
+  <a class="nv" href="/developer-data/" data-navcat="developer-data">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+    <span class="lab">Developer &amp; Data</span>
+    <span class="bd">50</span>
+  </a>
+  <a class="nv" href="/text-writing/" data-navcat="text-writing">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>
+    <span class="lab">Text &amp; Writing</span>
+    <span class="bd">14</span>
+  </a>
+  <a class="nv" href="/calculators/" data-navcat="calculators">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8" y2="11.01"/><line x1="12" y1="11" x2="12" y2="11.01"/><line x1="16" y1="11" x2="16" y2="11.01"/><line x1="8" y1="15" x2="8" y2="15.01"/><line x1="12" y1="15" x2="12" y2="15.01"/><line x1="16" y1="15" x2="16" y2="19"/></svg>
+    <span class="lab">Calculators</span>
+    <span class="bd">46</span>
+  </a>
+
+  <div class="nh">Utilities</div>
+  <a class="nv" href="/time-date/" data-navcat="time-date">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+    <span class="lab">Time &amp; Date</span>
+    <span class="bd">4</span>
+  </a>
+  <a class="nv" href="/productivity/" data-navcat="productivity">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    <span class="lab">Productivity</span>
+    <span class="bd">8</span>
+  </a>
+
+  <div class="sb-foot">
+    <div style="color:#ffffff;font-weight:600">100% Client-Side</div>
+    <div style="color:#7d879c;margin-top:2px">Browser Sandbox &middot; 0 Uploads</div>
+    <div class="sb-foot-links">
+      <a href="/privacy/">Privacy</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </div>
+  </div>
+</nav>
+<div class="page">
+<div class="top" id="topbar">
+  <button type="button" class="mobile-sb-btn" id="mobileSbBtn" aria-label="Open navigation menu">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <div class="find-wrap">
+    <svg class="find-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+    <input id="globalToolFinder" class="f" type="search" placeholder="Find a tool: compress pdf, image, json, loan..." autocomplete="off" aria-label="Find any tool">
+    <span class="find-kbd">/</span>
+    <div class="find-pop" id="globalFindPop" role="listbox" aria-label="Matching tools"></div>
+  </div>
+  <div class="top-spacer"></div>
+  <span class="top-status-pill"><span class="top-status-dot"></span>0 Uploads &middot; Private</span>
+  <span class="sub">View</span>
+  <div class="seg" role="group" aria-label="Theme mode">
+    <button type="button" class="on" data-theme-pick="light">Desk</button>
+    <button type="button" data-theme-pick="dark">Dark</button>
+  </div>
+</div>
+
+
+
+<main id="main">
+
+  <div class="desk-header">
+  <nav class="crumbs" aria-label="Breadcrumb">
+
+    <a href="/">Home</a> <span>&rsaquo;</span>
+
+    <a href="/developer-data/">Developer &amp; Data</a> <span>&rsaquo;</span>
+
+    <span>Regular Expression Tester &amp; Debugger</span>
+
+  </nav>
+  <div class="desk-title-row">
+    <div class="tool-header-title-row">
+
+      <div class="tool-header-icon-box cat-dev" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M7 6v12M17 6v12M12 8v8M9.5 10.5l5 3M9.5 13.5l5-3"/></svg>
+
+      </div>
+
+      <div>
+
+        <h1>Regex Tester Online (Fast Developer Tool)</h1>
+
+        <p class="lead">Test and debug regular expressions in real time with visual match highlighting and capture group inspection.</p>
+
+      </div>
+
+    </div>
+    <div class="desk-stepper" aria-label="Workflow steps"><div class="desk-step is-active"><i>1</i>Input Data</div><div class="desk-step"><i>2</i>Configure</div><div class="desk-step"><i>3</i>View Result</div></div>
+  </div>
+</div>
+
+
+
+  <section class="tool-section" aria-label="Regular Expression Tester &amp; Debugger Workspace">
+
+    
+
+<div class="tool-workspace">
+
+  <div class="card-box" style="margin-bottom:14px">
+
+    <div class="grid2">
+
+      <div class="field">
+
+        <label for="rxPattern">Regular Expression Pattern</label>
+
+        <input type="text" id="rxPattern" placeholder="e.g. ([a-zA-Z0-9._%+-]+)@([a-zA-Z0-9.-]+\.[a-zA-Z]{2,})" value="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}" style="font-family:monospace">
+
+      </div>
+
+      <div class="field">
+
+        <label>RegExp Flags</label>
+
+        <div style="display:flex; gap:16px; align-items:center; margin-top:8px">
+
+          <label class="check" style="margin:0"><input type="checkbox" id="rxFlagG" checked> <code>g</code> (global)</label>
+
+          <label class="check" style="margin:0"><input type="checkbox" id="rxFlagI"> <code>i</code> (ignore case)</label>
+
+          <label class="check" style="margin:0"><input type="checkbox" id="rxFlagM"> <code>m</code> (multiline)</label>
+
+          <label class="check" style="margin:0"><input type="checkbox" id="rxFlagS"> <code>s</code> (dotAll)</label>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <p id="rxErr" class="bad" role="alert" style="margin-top:6px"></p>
+
+  </div>
+
+  <div class="field">
+
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px">
+
+      <label for="rxText" style="margin:0">Test String</label>
+
+      <span id="rxCount" class="hint" style="font-weight:700">0 matches</span>
+
+    </div>
+
+    <textarea id="rxText" placeholder="Enter test string here to match against regex..." style="min-height:140px; font-family:monospace">Contact us at support@toolswick.com or sales@example.org for questions.</textarea>
+
+  </div>
+
+  <div class="field" style="margin-top:14px">
+
+    <label>Live Match Highlighting</label>
+
+    <div id="rxHighlight" style="min-height:80px; padding:12px; background:var(--surface); border:1px solid var(--line); border-radius:8px; font-family:monospace; font-size:14px; line-height:1.6; white-space:pre-wrap; word-break:break-all"></div>
+
+  </div>
+
+  <div class="field" style="margin-top:14px">
+
+    <label>Extracted Match Groups</label>
+
+    <div id="rxMatches" style="max-height:260px; overflow-y:auto"></div>
+
+  </div>
+
+</div>
+
+
+
+  </section>
+
+
+
+  <section class="prose">
+<div class="tk-seo-lead"><strong>Overview:</strong> Use Regex Tester online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required. Explore related utilities inside <a href="/developer-data/">Developer & Data</a>.</div>
+
+
+    <div>
+
+      <h2>Using the Regular Expression Tester &amp; Debugger workspace</h2>
+
+      <ol><li>Enter your regular expression pattern in the pattern input box.</li><li>Toggle regex flags such as global (g), case-insensitive (i), or multiline (m).</li><li>Enter your test string to observe matches highlighting in real time.</li><li>Inspect extracted capture groups and exact match indices below.</li></ol>
+
+    </div>
+
+    <div>
+
+      <h2>Client-side processing notes</h2>
+
+      <p>Regular expressions are indispensable for text validation, scraping, and search, but subtle syntax errors can cause unexpected behavior.</p><p>This tester evaluates patterns against input strings in real time using the browser&#x27;s JavaScript RegExp engine.</p><p>Because regex evaluation occurs locally in your browser sandbox, sensitive log files and user data are never sent to external servers.</p>
+
+    </div><div><h2>Local execution compared with uploads</h2><p>Regular expressions are usually tested against real data: log files, user records, email lists, and configuration text. Pasting that data into an online tester sends it to a server, where it can be logged or stored, a poor idea when the test string contains personal information or internal system output. This tester evaluates patterns entirely inside your browser, using the browser&#x27;s own JavaScript RegExp engine. Your pattern and your test data never leave your device, so a sensitive log file can be debugged safely. There is no account, no upload, and nothing retained when you close the tab.</p></div><div><h2>Workspace behavior notes</h2><p>Testing a pattern here is immediate and visual. First, enter your regular expression in the pattern box. Second, toggle the flags you need: global (g) to find every match instead of just the first, case-insensitive (i) to ignore upper and lower case, multiline (m) so start and end anchors work on each line, and dotAll (s) so a dot matches newlines too. Third, enter your test string in the text area and watch matches highlight in real time as you type, every change to the pattern or the text updates the highlighting instantly. Fourth, inspect the results below: extracted capture groups with their numbers, and the exact index of each match, so you can see precisely what your pattern caught and where. Adjust the pattern and watch the highlights move until it matches exactly what you intend, and nothing else.</p></div><div><h2>Output specifications</h2><p>A regular expression is a pattern that describes text: a few characters can match an email address, a date, a phone number, or a whole log line. The difficulty is that a small mistake, a misplaced bracket, a greedy quantifier, a missing escape, changes what matches, often silently. A live tester removes the guesswork by showing matches as you type, so an error is visible the moment it appears rather than discovered later in production.</p><p>This tester runs on the browser&#x27;s native ECMAScript RegExp engine, the same engine your JavaScript code uses, so what you see here is exactly what your code will do. It supports standard lookaheads and lookbehinds, capture groups, and all the common flags. Capture groups are extracted and displayed with their group numbers and index ranges, which is essential when you are pulling data out of text rather than just checking whether it matches. The dotAll flag deserves a note: normally a dot matches any character except a newline, so a pattern spanning multiple lines fails; the s flag lets the dot match newlines as well. Because evaluation happens locally, even a large log file can be tested without sending it anywhere.Two habits make regex work far less frustrating. The first is to build a pattern incrementally: start with the simplest version that matches one example, check the highlighting, then extend it to the next example, rather than writing a long pattern in one go and debugging it afterwards. The second is to test against the awkward cases, not just the easy ones, the empty string, the longest realistic input, and the input that should not match. The live highlighting makes both habits easy, because every change to the pattern or the test string updates the matches immediately, and the capture-group breakdown shows exactly what each group caught, so a mistake is visible the moment it appears.</p></div><div><h2>Everyday examples</h2><p>Regular expressions are indispensable for text work, and a tester is where patterns get built. A developer writes a pattern to validate an email field and tests it against real addresses, including the tricky ones. A data analyst extracts order numbers or dates from a messy export. A support engineer searches logs for a specific error pattern. A writer cleans up a document by finding every instance of a repeated phrase. A student learns regex by watching highlights move as the pattern changes.</p><p>The tester is also a debugger. When a pattern matches too much, too little, or the wrong thing, the live highlighting and the group breakdown show exactly why, which is far faster than reasoning about it in your head. And because the test data stays on your own machine, none of these jobs require sending internal data to a website.The tester is also a debugger. When a pattern matches too much, too little, or the wrong thing, the live highlighting and the group breakdown show exactly why, which is far faster than reasoning about it in your head. And because the test data stays on your own machine, none of these jobs require sending internal data to a website. Form validation is the most common use: a pattern for an email, a phone number, or a postal code gets tested against real examples until it accepts the valid ones and rejects the rest, before it ever reaches users.</p></div>
+
+    <div>
+
+      <h2>Quick answers and troubleshooting</h2>
+
+      <details><summary>Which regex flavor is used by this tester?</summary><p>It runs natively on the browser&#x27;s ECMAScript (JavaScript) RegExp engine, supporting standard lookaheads, lookbehinds, and capture groups.</p></details><details><summary>What does the &#x27;s&#x27; (dotAll) flag do?</summary><p>The &#x27;s&#x27; flag allows the dot (.) character to match newline characters (\n), enabling multiline pattern matching across line breaks.</p></details><details><summary>Can I test capture groups?</summary><p>Yes, all parenthesized capture groups are extracted and displayed with their respective group numbers and index ranges.</p></details><details><summary>Which regex flavor does this tester use?</summary><p>It runs natively on the browser&#x27;s ECMAScript (JavaScript) RegExp engine, supporting standard lookaheads, lookbehinds, and capture groups, the same engine your JavaScript code uses.</p></details><details><summary>What does the dotAll (s) flag do?</summary><p>Normally the dot matches any character except a newline. The s flag lets the dot match newline characters too, so a pattern can match across multiple lines.</p></details><details><summary>Why does my pattern match too much?</summary><p>Usually a greedy quantifier is the cause, a pattern like .* grabs as much as it can. Make it lazy (.*?) or narrow the pattern to exactly what you want, and watch the highlighting update.</p></details><details><summary>Is my test data sent anywhere?</summary><p>No. Regex evaluation occurs locally in your browser sandbox. Sensitive log files and user data are never sent to external servers.</p></details><details><summary>Can I test a pattern against several lines of text?</summary><p>Yes. Paste multi-line text into the test area and use the multiline flag (m) so start and end anchors work on each line. Matches highlight across the whole text in real time.</p></details>
+
+    </div>
+
+  
+<aside class="tk-seo-callout"><strong>Pair this with:</strong> <a href="/password-generator/">Password Generator directly</a>, <a href="/uuid-generator/">UUID Generator</a>, and <a href="/hash-generator/">SHA-256 Hash Generator</a>.</aside>
+</section>
+
+
+
+<section class="tool-chain-section" aria-label="Next steps">
+  <h2>Continue your workflow</h2>
+  <p>Pair Regex Tester &amp; Debugger with another local utility:</p>
+  <nav class="tool-chain"><a href="/find-replace/">Find and Replace</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/extract-emails/">Extract Emails &amp; Links</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/text-tools/">Text Tools</a></nav>
+</section>
+
+  <section class="tool-category-section">
+
+    <h2>More Developer & Data</h2>
+
+    <div class="cards"><a class="card cat-dev" href="/find-replace/" data-category="text-&-writing">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="6" fill="currentColor" fill-opacity="0.18"/><path d="M14.5 14.5L20 20M7 9h6l-2-2m2 2l-2 2M13 11H7l2 2m-2-2l2-2"/></svg>
+
+    </div>
+
+    <span class="card-badge">Text</span>
+
+  </div>
+
+  <strong>Find and Replace</strong>
+
+  <span>Search and replace text or regex patterns with match counters.</span>
+
+</a><a class="card cat-dev" href="/extract-emails/" data-category="text-&-writing">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l7.89 5.26a2 2 0 0 0 2.22 0L21 8M5 19h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2z"/></svg>
+
+    </div>
+
+    <span class="card-badge">Text</span>
+
+  </div>
+
+  <strong>Extract Emails &amp; Links</strong>
+
+  <span>Extract email addresses and URLs from raw text or logs instantly.</span>
+
+</a><a class="card cat-dev" href="/text-tools/" data-category="text-&-writing">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M7 8h10M7 12h7M7 16h4"/></svg>
+
+    </div>
+
+    <span class="card-badge">Text</span>
+
+  </div>
+
+  <strong>Text Tools</strong>
+
+  <span>All-in-one text utility to remove duplicates, sort lines, trim spaces, and clean formatting.</span>
+
+</a><a class="card cat-dev" href="/sql-formatter/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3" fill="currentColor" fill-opacity="0.18"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/><path d="M12 15l2 2 4-4"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>SQL Formatter</strong>
+
+  <span>Beautify, indent, and format SQL queries with standard keyword capitalization.</span>
+
+</a></div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner"><div class="footer-brand" style="display:flex;justify-content:center;align-items:center;margin-bottom:8px;">
+      <a class="logo" href="/" aria-label="Toolswick Homepage">
+        <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#2f5bff"/>
+          <rect x="7" y="7" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="17" y="7" width="8" height="8" rx="2" fill="#b7c4ff"/>
+          <rect x="17" y="17" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="7" y="17" width="8" height="8" rx="2" fill="#b7c4ff"/>
+        </svg>
+        <span class="logo-text">Toolswick<b>.</b></span>
+      </a>
+    </div>
+    <p class="footer-tagline" style="text-align:center;color:var(--muted);margin:0 0 14px;">Free online tools that run entirely in your browser — no sign-up, no uploads, your files never leave your device.</p>
+    <div class="footer-links" style="display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:18px 28px;margin-bottom:14px;">
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Service</a>
+      <a href="/cookies/">Cookie Policy</a>
+      <a href="/disclaimer/">Disclaimer</a>
+    </div>
+    <nav class="footer-content footer-map" aria-label="Browse tools by category"><div class="footer-col"><h4>Top PDF Tools</h4><div class="footer-links-list"><a href="/merge-pdf/">Merge PDF</a><a href="/split-pdf/">Split PDF</a><a href="/compress-pdf/">Compress PDF</a><a href="/pdf-to-image/">PDF to Image</a><a href="/jpg-to-pdf/">JPG to PDF</a><a href="/pdf-to-text/">PDF to Text</a></div></div><div class="footer-col"><h4>Popular Image Tools</h4><div class="footer-links-list"><a href="/compress-image/">Image Compressor</a><a href="/resize-image/">Image Resizer</a><a href="/crop-image/">Crop Image</a><a href="/convert-to-webp/">Convert to WebP</a><a href="/png-to-jpg/">PNG to JPG</a><a href="/image-base64/">Image to Base64</a></div></div><div class="footer-col"><h4>Developer Essentials</h4><div class="footer-links-list"><a href="/json-formatter/">JSON Formatter</a><a href="/base64-tool/">Base64 Tool</a><a href="/qr-code-generator/">QR Code Generator</a><a href="/regex-tester/">Regex Tester &amp; Debugger</a><a href="/password-generator/">Password Generator</a><a href="/word-counter/">Word Counter</a></div></div><div class="footer-col"><h4>Popular Calculators</h4><div class="footer-links-list"><a href="/percentage-calculator/">Percentage Calculator</a><a href="/age-calculator/">Age Calculator</a><a href="/bmi-calculator/">BMI Calculator</a><a href="/loan-calculator/">Loan Calculator</a><a href="/scientific-calculator/">Scientific Calculator</a><a href="/tax-calculator/">Sales Tax &amp; VAT Calculator</a></div></div></nav>
+    <p style="text-align:center;margin:0 0 14px;"><a href="/sitemap/">Browse all 175 free tools &rarr;</a></p>
+    <div class="footer-bottom" style="text-align:center;">
+      <p>&copy; 2026 Toolswick. All rights reserved. 100% Free &amp; Private Client-Side Tools.</p>
+    </div>
+  </div>
+  </footer>
+</div><!-- /.page -->
+</div><!-- /.shell -->
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="/js/tools-index.v4.js?v=4.3" defer></script><script src="/js/common.v2.js?v=4.7" defer></script><script src="/js/regex-tester.v2.js?v=4.3" defer></script>
+
+</body></html>
+

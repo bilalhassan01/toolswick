@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHA-256 Hash Generator Online Free | Toolswick</title>
+<meta name="description" content="Use Hash Generator online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<link rel="canonical" href="https://toolswick.com/hash-generator/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolswick">
+<meta property="og:title" content="SHA-256 Hash Generator Online Free | Toolswick">
+<meta property="og:description" content="Use Hash Generator online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<meta property="og:url" content="https://toolswick.com/hash-generator/">
+<meta property="og:image" content="https://toolswick.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SHA-256 Hash Generator Online Free | Toolswick">
+<meta name="twitter:description" content="Use Hash Generator online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<meta name="twitter:image" content="https://toolswick.com/og-image.png">
+<meta name="theme-color" content="#111827">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>
+(function(){
+  try {
+    var t = localStorage.getItem('toolswick_theme');
+    document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+  } catch(e){ document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+
+
+
+<link rel="stylesheet" href="/css/site.v2.css?v=4.7">
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "SHA-256 Hash Generator &amp; File Checksum", "url": "https://toolswick.com/hash-generator/", "description": "Generate cryptographic SHA-256 hashes for text and verify file checksums online. Fast, private, browser-based hashing using the Web Crypto API.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Toolswick", "url": "https://toolswick.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can a SHA-256 hash be reversed to recover the original file?", "acceptedAnswer": {"@type": "Answer", "text": "No. SHA-256 is a one-way mathematical function. It cannot be decrypted back into original plaintext or file data."}}, {"@type": "Question", "name": "Is it safe to verify sensitive files with this tool?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Files are processed entirely on your local CPU via the FileReader and Web Crypto APIs; zero bytes are uploaded."}}, {"@type": "Question", "name": "Why is checksum verification important?", "acceptedAnswer": {"@type": "Answer", "text": "Comparing checksums ensures a downloaded software installer or document has not been corrupted or tampered with by an attacker."}}, {"@type": "Question", "name": "Which algorithm should I choose?", "acceptedAnswer": {"@type": "Answer", "text": "Use SHA-256 for almost everything — it is fast, widely supported, and secure. Choose SHA-512 only when a publisher specifically provides a SHA-512 checksum to compare against."}}, {"@type": "Question", "name": "Why do MD5 and SHA-1 still appear in the list?", "acceptedAnswer": {"@type": "Answer", "text": "Some older software and systems still publish MD5 or SHA-1 checksums, so the tool supports them for compatibility. For new work, always prefer SHA-256 or SHA-512."}}, {"@type": "Question", "name": "Can two different files ever produce the same hash?", "acceptedAnswer": {"@type": "Answer", "text": "In theory yes, but in practice no. A collision in SHA-256 would take an unimaginable amount of computing to find, which is why the algorithm is trusted for verification worldwide."}}, {"@type": "Question", "name": "Does hashing a file change or damage it?", "acceptedAnswer": {"@type": "Answer", "text": "No. Hashing only reads the file and computes a fingerprint from its contents. The original file is never modified, moved, or opened in any other way."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolswick.com/"}, {"@type": "ListItem", "position": 2, "name": "Developer & Data", "item": "https://toolswick.com/developer-data/"}, {"@type": "ListItem", "position": 3, "name": "SHA-256 Hash Generator & File Checksum", "item": "https://toolswick.com/hash-generator/"}]}</script>
+
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4MNTMKV6S9");window.addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-4MNTMKV6S9";document.head.appendChild(s);});</script>
+</head><body data-cat="developer-data">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="shell">
+<div class="sb-backdrop" id="sbBackdrop"></div>
+<nav class="sb" aria-label="Main" id="sidebar">
+  <a class="brand" href="/" aria-label="Toolswick Desk Home">
+    <div class="brand-ic">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+      </svg>
+    </div>
+    <div class="brand-title">
+      <b>Toolswick</b>
+      <span>Utility Desk &middot; 175 Tools</span>
+    </div>
+  </a>
+
+  <div class="nh">Main</div>
+  <a class="nv" href="/" data-navcat="home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 11h7v9h-7zM4 14h7v6H4z"/></svg>
+    <span class="lab">All Tools</span>
+    <span class="bd">175</span>
+  </a>
+  <a class="nv" href="/sitemap/" data-navcat="sitemap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+    <span class="lab">Directory</span>
+  </a>
+
+  <div class="nh">Files &amp; Media</div>
+  <a class="nv" href="/pdf-tools/" data-navcat="pdf-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+    <span class="lab">PDF Tools</span>
+    <span class="bd">23</span>
+  </a>
+  <a class="nv" href="/image-tools/" data-navcat="image-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="lab">Image Tools</span>
+    <span class="bd">26</span>
+  </a>
+  <a class="nv" href="/audio-tools/" data-navcat="audio-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <span class="lab">Audio Tools</span>
+    <span class="bd">4</span>
+  </a>
+
+  <div class="nh">Data &amp; Math</div>
+  <a class="nv" href="/developer-data/" data-navcat="developer-data">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+    <span class="lab">Developer &amp; Data</span>
+    <span class="bd">50</span>
+  </a>
+  <a class="nv" href="/text-writing/" data-navcat="text-writing">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>
+    <span class="lab">Text &amp; Writing</span>
+    <span class="bd">14</span>
+  </a>
+  <a class="nv" href="/calculators/" data-navcat="calculators">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8" y2="11.01"/><line x1="12" y1="11" x2="12" y2="11.01"/><line x1="16" y1="11" x2="16" y2="11.01"/><line x1="8" y1="15" x2="8" y2="15.01"/><line x1="12" y1="15" x2="12" y2="15.01"/><line x1="16" y1="15" x2="16" y2="19"/></svg>
+    <span class="lab">Calculators</span>
+    <span class="bd">46</span>
+  </a>
+
+  <div class="nh">Utilities</div>
+  <a class="nv" href="/time-date/" data-navcat="time-date">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+    <span class="lab">Time &amp; Date</span>
+    <span class="bd">4</span>
+  </a>
+  <a class="nv" href="/productivity/" data-navcat="productivity">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    <span class="lab">Productivity</span>
+    <span class="bd">8</span>
+  </a>
+
+  <div class="sb-foot">
+    <div style="color:#ffffff;font-weight:600">100% Client-Side</div>
+    <div style="color:#7d879c;margin-top:2px">Browser Sandbox &middot; 0 Uploads</div>
+    <div class="sb-foot-links">
+      <a href="/privacy/">Privacy</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </div>
+  </div>
+</nav>
+<div class="page">
+<div class="top" id="topbar">
+  <button type="button" class="mobile-sb-btn" id="mobileSbBtn" aria-label="Open navigation menu">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <div class="find-wrap">
+    <svg class="find-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+    <input id="globalToolFinder" class="f" type="search" placeholder="Find a tool: compress pdf, image, json, loan..." autocomplete="off" aria-label="Find any tool">
+    <span class="find-kbd">/</span>
+    <div class="find-pop" id="globalFindPop" role="listbox" aria-label="Matching tools"></div>
+  </div>
+  <div class="top-spacer"></div>
+  <span class="top-status-pill"><span class="top-status-dot"></span>0 Uploads &middot; Private</span>
+  <span class="sub">View</span>
+  <div class="seg" role="group" aria-label="Theme mode">
+    <button type="button" class="on" data-theme-pick="light">Desk</button>
+    <button type="button" data-theme-pick="dark">Dark</button>
+  </div>
+</div>
+
+
+
+<main id="main">
+
+  <div class="desk-header">
+  <nav class="crumbs" aria-label="Breadcrumb">
+
+    <a href="/">Home</a> <span>&rsaquo;</span>
+
+    <a href="/developer-data/">Developer &amp; Data</a> <span>&rsaquo;</span>
+
+    <span>SHA-256 Hash Generator &amp; File Checksum</span>
+
+  </nav>
+  <div class="desk-title-row">
+    <div class="tool-header-title-row">
+
+      <div class="tool-header-icon-box cat-dev" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="currentColor" fill-opacity="0.18"/><path d="M9 12l2 2 4-4"/></svg>
+
+      </div>
+
+      <div>
+
+        <h1>Hash Generator Online (Fast Developer Tool)</h1>
+
+        <p class="lead">Generate cryptographic SHA-256 digests for text strings and verify file integrity checksums in your browser.</p>
+
+      </div>
+
+    </div>
+    <div class="desk-stepper" aria-label="Workflow steps"><div class="desk-step is-active"><i>1</i>Upload File</div><div class="desk-step"><i>2</i>Configure</div><div class="desk-step"><i>3</i>Export Result</div></div>
+  </div>
+</div>
+
+
+
+  <section class="tool-section" aria-label="SHA-256 Hash Generator &amp; File Checksum Workspace">
+
+    
+
+<div class="tool-workspace">
+
+  <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+
+    <div class="tt-tabs" role="tablist" style="display:flex; gap:6px;">
+
+      <button type="button" class="btn active" id="tabHashText" role="tab" aria-selected="true">Text Hash</button>
+
+      <button type="button" class="btn ghost" id="tabHashFile" role="tab" aria-selected="false">File Checksum</button>
+
+    </div>
+
+    <div style="display:flex; align-items:center; gap:8px;">
+
+      <label for="hashAlgo" style="font-weight:600; font-size:0.9rem;">Algorithm:</label>
+
+      <select id="hashAlgo" class="field" style="width:130px; padding:6px 10px;">
+
+        <option value="SHA-256" selected>SHA-256</option>
+
+        <option value="MD5">MD5</option>
+
+        <option value="SHA-1">SHA-1</option>
+
+        <option value="SHA-384">SHA-384</option>
+
+        <option value="SHA-512">SHA-512</option>
+
+      </select>
+
+    </div>
+
+  </div>
+
+  <div id="secHashText">
+
+    <div class="field">
+
+      <label for="hashTextInput">Input Text (Calculates in real time)</label>
+
+      <textarea id="hashTextInput" placeholder="Enter text to generate cryptographic digest..." style="min-height:140px"></textarea>
+
+    </div>
+
+    <div class="field" style="margin-top:14px">
+
+      <label for="hashOutput"><span id="hashAlgoLabel">SHA-256</span> Digest (Hexadecimal)</label>
+
+      <div style="display:flex; gap:10px">
+
+        <input type="text" id="hashOutput" readonly style="font-family:monospace; font-size:15px; flex:1">
+
+        <button type="button" class="btn" id="hashCopy">Copy Hash</button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div id="secHashFile" style="display:none">
+
+    <label class="drop" id="hashDrop">
+
+      <input type="file" id="hashFileInput">
+
+      <div class="drop-icon-box" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="currentColor" fill-opacity="0.18"/>
+
+          <path d="M9 12l2 2 4-4" stroke-width="2.2"/>
+
+        </svg>
+
+      </div>
+
+      <strong>Drop any file here or click to browse</strong>
+
+      <span id="hashFileName">Hashes calculate 100% in local memory with zero file transmission.</span>
+
+      <span class="drop-browse-btn">Select File</span>
+
+    </label>
+
+    <div class="field" style="margin-top:14px">
+
+      <label for="hashFileOutput">Calculated File <span id="hashFileAlgoLabel">SHA-256</span> Checksum</label>
+
+      <div style="display:flex; gap:10px">
+
+        <input type="text" id="hashFileOutput" readonly placeholder="File hash will appear here..." style="font-family:monospace; font-size:15px; flex:1">
+
+        <button type="button" class="btn" id="hashFileCopy">Copy Hash</button>
+
+      </div>
+
+    </div>
+
+    <div class="card-box" style="margin-top:14px">
+
+      <div class="field">
+
+        <label for="hashCompareInput">Verify Against Expected Checksum</label>
+
+        <input type="text" id="hashCompareInput" placeholder="Paste expected hash to compare..." style="font-family:monospace">
+
+      </div>
+
+      <p id="hashCompareResult" style="font-weight:600; margin-top:8px"></p>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+
+  </section>
+
+
+
+  <section class="prose">
+<div class="tk-seo-lead"><strong>Overview:</strong> Use Hash Generator online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required. More tools in this group are listed under <a href="/developer-data/">Developer & Data</a>.</div>
+
+
+    <div>
+
+      <h2>Running SHA-256 Hash Generator &amp; File Checksum</h2>
+
+      <ol><li>Choose your mode: Text SHA-256 Hash or File SHA-256 Checksum.</li><li>For text: type or paste your string to view the real-time 64-character hex hash.</li><li>For files: drop any file into the box to compute its cryptographic hash locally.</li><li>Optionally paste an expected hash into the verify field to confirm authenticity.</li></ol>
+
+    </div>
+
+    <div>
+
+      <h2>Browser execution behavior</h2>
+
+      <p>SHA-256 (Secure Hash Algorithm 256-bit) is a cryptographic hash function that produces a unique 256-bit (64-hex character) fingerprint for any input.</p><p>This tool uses the browser&#x27;s hardware-accelerated Web Cryptography API (crypto.subtle.digest) for instant hashing.</p><p>Files never leave your machine: entire documents are read and hashed strictly inside browser memory.</p>
+
+    </div><div><h2>Zero-upload design advantages</h2><p>A hash is a fingerprint for data: feed in any text or file, and you get a short, unique string that changes completely if even one character changes. It is how downloads are verified and how tampering is detected, but the fingerprint is only trustworthy if the data never leaves your hands. Many hash websites process your input on their servers, which defeats the purpose for sensitive files. This generator hashes everything inside your browser using the Web Crypto API. Nothing is uploaded, nothing is stored, and your data stays entirely on your device.</p></div><div><h2>Quick reference guide</h2><p>Hashing takes seconds. First, choose a mode: Text Hash or File Checksum. For text, type or paste your string and watch the digest appear in real time as you type. For a file, drop it into the box and the tool reads and hashes it locally. Second, pick an algorithm from the dropdown, SHA-256, SHA-512, SHA-384, SHA-1, or MD5. Third, copy the hexadecimal digest, or paste an expected hash into the compare field to check whether your file matches the original. The result updates as you type, so you can experiment with how a single changed character produces a completely different digest.</p></div><div><h2>Accuracy and format details</h2><p>SHA-256 is the default and the best general choice: it produces a 64-character hexadecimal fingerprint from a 256-bit digest, and it is the standard for verifying software downloads. SHA-512 and SHA-384 are stronger variants in the same family, producing longer digests for cases that demand them. MD5 and SHA-1 are older algorithms, kept here for compatibility with legacy checksums, but they are no longer considered secure against deliberate attacks and should not be used for security-critical checks. The compare field is the practical heart of the tool: paste the checksum published by a software vendor, and it tells you instantly whether your download matches. A match means the file arrived intact and untampered; a mismatch means you should not run it.</p></div><div><h2>Who uses this utility</h2><p>Developers and IT staff verify installers, disk images, and libraries against published checksums before deploying them. Writers and researchers fingerprint a document to prove later that it has not been altered. Support teams confirm that a file a customer sent arrived intact. Students learning cryptography see how a tiny change in input produces a completely different hash. Anyone downloading software from the internet can check, in seconds, that what they received is what the publisher actually released. Journalists and lawyers fingerprint evidence files to show they have not changed since they were received, and archivists record checksums alongside backups so future corruption can be spotted.</p></div>
+
+    <div>
+
+      <h2>Questions about privacy and limits</h2>
+
+      <details><summary>Can a SHA-256 hash be reversed to recover the original file?</summary><p>No. SHA-256 is a one-way mathematical function. It cannot be decrypted back into original plaintext or file data.</p></details><details><summary>Is it safe to verify sensitive files with this tool?</summary><p>Yes. Files are processed entirely on your local CPU via the FileReader and Web Crypto APIs; zero bytes are uploaded.</p></details><details><summary>Why is checksum verification important?</summary><p>Comparing checksums ensures a downloaded software installer or document has not been corrupted or tampered with by an attacker.</p></details><details><summary>Which algorithm should I choose?</summary><p>Use SHA-256 for almost everything, it is fast, widely supported, and secure. Choose SHA-512 only when a publisher specifically provides a SHA-512 checksum to compare against.</p></details><details><summary>Why do MD5 and SHA-1 still appear in the list?</summary><p>Some older software and systems still publish MD5 or SHA-1 checksums, so the tool supports them for compatibility. For new work, always prefer SHA-256 or SHA-512.</p></details><details><summary>Can two different files ever produce the same hash?</summary><p>In theory yes, but in practice no. A collision in SHA-256 would take an unimaginable amount of computing to find, which is why the algorithm is trusted for verification worldwide.</p></details><details><summary>Does hashing a file change or damage it?</summary><p>No. Hashing only reads the file and computes a fingerprint from its contents. The original file is never modified, moved, or opened in any other way.</p></details>
+
+    </div>
+
+  
+<aside class="tk-seo-callout"><strong>Pair this with:</strong> <a href="/jwt-decoder/">JWT Decoder</a>, <a href="/timestamp-converter/">Unix Timestamp Converter</a>, and <a href="/cron-generator/">Cron Expression Generator</a>.</aside>
+</section>
+
+
+
+<section class="tool-chain-section" aria-label="Next steps">
+  <h2>Continue your workflow</h2>
+  <p>Pair SHA-256 Hash Generator with another local utility:</p>
+  <nav class="tool-chain"><a href="/password-generator/">Password Generator</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/uuid-generator/">UUID Generator</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/jwt-decoder/">JWT Decoder</a></nav>
+</section>
+
+  <section class="tool-category-section">
+
+    <h2>More Developer & Data</h2>
+
+    <div class="cards"><a class="card cat-dev" href="/password-generator/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M8 11V7a4 4 0 018 0v4M12 15v2"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>Password Generator</strong>
+
+  <span>Generate cryptographically secure random passwords with customizable length and entropy.</span>
+
+</a><a class="card cat-dev" href="/uuid-generator/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><rect x="7" y="7" width="3" height="3"/><rect x="14" y="7" width="3" height="3"/><rect x="7" y="14" width="3" height="3"/><path d="M14 14h3v3h-3z"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>UUID Generator</strong>
+
+  <span>Generate cryptographically random Version 4 UUIDs in bulk with custom formatting.</span>
+
+</a><a class="card cat-dev" href="/jwt-decoder/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" fill="currentColor" fill-opacity="0.18"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M6 16h12"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>JWT Decoder</strong>
+
+  <span>Decode and inspect JSON Web Tokens (JWT) headers, payloads, claims, and expiry dates.</span>
+
+</a><a class="card cat-dev" href="/base64-tool/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M7 8l-3 4 3 4M17 8l3 4-3 4" stroke-width="2.2"/><circle cx="10.5" cy="12" r="1.2" fill="currentColor"/><circle cx="13.5" cy="12" r="1.2" fill="currentColor"/></svg>
+
+    </div>
+
+    <span class="card-badge new">New</span>
+
+  </div>
+
+  <strong>Base64 Tool</strong>
+
+  <span>Encode/decode text, data URIs, and convert any file to Base64.</span>
+
+</a></div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner"><div class="footer-brand" style="display:flex;justify-content:center;align-items:center;margin-bottom:8px;">
+      <a class="logo" href="/" aria-label="Toolswick Homepage">
+        <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#2f5bff"/>
+          <rect x="7" y="7" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="17" y="7" width="8" height="8" rx="2" fill="#b7c4ff"/>
+          <rect x="17" y="17" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="7" y="17" width="8" height="8" rx="2" fill="#b7c4ff"/>
+        </svg>
+        <span class="logo-text">Toolswick<b>.</b></span>
+      </a>
+    </div>
+    <p class="footer-tagline" style="text-align:center;color:var(--muted);margin:0 0 14px;">Free online tools that run entirely in your browser — no sign-up, no uploads, your files never leave your device.</p>
+    <div class="footer-links" style="display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:18px 28px;margin-bottom:14px;">
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Service</a>
+      <a href="/cookies/">Cookie Policy</a>
+      <a href="/disclaimer/">Disclaimer</a>
+    </div>
+    <nav class="footer-content footer-map" aria-label="Browse tools by category"><div class="footer-col"><h4>Top PDF Tools</h4><div class="footer-links-list"><a href="/merge-pdf/">Merge PDF</a><a href="/split-pdf/">Split PDF</a><a href="/compress-pdf/">Compress PDF</a><a href="/pdf-to-image/">PDF to Image</a><a href="/jpg-to-pdf/">JPG to PDF</a><a href="/pdf-to-text/">PDF to Text</a></div></div><div class="footer-col"><h4>Popular Image Tools</h4><div class="footer-links-list"><a href="/compress-image/">Image Compressor</a><a href="/resize-image/">Image Resizer</a><a href="/crop-image/">Crop Image</a><a href="/convert-to-webp/">Convert to WebP</a><a href="/png-to-jpg/">PNG to JPG</a><a href="/image-base64/">Image to Base64</a></div></div><div class="footer-col"><h4>Developer Essentials</h4><div class="footer-links-list"><a href="/json-formatter/">JSON Formatter</a><a href="/base64-tool/">Base64 Tool</a><a href="/qr-code-generator/">QR Code Generator</a><a href="/regex-tester/">Regex Tester &amp; Debugger</a><a href="/password-generator/">Password Generator</a><a href="/word-counter/">Word Counter</a></div></div><div class="footer-col"><h4>Popular Calculators</h4><div class="footer-links-list"><a href="/percentage-calculator/">Percentage Calculator</a><a href="/age-calculator/">Age Calculator</a><a href="/bmi-calculator/">BMI Calculator</a><a href="/loan-calculator/">Loan Calculator</a><a href="/scientific-calculator/">Scientific Calculator</a><a href="/tax-calculator/">Sales Tax &amp; VAT Calculator</a></div></div></nav>
+    <p style="text-align:center;margin:0 0 14px;"><a href="/sitemap/">Browse all 175 free tools &rarr;</a></p>
+    <div class="footer-bottom" style="text-align:center;">
+      <p>&copy; 2026 Toolswick. All rights reserved. 100% Free &amp; Private Client-Side Tools.</p>
+    </div>
+  </div>
+  </footer>
+</div><!-- /.page -->
+</div><!-- /.shell -->
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="/js/tools-index.v4.js?v=4.3" defer></script><script src="/js/common.v2.js?v=4.7" defer></script><script src="/js/hash-generator.v2.js?v=4.3" defer></script>
+
+</body></html>
+

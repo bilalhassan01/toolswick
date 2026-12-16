@@ -1,0 +1,207 @@
+# Toolswick
+
+> Free online browser utility desk with 175 tools running 100% client-side in WebAssembly, Canvas, Web Crypto, and Web Audio. Zero file uploads, $0 pricing forever, no sign-up, and no watermarks.
+
+Toolswick processes every PDF, image, audio file, code snippet, and calculation directly inside the user's browser RAM. All counts below reflect the exact verified live suite (175 tools across 8 categories).
+
+## Quick Facts
+- Domain: https://toolswick.com/
+- Total Tools: 175 client-side utilities
+- Pricing: $0 free for personal and commercial workflows (no accounts, no quotas, no watermarks)
+- Privacy Architecture: 0 bytes uploaded to remote servers
+- Engines Used: pdf-lib & PDF.js (WebAssembly/JS PDF processing), HTML5 Canvas (Image codecs), Web Audio API (Audio synthesis/trimming), Web Crypto API (AES/hashes/passwords/UUIDs)
+
+## Main Hubs
+- [Image Tools (26 tools)](https://toolswick.com/image-tools/)
+
+## Image Tools (26)
+- [Image Compressor](https://toolswick.com/compress-image/): Reduce JPG, PNG, and WebP file size without quality loss.
+- [PNG to JPG](https://toolswick.com/png-to-jpg/): Convert PNG graphics to smaller, universally accepted JPGs.
+- [JPG to PNG](https://toolswick.com/jpg-to-png/): Convert JPG and JPEG photos to lossless PNG format.
+- [WebP to JPG](https://toolswick.com/webp-to-jpg/): Convert WebP images to widely compatible JPG format.
+- [Convert to WebP](https://toolswick.com/convert-to-webp/): Turn JPG and PNG into compact, modern WebP images.
+- [Image Resizer](https://toolswick.com/resize-image/): Resize pixel dimensions while strictly maintaining aspect ratio.
+- [Crop Image](https://toolswick.com/crop-image/): Crop photos and graphics with aspect ratio presets and draggable canvas box.
+- [Rotate & Flip Image](https://toolswick.com/rotate-image/): Rotate images 90°, 180°, or mirror horizontally and vertically.
+- [Watermark Image](https://toolswick.com/watermark-image/): Add custom text watermarks and copyright notices with opacity and position controls.
+- [EXIF Data Viewer](https://toolswick.com/exif-viewer/): Inspect camera settings, shutter speed, ISO, focal length, and GPS tags.
+- [Image to Base64](https://toolswick.com/image-base64/): Convert images to Base64 Data URIs or decode Base64 strings back into images.
+- [Image Color Picker](https://toolswick.com/color-picker/): Sample exact pixel colors with magnifying loupe and extract top 6 dominant colors.
+- [Favicon Generator](https://toolswick.com/favicon-generator/): Generate standard 16x16, 32x32, 48x48, and 180x180 app icons with ZIP download.
+- [Photo Collage Maker](https://toolswick.com/photo-collage/): Combine 2 to 4 photos into side-by-side or grid collage layouts with borders.
+- [Meme Generator](https://toolswick.com/meme-generator/): Create custom memes with bold Impact font, outlines, and instant download.
+- [Social Media Resizer](https://toolswick.com/social-media-resizer/): Fit images for Instagram, Facebook, YouTube, Twitter/X, and LinkedIn with blur fill.
+- [Image Effects Studio](https://toolswick.com/image-effects/): Apply borders, rounded corners, blur, pixelate, grayscale, and adjustments.
+- [Image Details Checker](https://toolswick.com/image-info/): Check pixel dimensions, megapixels, aspect ratio, file size, and print dimensions.
+- [Passport Photo Maker](https://toolswick.com/passport-photo/): Crop photos to US 2x2 inch, UK/Schengen 35x45mm, and generate 4x6 inch printable sheets.
+- [Add Text to Image](https://toolswick.com/add-text-image/): Add styled text captions, banners, and typography overlays to any photo.
+- [Batch Image Resizer](https://toolswick.com/resize-multiple-images/): Resize dozens of photos and graphics at once and download as a ZIP.
+- [Batch Image Converter](https://toolswick.com/convert-multiple-images/): Batch convert photos between JPG, PNG, and WebP with one-click ZIP download.
+- [Batch Image Compressor](https://toolswick.com/compress-multiple-images/): Compress multiple JPG, PNG, and WebP images together to reduce file size.
+- [WebP to PNG](https://toolswick.com/webp-to-png/): Convert WebP images to lossless PNG format preserving transparency.
+- [Merge Images](https://toolswick.com/merge-images/): Combine multiple photos side-by-side horizontally or vertically.
+- [GIF Maker](https://toolswick.com/gif-maker/): Create animated GIFs from multiple photos or images with custom frame speed.
+
+## PDF Tools (23)
+- [Compress PDF](https://toolswick.com/compress-pdf/): Reduce PDF file size in browser memory with zero uploads and maximum quality retention.
+- [PDF to Image](https://toolswick.com/pdf-to-image/): Convert every page of your PDF into high-resolution JPG or PNG images directly in your browser.
+- [Merge PDF](https://toolswick.com/merge-pdf/): Combine multiple PDF documents into a single organized file.
+- [Split PDF](https://toolswick.com/split-pdf/): Extract specific page ranges or split every page into separate PDFs.
+- [Rotate PDF](https://toolswick.com/rotate-pdf/): Rotate individual PDF pages or all pages 90° or 180° permanently.
+- [Delete PDF Pages](https://toolswick.com/delete-pdf-pages/): Remove unwanted pages from any PDF document visually.
+- [JPG to PDF](https://toolswick.com/jpg-to-pdf/): Combine multiple images and photos into a formatted PDF document.
+- [Reorder PDF](https://toolswick.com/reorder-pdf/): Reorder, duplicate, delete, and add blank pages to PDF files.
+- [Page Numbers](https://toolswick.com/pdf-page-numbers/): Add customizable page numbers and headers or footers to PDFs.
+- [Watermark PDF](https://toolswick.com/pdf-watermark/): Stamp confidential, draft, or copyright watermarks on PDFs.
+- [PDF Info](https://toolswick.com/pdf-info/): Inspect metadata, page dimensions, author, software, and size.
+- [Add Text to PDF](https://toolswick.com/pdf-text/): Type headers, footers, notes, and labels directly onto PDFs.
+- [Crop PDF Pages](https://toolswick.com/pdf-crop/): Trim margins and white borders from PDF documents.
+- [PDF to Text](https://toolswick.com/pdf-to-text/): Extract plain text, articles, and content streams from any PDF into downloadable text.
+- [Duplicate PDF Pages](https://toolswick.com/duplicate-pdf-pages/): Duplicate, clone, and repeat specific pages inside any PDF document.
+- [Sign PDF](https://toolswick.com/sign-pdf/): Draw, type, or upload an electronic signature and place it on your PDF pages.
+- [Protect PDF](https://toolswick.com/protect-pdf/): Encrypt your PDF with user and owner passwords to restrict access and printing.
+- [Unlock PDF](https://toolswick.com/unlock-pdf/): Remove password protection and permissions restrictions from your PDF files.
+- [Flatten PDF](https://toolswick.com/flatten-pdf/): Lock interactive form fields, checkboxes, and signatures into permanent graphics.
+- [Redact PDF](https://toolswick.com/redact-pdf/): Permanently black out private text, numbers, and confidential sections on PDF pages.
+- [Extract PDF Pages](https://toolswick.com/extract-pdf-pages/): Pull out specific pages or page ranges from a document into a brand new PDF.
+- [TXT to PDF](https://toolswick.com/txt-to-pdf/): Convert plain text files and notes to clean, formatted PDF documents with custom margins.
+- [PDF Reader](https://toolswick.com/pdf-reader/): Open and read PDF files smoothly in your browser with zoom, navigation, and zero tracking.
+
+## Calculators (46)
+- [Percentage Calculator](https://toolswick.com/percentage-calculator/): Percent of a number, percentage change, and ratios.
+- [Age Calculator](https://toolswick.com/age-calculator/): Calculate exact age in years, months, days, and total days lived.
+- [BMI Calculator](https://toolswick.com/bmi-calculator/): Body mass index calculator with WHO categories and healthy weight ranges.
+- [Loan Calculator](https://toolswick.com/loan-calculator/): Monthly mortgage and loan payments, total interest, and amortization.
+- [Length Converter](https://toolswick.com/length-converter/): Convert meters, feet, inches, kilometers, miles, centimeters, yards, and nautical miles.
+- [Weight Converter](https://toolswick.com/weight-converter/): Convert kilograms, pounds, ounces, grams, metric tons, stones, and milligrams.
+- [Temperature Converter](https://toolswick.com/temperature-converter/): Convert Celsius, Fahrenheit, Kelvin, and Rankine temperature scales with exact formulas.
+- [Area Converter](https://toolswick.com/area-converter/): Convert square meters, square feet, acres, hectares, square kilometers, and square miles.
+- [Volume Converter](https://toolswick.com/volume-converter/): Convert liters, milliliters, gallons, cubic meters, fluid ounces, cups, pints, and tablespoons.
+- [Speed Converter](https://toolswick.com/speed-converter/): Convert km/h, mph, m/s, knots, feet per second, and Mach speed numbers.
+- [Data Storage Converter](https://toolswick.com/data-converter/): Convert Bytes, Kilobytes, Megabytes, Gigabytes, Terabytes, Petabytes, and Bits.
+- [Time Converter](https://toolswick.com/time-converter/): Convert milliseconds, seconds, minutes, hours, days, weeks, months, and years.
+- [Pressure Converter](https://toolswick.com/pressure-converter/): Convert Pascals, Bar, PSI, Atmospheres, Torr, and mmHg.
+- [Energy Converter](https://toolswick.com/energy-converter/): Convert Joules, Kilojoules, Calories, Kilocalories, Watt-hours, kWh, BTUs, and Horsepower.
+- [Angle Converter](https://toolswick.com/angle-converter/): Convert Degrees, Radians, Gradians, Arcminutes, Arcseconds, and Frequency (Hz, RPM).
+- [Discount Calculator](https://toolswick.com/discount-calculator/): Calculate final sales price, total savings, and optional tax for shopping discounts.
+- [Sales Tax & VAT Calculator](https://toolswick.com/tax-calculator/): Calculate VAT, GST, and sales tax with net to gross or gross to net reverse calculations.
+- [Interest Calculator](https://toolswick.com/interest-calculator/): Calculate simple interest and compound interest with annual APY and amortization schedules.
+- [Fuel Cost Calculator](https://toolswick.com/fuel-calculator/): Calculate trip fuel costs, fuel consumption, and shared cost per passenger.
+- [Salary Calculator](https://toolswick.com/salary-calculator/): Convert hourly wage to annual salary, monthly, bi-weekly, and weekly pay with overtime.
+- [Mortgage Calculator](https://toolswick.com/mortgage-calculator/): Calculate monthly mortgage payments, loan amortization, property taxes, and total interest.
+- [Date Calculator](https://toolswick.com/date-calculator/): Calculate days between dates, working business days, and add or subtract calendar days.
+- [Ratio Calculator](https://toolswick.com/ratio-calculator/): Solve proportions (A:B = C:D), calculate aspect ratios, resize dimensions, and simplify ratios.
+- [GPA Calculator](https://toolswick.com/gpa-calculator/): Calculate high school and college grade point average on standard 4.0 scale with weighted credits.
+- [World Clock](https://toolswick.com/world-clock/): Track live international timezones with meeting planner and synchronized global clocks.
+- [Online Stopwatch](https://toolswick.com/stopwatch/): Precise millisecond stopwatch with lap tracking and countdown timer with Web Audio alert.
+- [Tip Calculator](https://toolswick.com/tip-calculator/): Calculate restaurant tips, bill totals, and per-person splits.
+- [Split Bill Calculator](https://toolswick.com/split-bill-calculator/): Evenly split group meals, shared tabs, tip, and tax among friends.
+- [VAT Calculator](https://toolswick.com/vat-calculator/): Calculate VAT inclusive and exclusive prices with standard global rates.
+- [Grade Calculator](https://toolswick.com/grade-calculator/): Calculate weighted course grades and final exam scores needed for an A.
+- [Scientific Calculator](https://toolswick.com/scientific-calculator/): Advanced online scientific calculator with trigonometry, logarithms, and powers.
+- [Calorie Calculator](https://toolswick.com/calorie-calculator/): Calculate daily maintenance calories, BMR, and macronutrient targets.
+- [Body Fat Calculator](https://toolswick.com/body-fat-calculator/): Estimate body fat percentage using the US Navy tape measurement method.
+- [Sleep Calculator](https://toolswick.com/sleep-calculator/): Calculate optimal bedtime and wake-up times using 90-minute sleep cycles.
+- [Pregnancy Calculator](https://toolswick.com/pregnancy-calculator/): Calculate estimated baby due date, conception timeline, and trimester.
+- [Fraction Calculator](https://toolswick.com/fraction-calculator/): Add, subtract, multiply, and divide fractions with step-by-step reduction.
+- [Speed Distance Time](https://toolswick.com/speed-distance-time/): Calculate travel speed, trip distance, or time with automatic unit conversions.
+- [Investment Calculator](https://toolswick.com/investment-calculator/): Calculate compound investment returns, contributions, and future portfolio growth.
+- [Retirement Calculator](https://toolswick.com/retirement-calculator/): Estimate retirement nest egg goals, annual drawdowns, and savings timelines.
+- [Zakat Calculator](https://toolswick.com/zakat-calculator/): Calculate annual Islamic 2.5% Zakat on cash, gold, silver, and assets.
+- [Electricity Calculator](https://toolswick.com/electricity-bill-calculator/): Calculate home appliance electricity costs and monthly kWh power consumption.
+- [Statistics Calculator](https://toolswick.com/statistics-calculator/): Calculate mean, median, mode, variance, standard deviation, and IQR.
+- [Period & Ovulation Tracker](https://toolswick.com/period-tracker/): Predict upcoming menstrual cycles, ovulation days, and fertile windows.
+- [Power Converter](https://toolswick.com/power-converter/): Convert between Watts, Kilowatts, Megawatts, Horsepower, and BTU/hr.
+- [Frequency Converter](https://toolswick.com/frequency-converter/): Convert between Hertz, Kilohertz, Megahertz, Gigahertz, and RPM.
+- [Equation Solver](https://toolswick.com/equation-solver/): Solve linear, quadratic, and 2x2 systems of equations with step-by-step solutions.
+
+## Developer & Data (50)
+- [SVG to PNG](https://toolswick.com/svg-to-png/): Sanitize and render SVG vectors into high-DPI PNG images.
+- [Base64 Tool](https://toolswick.com/base64-tool/): Encode/decode text, data URIs, and convert any file to Base64.
+- [EXIF Metadata Remover](https://toolswick.com/remove-exif/): Inspect and purge GPS coordinates, device models, and timestamps.
+- [Word Counter](https://toolswick.com/word-counter/): Live count of words, characters, sentences, paragraphs, and reading time.
+- [JSON Formatter](https://toolswick.com/json-formatter/): Format, validate, beautify, and minify JSON data with key sorting.
+- [QR Code Generator](https://toolswick.com/qr-code-generator/): Generate custom QR codes for websites and text in PNG and SVG formats.
+- [URL Encoder & Decoder](https://toolswick.com/url-encoder/): Percent-encode characters for query strings and decode URL-encoded web parameters.
+- [HTML Entity Encoder](https://toolswick.com/html-encoder/): Convert special characters to HTML entities (&amp;, &lt;, &gt;) and decode entities back to text.
+- [CSV to JSON Converter](https://toolswick.com/csv-json/): Convert CSV spreadsheets to JSON arrays and export JSON objects to CSV files.
+- [XML Formatter & Validator](https://toolswick.com/xml-formatter/): Beautify, indent, validate, and minify XML documents with syntax error detection.
+- [SQL Formatter](https://toolswick.com/sql-formatter/): Beautify, indent, and format SQL queries with standard keyword capitalization.
+- [Regex Tester & Debugger](https://toolswick.com/regex-tester/): Test, validate, and debug regular expressions with real-time match highlighting.
+- [Password Generator](https://toolswick.com/password-generator/): Generate cryptographically secure random passwords with customizable length and entropy.
+- [UUID Generator](https://toolswick.com/uuid-generator/): Generate cryptographically random Version 4 UUIDs in bulk with custom formatting.
+- [SHA-256 Hash Generator](https://toolswick.com/hash-generator/): Calculate cryptographic SHA-256 digests for text strings and verify file checksums locally.
+- [JWT Decoder](https://toolswick.com/jwt-decoder/): Decode and inspect JSON Web Tokens (JWT) headers, payloads, claims, and expiry dates.
+- [Unix Timestamp Converter](https://toolswick.com/timestamp-converter/): Convert Unix epoch timestamps to human-readable dates and dates to timestamps.
+- [Cron Expression Generator](https://toolswick.com/cron-generator/): Build standard 5-part cron schedules visually and explain cron expressions in plain English.
+- [JSON to TypeScript](https://toolswick.com/json-to-typescript/): Generate strongly typed TypeScript interfaces and type definitions from JSON data.
+- [Color Converter](https://toolswick.com/color-converter/): Convert colors between HEX, RGB, and HSL formats with real-time visual preview swatch.
+- [CSS Gradient Generator](https://toolswick.com/css-gradient/): Design linear and radial CSS gradients visually with color stops and angle controls.
+- [CSS Box Shadow Generator](https://toolswick.com/css-box-shadow/): Design smooth CSS box-shadow effects with visual sliders for blur, spread, and inset.
+- [Number Base Converter](https://toolswick.com/number-converter/): Convert numbers between Binary, Octal, Decimal, and Hexadecimal representations.
+- [File Details](https://toolswick.com/file-info/): Inspect byte size, MIME type, SHA-256 hash, and hex dump.
+- [CSV Viewer](https://toolswick.com/csv-viewer/): View, sort, filter, paginate, and export CSV tables.
+- [TSV to CSV](https://toolswick.com/tsv-csv/): Convert tab-separated values to CSV and CSV to TSV.
+- [GZIP Tool](https://toolswick.com/gzip-tool/): Compress files to .gz and extract GZIP archives in browser.
+- [Data URI](https://toolswick.com/data-uri/): Generate and decode RFC 2397 Data URIs for images & files.
+- [Barcode Generator](https://toolswick.com/barcode-generator/): Generate Code 128, Code 39, and standard barcodes in canvas.
+- [Invoice Generator](https://toolswick.com/invoice-generator/): Create, calculate, and print professional invoices to PDF.
+- [Receipt Generator](https://toolswick.com/receipt-generator/): Generate itemized store and POS thermal receipts.
+- [Resume Builder](https://toolswick.com/resume-builder/): Build, format, and print modern resumes to PDF.
+- [Business Card Maker](https://toolswick.com/business-card/): Design 3.5x2 inch business cards with front and back PNG export.
+- [Certificate Maker](https://toolswick.com/certificate-maker/): Create certificates of completion and achievement.
+- [Signature Maker](https://toolswick.com/signature-maker/): Draw or type digital signatures and export transparent PNGs.
+- [Social Post Maker](https://toolswick.com/social-post-maker/): Design quote cards and announcement posts for social media.
+- [OG Image Maker](https://toolswick.com/og-image-maker/): Create 1200x630 Open Graph social share banner cards.
+- [SERP Preview](https://toolswick.com/search-preview/): Preview Google desktop and mobile search snippets in real time.
+- [Keyword Density](https://toolswick.com/keyword-density/): Analyze keyword frequency, N-grams, and density percentages.
+- [Robots.txt Maker](https://toolswick.com/robots-generator/): Create and download custom robots.txt crawl directives.
+- [Sitemap Generator](https://toolswick.com/sitemap-generator/): Generate valid standard XML sitemaps for Google Search.
+- [Meta Tags Maker](https://toolswick.com/meta-tags-generator/): Generate complete SEO, Open Graph, and Twitter Card tags.
+- [HTML Formatter](https://toolswick.com/html-formatter/): Format, beautify, indent, and minify HTML code online.
+- [CSS Formatter](https://toolswick.com/css-formatter/): Beautify, indent, format, and minify CSS stylesheets online.
+- [JSON Tree Viewer](https://toolswick.com/json-tree-viewer/): Visualize, expand, collapse, and inspect JSON in interactive tree nodes.
+- [WiFi QR Code Generator](https://toolswick.com/wifi-qr-code-generator/): Generate scannable QR codes for instant smartphone WiFi connections.
+- [Random Number Generator](https://toolswick.com/random-number-generator/): Generate secure random numbers, ranges, lottery picks, and pin codes.
+- [Password Strength](https://toolswick.com/password-strength-checker/): Test password entropy, estimated crack time, and security strength locally.
+- [Color Contrast Checker](https://toolswick.com/color-contrast-checker/): Test WCAG 2.1 AA/AAA contrast ratios between foreground and background colors.
+- [Color Palette Generator](https://toolswick.com/color-palette-generator/): Generate beautiful, harmonized 5-color palettes with hex codes and spacebar.
+
+## Text & Writing (14)
+- [Text Case Converter](https://toolswick.com/text-case-converter/): Convert text between UPPERCASE, lowercase, Title Case, camelCase, snake_case, and more.
+- [Text Tools](https://toolswick.com/text-tools/): All-in-one text utility to remove duplicates, sort lines, trim spaces, and clean formatting.
+- [Find and Replace](https://toolswick.com/find-replace/): Search and replace text or regex patterns with match counters.
+- [Text Compare](https://toolswick.com/text-compare/): Compare two text blocks side-by-side with color-coded diff highlights.
+- [Lorem Ipsum Generator](https://toolswick.com/lorem-ipsum/): Generate custom dummy placeholder text by paragraphs, sentences, or words.
+- [URL Slug Generator](https://toolswick.com/slug-generator/): Generate clean, SEO-friendly URL slugs with stop-word removal.
+- [Markdown Editor](https://toolswick.com/markdown-editor/): Side-by-side Markdown editor with live HTML preview and export.
+- [Extract Emails & Links](https://toolswick.com/extract-emails/): Extract email addresses and URLs from raw text or logs instantly.
+- [Morse Code Translator](https://toolswick.com/morse-code/): Translate text to Morse code and Morse to text with Web Audio playback.
+- [Word Frequency Counter](https://toolswick.com/word-frequency/): Analyze word frequency distribution, density percentages, and export CSV.
+- [Text to Binary Converter](https://toolswick.com/binary-text/): Convert plain ASCII/UTF-8 text to 8-bit binary code and decode binary strings back to text.
+- [HTML to Text Converter](https://toolswick.com/html-text-converter/): Strip HTML tags, extract readable text, and convert plain text into clean HTML paragraphs.
+- [Number to Words](https://toolswick.com/number-to-words/): Convert numeric digits into formal English words and check amounts.
+- [Text Repeater](https://toolswick.com/text-repeater/): Repeat text strings, words, and emojis up to 10,000 times with separators.
+
+## Time & Date (4)
+- [Timezone Converter](https://toolswick.com/timezone-converter/): Convert meeting times and hours across global timezones instantly.
+- [Countdown Timer](https://toolswick.com/countdown-timer/): Create live countdown timers to events, holidays, deadlines, and launches.
+- [Pomodoro Timer](https://toolswick.com/pomodoro-timer/): Boost productivity with customizable 25-minute focus and break intervals.
+- [Online Alarm Clock](https://toolswick.com/alarm-clock/): Set loud online alarms with custom wake tones.
+
+## Audio Tools (4)
+- [Text to Speech](https://toolswick.com/text-to-speech/): Read text aloud with natural voice pitch, rate, and accent controls.
+- [Online Metronome](https://toolswick.com/metronome/): Precision musical metronome with BPM tempo slider and beats per bar.
+- [Tone Generator](https://toolswick.com/tone-generator/): Generate pure sine, square, sawtooth, and triangle audio frequencies.
+- [Audio Cutter](https://toolswick.com/audio-cutter/): Cut, trim, and slice audio tracks with waveform visualizer and zero uploads.
+
+## Productivity (8)
+- [Random Picker](https://toolswick.com/random-picker/): Pick random names, giveaway winners, team items, and decisions from a list.
+- [Dice Roller](https://toolswick.com/dice-roller/): Roll virtual 3D dice including D4, D6, D8, D10, D12, D20, and D100.
+- [Coin Flipper](https://toolswick.com/coin-flip/): Flip an animated virtual coin for instant, unbiased heads or tails decisions.
+- [Typing Speed Test](https://toolswick.com/typing-speed-test/): Measure your typing speed in words per minute (WPM) and accuracy online.
+- [Reaction Time Test](https://toolswick.com/reaction-time-test/): Test your cognitive reaction speed in milliseconds with color cues.
+- [CPS Click Speed Test](https://toolswick.com/click-speed-test/): Measure clicks per second (CPS) in 1, 5, 10, and 30-second sprint tests.
+- [Random Name Generator](https://toolswick.com/random-name-generator/): Generate random male, female, and unisex first and last names.
+- [Love Calculator](https://toolswick.com/love-calculator/): Fun relationship compatibility percentage meter and romantic horoscope.
+

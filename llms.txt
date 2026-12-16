@@ -1,0 +1,47 @@
+# Toolswick
+
+> Free online browser utility desk with 175 tools running 100% client-side in WebAssembly, Canvas, Web Crypto, and Web Audio. Zero file uploads, $0 pricing forever, no sign-up, and no watermarks.
+
+Toolswick processes every PDF, image, audio file, code snippet, and calculation directly inside the user's browser RAM. All counts below reflect the exact verified live suite (175 tools across 8 categories).
+
+## Quick Facts
+- Domain: https://toolswick.com/
+- Total Tools: 175 client-side utilities
+- Pricing: $0 free for personal and commercial workflows (no accounts, no quotas, no watermarks)
+- Privacy Architecture: 0 bytes uploaded to remote servers
+- Engines Used: pdf-lib & PDF.js (WebAssembly/JS PDF processing), HTML5 Canvas (Image codecs), Web Audio API (Audio synthesis/trimming), Web Crypto API (AES/hashes/passwords/UUIDs)
+
+## Main Hubs
+- [Image Tools (26 tools)](https://toolswick.com/image-tools/)
+- [PDF Tools (23 tools)](https://toolswick.com/pdf-tools/)
+- [Calculators (46 tools)](https://toolswick.com/calculators/)
+- [Developer & Data (50 tools)](https://toolswick.com/developer-data/)
+- [Text & Writing (14 tools)](https://toolswick.com/text-writing/)
+- [Time & Date (4 tools)](https://toolswick.com/time-date/)
+- [Audio Tools (4 tools)](https://toolswick.com/audio-tools/)
+- [Productivity (8 tools)](https://toolswick.com/productivity/)
+
+## Key Popular Tools
+- [Compress PDF](https://toolswick.com/compress-pdf/): Reduce PDF file size in browser memory with zero uploads and maximum quality retention.
+- [Merge PDF](https://toolswick.com/merge-pdf/): Combine multiple PDF documents into a single organized file.
+- [Split PDF](https://toolswick.com/split-pdf/): Extract specific page ranges or split every page into separate PDFs.
+- [PDF to Image](https://toolswick.com/pdf-to-image/): Convert every page of your PDF into high-resolution JPG or PNG images directly in your browser.
+- [Protect PDF](https://toolswick.com/protect-pdf/): Encrypt your PDF with user and owner passwords to restrict access and printing.
+- [Image Compressor](https://toolswick.com/compress-image/): Reduce JPG, PNG, and WebP file size without quality loss.
+- [Image Resizer](https://toolswick.com/resize-image/): Resize pixel dimensions while strictly maintaining aspect ratio.
+- [Convert to WebP](https://toolswick.com/convert-to-webp/): Turn JPG and PNG into compact, modern WebP images.
+- [Crop Image](https://toolswick.com/crop-image/): Crop photos and graphics with aspect ratio presets and draggable canvas box.
+- [JSON Formatter](https://toolswick.com/json-formatter/): Format, validate, beautify, and minify JSON data with key sorting.
+- [Base64 Tool](https://toolswick.com/base64-tool/): Encode/decode text, data URIs, and convert any file to Base64.
+- [QR Code Generator](https://toolswick.com/qr-code-generator/): Generate custom QR codes for websites and text in PNG and SVG formats.
+- [Password Generator](https://toolswick.com/password-generator/): Generate cryptographically secure random passwords with customizable length and entropy.
+- [Regex Tester & Debugger](https://toolswick.com/regex-tester/): Test, validate, and debug regular expressions with real-time match highlighting.
+- [Loan Calculator](https://toolswick.com/loan-calculator/): Monthly mortgage and loan payments, total interest, and amortization.
+- [Mortgage Calculator](https://toolswick.com/mortgage-calculator/): Calculate monthly mortgage payments, loan amortization, property taxes, and total interest.
+- [BMI Calculator](https://toolswick.com/bmi-calculator/): Body mass index calculator with WHO categories and healthy weight ranges.
+- [Zakat Calculator](https://toolswick.com/zakat-calculator/): Calculate annual Islamic 2.5% Zakat on cash, gold, silver, and assets.
+- [Word Counter](https://toolswick.com/word-counter/): Live count of words, characters, sentences, paragraphs, and reading time.
+
+## Full Tool Index
+- [Full Sitemap & All 175 Tools](https://toolswick.com/sitemap/)
+- [Complete Tool Reference for AI Agents](https://toolswick.com/llms-full.txt)

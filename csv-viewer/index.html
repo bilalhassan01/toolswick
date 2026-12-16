@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSV Viewer Online Free | Toolswick</title>
+<meta name="description" content="Use CSV Viewer online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<link rel="canonical" href="https://toolswick.com/csv-viewer/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toolswick">
+<meta property="og:title" content="CSV Viewer Online Free | Toolswick">
+<meta property="og:description" content="Use CSV Viewer online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<meta property="og:url" content="https://toolswick.com/csv-viewer/">
+<meta property="og:image" content="https://toolswick.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CSV Viewer Online Free | Toolswick">
+<meta name="twitter:description" content="Use CSV Viewer online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required.">
+<meta name="twitter:image" content="https://toolswick.com/og-image.png">
+<meta name="theme-color" content="#111827">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>
+(function(){
+  try {
+    var t = localStorage.getItem('toolswick_theme');
+    document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+  } catch(e){ document.documentElement.setAttribute('data-theme', 'light'); }
+})();
+</script>
+
+
+
+<link rel="stylesheet" href="/css/site.v2.css?v=4.7">
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Interactive CSV File Viewer &amp; Table", "url": "https://toolswick.com/csv-viewer/", "description": "Open and view CSV files in a clean interactive table. Sort columns, search across rows, paginate data, and export to CSV or JSON.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Toolswick", "url": "https://toolswick.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it support custom delimiters?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The parser auto-detects commas, tabs, and semicolons, or you can specify your delimiter."}}, {"@type": "Question", "name": "Can I export the filtered results to JSON?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Click Export JSON to download the currently displayed rows as structured JSON objects."}}, {"@type": "Question", "name": "Does it handle quoted commas and newlines?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Standard RFC 4180 CSV escaping with double quotes is fully supported."}}, {"@type": "Question", "name": "My file uses semicolons instead of commas — will it still work?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Auto-detect recognises commas, tabs, and semicolons, and you can also pick the delimiter yourself from the dropdown before parsing."}}, {"@type": "Question", "name": "Can I edit the data in the table?", "acceptedAnswer": {"@type": "Answer", "text": "The viewer is for inspecting, sorting, filtering, and exporting — it does not edit cells. Export the filtered rows and open them in a spreadsheet if you need to make changes."}}, {"@type": "Question", "name": "What happens to my file after I close the tab?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing is kept. The file is read into your browser's memory only, and closing the tab clears it completely. No copy exists anywhere else."}}, {"@type": "Question", "name": "How large a CSV can I open?", "acceptedAnswer": {"@type": "Answer", "text": "There is no server limit, since nothing is uploaded. Very large files are limited only by your device's memory, and pagination keeps the table responsive even with thousands of rows."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://toolswick.com/"}, {"@type": "ListItem", "position": 2, "name": "Developer & Data", "item": "https://toolswick.com/developer-data/"}, {"@type": "ListItem", "position": 3, "name": "Interactive CSV File Viewer & Table", "item": "https://toolswick.com/csv-viewer/"}]}</script>
+
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4MNTMKV6S9");window.addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-4MNTMKV6S9";document.head.appendChild(s);});</script>
+</head><body data-cat="developer-data">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="shell">
+<div class="sb-backdrop" id="sbBackdrop"></div>
+<nav class="sb" aria-label="Main" id="sidebar">
+  <a class="brand" href="/" aria-label="Toolswick Desk Home">
+    <div class="brand-ic">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+        <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+      </svg>
+    </div>
+    <div class="brand-title">
+      <b>Toolswick</b>
+      <span>Utility Desk &middot; 175 Tools</span>
+    </div>
+  </a>
+
+  <div class="nh">Main</div>
+  <a class="nv" href="/" data-navcat="home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 11h7v9h-7zM4 14h7v6H4z"/></svg>
+    <span class="lab">All Tools</span>
+    <span class="bd">175</span>
+  </a>
+  <a class="nv" href="/sitemap/" data-navcat="sitemap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+    <span class="lab">Directory</span>
+  </a>
+
+  <div class="nh">Files &amp; Media</div>
+  <a class="nv" href="/pdf-tools/" data-navcat="pdf-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+    <span class="lab">PDF Tools</span>
+    <span class="bd">23</span>
+  </a>
+  <a class="nv" href="/image-tools/" data-navcat="image-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    <span class="lab">Image Tools</span>
+    <span class="bd">26</span>
+  </a>
+  <a class="nv" href="/audio-tools/" data-navcat="audio-tools">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <span class="lab">Audio Tools</span>
+    <span class="bd">4</span>
+  </a>
+
+  <div class="nh">Data &amp; Math</div>
+  <a class="nv" href="/developer-data/" data-navcat="developer-data">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+    <span class="lab">Developer &amp; Data</span>
+    <span class="bd">50</span>
+  </a>
+  <a class="nv" href="/text-writing/" data-navcat="text-writing">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>
+    <span class="lab">Text &amp; Writing</span>
+    <span class="bd">14</span>
+  </a>
+  <a class="nv" href="/calculators/" data-navcat="calculators">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8" y2="11.01"/><line x1="12" y1="11" x2="12" y2="11.01"/><line x1="16" y1="11" x2="16" y2="11.01"/><line x1="8" y1="15" x2="8" y2="15.01"/><line x1="12" y1="15" x2="12" y2="15.01"/><line x1="16" y1="15" x2="16" y2="19"/></svg>
+    <span class="lab">Calculators</span>
+    <span class="bd">46</span>
+  </a>
+
+  <div class="nh">Utilities</div>
+  <a class="nv" href="/time-date/" data-navcat="time-date">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+    <span class="lab">Time &amp; Date</span>
+    <span class="bd">4</span>
+  </a>
+  <a class="nv" href="/productivity/" data-navcat="productivity">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    <span class="lab">Productivity</span>
+    <span class="bd">8</span>
+  </a>
+
+  <div class="sb-foot">
+    <div style="color:#ffffff;font-weight:600">100% Client-Side</div>
+    <div style="color:#7d879c;margin-top:2px">Browser Sandbox &middot; 0 Uploads</div>
+    <div class="sb-foot-links">
+      <a href="/privacy/">Privacy</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </div>
+  </div>
+</nav>
+<div class="page">
+<div class="top" id="topbar">
+  <button type="button" class="mobile-sb-btn" id="mobileSbBtn" aria-label="Open navigation menu">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <div class="find-wrap">
+    <svg class="find-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+    <input id="globalToolFinder" class="f" type="search" placeholder="Find a tool: compress pdf, image, json, loan..." autocomplete="off" aria-label="Find any tool">
+    <span class="find-kbd">/</span>
+    <div class="find-pop" id="globalFindPop" role="listbox" aria-label="Matching tools"></div>
+  </div>
+  <div class="top-spacer"></div>
+  <span class="top-status-pill"><span class="top-status-dot"></span>0 Uploads &middot; Private</span>
+  <span class="sub">View</span>
+  <div class="seg" role="group" aria-label="Theme mode">
+    <button type="button" class="on" data-theme-pick="light">Desk</button>
+    <button type="button" data-theme-pick="dark">Dark</button>
+  </div>
+</div>
+
+
+
+<main id="main">
+
+  <div class="desk-header">
+  <nav class="crumbs" aria-label="Breadcrumb">
+
+    <a href="/">Home</a> <span>&rsaquo;</span>
+
+    <a href="/developer-data/">Developer &amp; Data</a> <span>&rsaquo;</span>
+
+    <span>Interactive CSV File Viewer &amp; Table</span>
+
+  </nav>
+  <div class="desk-title-row">
+    <div class="tool-header-title-row">
+
+      <div class="tool-header-icon-box cat-dev" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
+
+      </div>
+
+      <div>
+
+        <h1>Csv Viewer Online (Fast Developer Tool)</h1>
+
+        <p class="lead">Explore, filter, and inspect CSV datasets in a fast, interactive table directly in your browser.</p>
+
+      </div>
+
+    </div>
+    <div class="desk-stepper" aria-label="Workflow steps"><div class="desk-step is-active"><i>1</i>Upload File</div><div class="desk-step"><i>2</i>Configure</div><div class="desk-step"><i>3</i>Export Result</div></div>
+  </div>
+</div>
+
+
+
+  <section class="tool-section" aria-label="Interactive CSV File Viewer &amp; Table Workspace">
+
+    
+
+<div class="tool-workspace">
+
+  <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
+
+    <label class="drop" id="csvDropZone" style="flex:1;min-width:240px;padding:20px;">
+
+      <input type="file" id="csvFileInput" accept=".csv,.tsv,.txt">
+
+      <div class="drop-icon-box" aria-hidden="true" style="width:36px;height:36px;margin-bottom:6px;">
+
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/></svg>
+
+      </div>
+
+      <strong>Drop CSV or click to browse</strong>
+
+      <span class="drop-browse-btn" style="margin-top:6px;">Select CSV</span>
+
+    </label>
+
+    <div style="flex:2;min-width:300px;">
+
+      <textarea id="csvPasteInput" placeholder="Or paste CSV data here..." rows="6" style="width:100%;height:100%;min-height:110px;font-family:monospace;font-size:0.85rem;box-sizing:border-box;"></textarea>
+
+    </div>
+
+  </div>
+
+  <div class="card-box" style="margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
+
+    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+
+      <div style="display:flex;align-items:center;gap:6px;">
+
+        <label for="csvDelimiter" style="font-size:0.85rem;">Delimiter:</label>
+
+        <select id="csvDelimiter" style="padding:4px 8px;font-size:0.85rem;">
+
+          <option value="auto" selected>Auto Detect</option>
+
+          <option value=",">Comma (,)</option>
+
+          <option value="	">Tab (	)</option>
+
+          <option value=";">Semicolon (;)</option>
+
+        </select>
+
+      </div>
+
+      <label class="check" style="font-size:0.85rem;"><input type="checkbox" id="csvHeaderCheck" checked> First row is header</label>
+
+    </div>
+
+    <div style="display:flex;gap:8px;">
+
+      <button type="button" class="btn primary sm" id="csvParseBtn">Parse & View</button>
+
+      <button type="button" class="btn ghost sm" id="csvClearBtn">Clear</button>
+
+    </div>
+
+  </div>
+
+  <div id="csvTableArea" class="card-box" style="display:none;">
+
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
+
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+
+        <input type="text" id="csvSearchInput" placeholder="Search table..." style="padding:6px 10px;font-size:0.85rem;width:200px;">
+
+        <span id="csvStats" style="font-size:0.85rem;color:var(--mut);"></span>
+
+      </div>
+
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+
+        <label for="csvPageSize" style="font-size:0.85rem;">Show:</label>
+
+        <select id="csvPageSize" style="padding:4px 8px;font-size:0.85rem;">
+
+          <option value="10">10</option>
+
+          <option value="25" selected>25</option>
+
+          <option value="50">50</option>
+
+          <option value="100">100</option>
+
+          <option value="all">All</option>
+
+        </select>
+
+        <button type="button" class="btn ghost sm" id="csvExportCsvBtn">Export CSV</button>
+
+        <button type="button" class="btn ghost sm" id="csvExportJsonBtn">Export JSON</button>
+
+      </div>
+
+    </div>
+
+    <div style="overflow-x:auto;max-height:480px;border:1px solid var(--line);border-radius:6px;">
+
+      <table id="csvTable" style="width:100%;border-collapse:collapse;font-size:0.85rem;"></table>
+
+    </div>
+
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px;flex-wrap:wrap;gap:8px;">
+
+      <span id="csvPageInfo" style="font-size:0.85rem;color:var(--mut);"></span>
+
+      <div style="display:flex;gap:6px;">
+
+        <button type="button" class="btn ghost sm" id="csvPrevBtn">Previous</button>
+
+        <button type="button" class="btn ghost sm" id="csvNextBtn">Next</button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+
+  </section>
+
+
+
+  <section class="prose">
+<div class="tk-seo-lead"><strong>Overview:</strong> Use CSV Viewer online for free directly in your browser. 100% private client-side tool with zero server uploads, no watermarks, and no sign-up required. Part of the browser-based <a href="/developer-data/">Developer & Data</a> collection.</div>
+
+
+    <div>
+
+      <h2>How to use Interactive CSV File Viewer &amp; Table</h2>
+
+      <ol><li>Drop your CSV file or paste raw comma-separated text.</li><li>Select delimiter detection options and click Parse &amp; View.</li><li>Sort columns, filter with the search bar, or export filtered rows to CSV or JSON.</li></ol>
+
+    </div>
+
+    <div>
+
+      <h2>How Interactive CSV File Viewer &amp; Table runs in your browser</h2>
+
+      <p>Quickly inspect tabular data without launching heavyweight spreadsheet software or risking proprietary data leaks.</p><p>All calculations and string formatting run inside your browser tab, so entered numbers and text stay private on your device.</p>
+
+    </div><div><h2>Why keep Interactive CSV File Viewer &amp; Table data local</h2><p>CSV files carry some of the most sensitive data people handle, customer lists, sales figures, payroll exports, research data, yet opening one usually means launching a heavy spreadsheet app or uploading it to an online viewer. This viewer turns any CSV into a clean, searchable table inside your browser. Your data never leaves your device: no upload, no cloud processing, no tracking. You can inspect a file on a borrowed computer or a public network and know nothing was left behind.</p></div><div><h2>Input and output workflow</h2><p>Viewing a CSV takes seconds. First, drop your file onto the page or paste raw comma-separated text into the box. Second, check the delimiter setting, auto-detect usually gets it right for commas, tabs, and semicolons, and confirm whether the first row is a header, then click Parse and View. Third, explore the table: click a column header to sort it, type in the search box to filter rows, and page through large files. Finally, export what you need: the filtered rows as a fresh CSV, or as structured JSON for use in code.</p></div><div><h2>Methodology and precision</h2><p>The viewer parses standard CSV properly, including quoted fields that contain commas or line breaks, following the RFC 4180 rules most spreadsheet apps use. Sorting works on any column, so you can order sales by value or names alphabetically with one click. The search box filters across all rows at once, which is the fastest way to find a single record in a large export. Pagination keeps big files responsive by showing a manageable page of rows at a time, with a page-size control for how many you see. Exporting respects your filters, so the JSON or CSV you download contains only the rows you were looking at, handy when you need a small slice of a large dataset for a report or an API test.</p></div><div><h2>Common practical scenarios</h2><p>Analysts sanity-check an export before loading it into a database or a report. Developers inspect API data dumps and test fixtures without opening a spreadsheet. Small business owners review orders, inventory, and customer lists from their shop platform. Researchers scan survey results and look for patterns. Students open assignment datasets on any computer, even one without spreadsheet software. And anyone who receives a CSV by email can read it in seconds, without installing anything or risking a sensitive file on an unknown website. Event organisers check a registration export before the doors open, and support teams search an export for one customer&#x27;s order without opening a spreadsheet at all. Journalists scan a public dataset for a story lead, sorting a column to find the largest or smallest values in seconds.</p></div>
+
+    <div>
+
+      <h2>Common questions</h2>
+
+      <details><summary>Does it support custom delimiters?</summary><p>Yes. The parser auto-detects commas, tabs, and semicolons, or you can specify your delimiter.</p></details><details><summary>Can I export the filtered results to JSON?</summary><p>Yes. Click Export JSON to download the currently displayed rows as structured JSON objects.</p></details><details><summary>Does it handle quoted commas and newlines?</summary><p>Yes. Standard RFC 4180 CSV escaping with double quotes is fully supported.</p></details><details><summary>My file uses semicolons instead of commas, will it still work?</summary><p>Yes. Auto-detect recognises commas, tabs, and semicolons, and you can also pick the delimiter yourself from the dropdown before parsing.</p></details><details><summary>Can I edit the data in the table?</summary><p>The viewer is for inspecting, sorting, filtering, and exporting, it does not edit cells. Export the filtered rows and open them in a spreadsheet if you need to make changes.</p></details><details><summary>What happens to my file after I close the tab?</summary><p>Nothing is kept. The file is read into your browser&#x27;s memory only, and closing the tab clears it completely. No copy exists anywhere else.</p></details><details><summary>How large a CSV can I open?</summary><p>There is no server limit, since nothing is uploaded. Very large files are limited only by your device&#x27;s memory, and pagination keeps the table responsive even with thousands of rows.</p></details>
+
+    </div>
+
+  
+<aside class="tk-seo-callout"><strong>Pair this with:</strong> <a href="/tsv-csv/">TSV to CSV</a>, <a href="/gzip-tool/">GZIP Tool</a>, and <a href="/data-uri/">Data URI</a>.</aside>
+</section>
+
+
+
+<section class="tool-chain-section" aria-label="Next steps">
+  <h2>Keep working locally</h2>
+  <p>Pair CSV Viewer with another local utility:</p>
+  <nav class="tool-chain"><a href="/tsv-csv/">TSV to CSV</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/file-info/">File Details</a> <span class="chain-arrow" aria-hidden="true">&rarr;</span> <a href="/json-formatter/">JSON Formatter</a></nav>
+</section>
+
+  <section class="tool-category-section">
+
+    <h2>Similar browser tools</h2>
+
+    <div class="cards"><a class="card cat-dev" href="/tsv-csv/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M8 7h8l-2-2m2 2l-2 2M16 17H8l2 2m-2-2l2-2"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>TSV to CSV</strong>
+
+  <span>Convert tab-separated values to CSV and CSV to TSV.</span>
+
+</a><a class="card cat-dev" href="/file-info/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><circle cx="11" cy="11" r="4"/><path d="M14 14l5 5"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>File Details</strong>
+
+  <span>Inspect byte size, MIME type, SHA-256 hash, and hex dump.</span>
+
+</a><a class="card cat-dev" href="/json-formatter/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" fill="currentColor" fill-opacity="0.18"/><path d="M8 8c-1.5 0-2 .8-2 2v1c0 .8-.5 1.5-1 1.5.5 0 1 .7 1 1.5v1c0 1.2.5 2 2 2" stroke-width="2"/><path d="M16 8c1.5 0 2 .8 2 2v1c0 .8.5 1.5 1 1.5-.5 0-1 .7-1 1.5v1c0 1.2-.5 2-2 2" stroke-width="2"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>JSON Formatter</strong>
+
+  <span>Format, validate, beautify, and minify JSON data with key sorting.</span>
+
+</a><a class="card cat-dev" href="/data-uri/" data-category="developer-&-data">
+
+  <div class="card-top-row">
+
+    <div class="card-icon-box cat-dev" aria-hidden="true">
+
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor" fill-opacity="0.18"/><path d="M7 8l-3 4 3 4M17 8l3 4-3 4M13 7l-2 10"/></svg>
+
+    </div>
+
+    <span class="card-badge">Developer</span>
+
+  </div>
+
+  <strong>Data URI</strong>
+
+  <span>Generate and decode RFC 2397 Data URIs for images &amp; files.</span>
+
+</a></div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner"><div class="footer-brand" style="display:flex;justify-content:center;align-items:center;margin-bottom:8px;">
+      <a class="logo" href="/" aria-label="Toolswick Homepage">
+        <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#2f5bff"/>
+          <rect x="7" y="7" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="17" y="7" width="8" height="8" rx="2" fill="#b7c4ff"/>
+          <rect x="17" y="17" width="8" height="8" rx="2" fill="#ffffff"/>
+          <rect x="7" y="17" width="8" height="8" rx="2" fill="#b7c4ff"/>
+        </svg>
+        <span class="logo-text">Toolswick<b>.</b></span>
+      </a>
+    </div>
+    <p class="footer-tagline" style="text-align:center;color:var(--muted);margin:0 0 14px;">Free online tools that run entirely in your browser — no sign-up, no uploads, your files never leave your device.</p>
+    <div class="footer-links" style="display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:18px 28px;margin-bottom:14px;">
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Service</a>
+      <a href="/cookies/">Cookie Policy</a>
+      <a href="/disclaimer/">Disclaimer</a>
+    </div>
+    <nav class="footer-content footer-map" aria-label="Browse tools by category"><div class="footer-col"><h4>Top PDF Tools</h4><div class="footer-links-list"><a href="/merge-pdf/">Merge PDF</a><a href="/split-pdf/">Split PDF</a><a href="/compress-pdf/">Compress PDF</a><a href="/pdf-to-image/">PDF to Image</a><a href="/jpg-to-pdf/">JPG to PDF</a><a href="/pdf-to-text/">PDF to Text</a></div></div><div class="footer-col"><h4>Popular Image Tools</h4><div class="footer-links-list"><a href="/compress-image/">Image Compressor</a><a href="/resize-image/">Image Resizer</a><a href="/crop-image/">Crop Image</a><a href="/convert-to-webp/">Convert to WebP</a><a href="/png-to-jpg/">PNG to JPG</a><a href="/image-base64/">Image to Base64</a></div></div><div class="footer-col"><h4>Developer Essentials</h4><div class="footer-links-list"><a href="/json-formatter/">JSON Formatter</a><a href="/base64-tool/">Base64 Tool</a><a href="/qr-code-generator/">QR Code Generator</a><a href="/regex-tester/">Regex Tester &amp; Debugger</a><a href="/password-generator/">Password Generator</a><a href="/word-counter/">Word Counter</a></div></div><div class="footer-col"><h4>Popular Calculators</h4><div class="footer-links-list"><a href="/percentage-calculator/">Percentage Calculator</a><a href="/age-calculator/">Age Calculator</a><a href="/bmi-calculator/">BMI Calculator</a><a href="/loan-calculator/">Loan Calculator</a><a href="/scientific-calculator/">Scientific Calculator</a><a href="/tax-calculator/">Sales Tax &amp; VAT Calculator</a></div></div></nav>
+    <p style="text-align:center;margin:0 0 14px;"><a href="/sitemap/">Browse all 175 free tools &rarr;</a></p>
+    <div class="footer-bottom" style="text-align:center;">
+      <p>&copy; 2026 Toolswick. All rights reserved. 100% Free &amp; Private Client-Side Tools.</p>
+    </div>
+  </div>
+  </footer>
+</div><!-- /.page -->
+</div><!-- /.shell -->
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="/js/tools-index.v4.js?v=4.3" defer></script><script src="/js/common.v2.js?v=4.7" defer></script><script src="/js/csv-viewer.v2.js?v=4.3" defer></script>
+
+</body></html>
+
